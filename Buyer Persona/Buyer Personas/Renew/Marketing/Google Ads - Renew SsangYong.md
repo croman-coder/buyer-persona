@@ -20,8 +20,8 @@ tags: [marketing, google-ads]
 | 5 | Probalo Antes de Comprar | 24 |
 | 6 | Financiación a tu Medida | 24 |
 | 7 | Espacio para Toda la Familia | 28 |
-| 8 | Diseño que se Nota | 18 |
-| 9 | Usado con Respaldo | 18 |
+| 8 | Usado con Respaldo | 18 |
+| 9 | Diseño que se Nota | 18 |
 | 10 | Hablá con un Asesor | 19 |
 | 11 | Pedí tu Cotización Hoy | 22 |
 
@@ -31,7 +31,7 @@ tags: [marketing, google-ads]
 | 1 | SsangYong usados certificados en Renew: cotizá y coordiná tu visita. | 68 |
 | 2 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
 | 3 | Espacio y comodidad para viajar con toda la familia. Vení a conocerlo. | 70 |
-| 4 | Un diseño que se nota en cada detalle. Vení a conocerlo en persona. | 67 |
+| 4 | Usados certificados, revisados y con el respaldo de Renew. | 58 |
 
 **URL visible:** `…/SsangYong/Usados` (cada tramo, máx. 15 caracteres)
 

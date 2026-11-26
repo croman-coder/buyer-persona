@@ -2,7 +2,7 @@
 tipo: scorecard-asesores
 fuente: Meta Ads (pipeline)
 periodo: ? → ?
-actualizado: 2026-10-26
+actualizado: 2026-11-23
 tags: [meta-ads, asesores]
 ---
 
@@ -16,17 +16,17 @@ Relacionado: [[Campañas Meta - ultimos 90 dias|Campañas]] · [[Mapa de cuentas
 
 | Asesor | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --: | --: | --: | --: | --: |
-| ANTONIO OJEDA / GWM | $600 | 181,459 | 2.30% | 498 | $1.20 |
-| ARIEL ESTIGARRIBIA / GWM | $554 | 245,628 | 2.37% | 322 | $1.72 |
-| GABRIELA LEZCANO GWM | $530 | 122,178 | 3.85% | 387 | $1.37 |
-| JOSE DOMECQ / GWM | $500 | 116,698 | 2.73% | 255 | $1.96 |
-| MARIA EUGENIA ROJAS GWM | $468 | 138,361 | 5.76% | 346 | $1.35 |
-| DENISE ALONSO / GWM | $464 | 277,046 | 2.12% | 289 | $1.61 |
-| ANDRE DE OLIVEIRA / GWM CDE | $450 | 150,614 | 2.31% | 176 | $2.56 |
-| YESSICA VILLAGRA GWM | $417 | 278,634 | 2.58% | 225 | $1.85 |
-| ALEJANDRO NEGRI GWM CDE | $412 | 129,798 | 2.13% | 202 | $2.04 |
-| RODRIGO RETAMOZO / GWM | $399 | 92,784 | 2.89% | 150 | $2.66 |
-| CARMEN FRANCO / GWM CDE | $291 | 72,626 | 2.63% | 125 | $2.33 |
+| ANTONIO OJEDA / GWM | $624 | 177,375 | 2.37% | 498 | $1.25 |
+| GABRIELA LEZCANO GWM | $563 | 130,269 | 3.96% | 488 | $1.15 |
+| JOSE DOMECQ / GWM | $550 | 156,529 | 2.28% | 284 | $1.94 |
+| ARIEL ESTIGARRIBIA / GWM | $526 | 217,696 | 2.27% | 281 | $1.87 |
+| DENISE ALONSO / GWM | $515 | 302,951 | 2.06% | 336 | $1.53 |
+| MARIA EUGENIA ROJAS GWM | $502 | 128,515 | 6.32% | 378 | $1.33 |
+| ANDRE DE OLIVEIRA / GWM CDE | $478 | 133,596 | 2.73% | 225 | $2.12 |
+| RODRIGO RETAMOZO / GWM | $459 | 102,838 | 2.40% | 146 | $3.14 |
+| CARMEN FRANCO / GWM CDE | $450 | 127,559 | 2.55% | 209 | $2.15 |
+| YESSICA VILLAGRA GWM | $388 | 252,662 | 2.99% | 242 | $1.60 |
+| ALEJANDRO NEGRI GWM CDE | $380 | 108,395 | 2.26% | 189 | $2.01 |
 | Laura Rudas / GWM | $0 | 0 | — | 0 | — |
 | Cristhel Mendoza / GWM | $0 | 0 | — | 0 | — |
 | BRUNO RONNEBECK / GWM | $0 | 0 | — | 0 | — |
@@ -35,10 +35,10 @@ Relacionado: [[Campañas Meta - ultimos 90 dias|Campañas]] · [[Mapa de cuentas
 
 | Asesor | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --: | --: | --: | --: | --: |
-| WALTER VERA / JAC PARAGUAY | $400 | 163,454 | 2.92% | 235 | $1.70 |
-| JORGE IBARROLA / Jac Paraguay | $400 | 192,352 | 5.22% | 505 | $0.79 |
-| CRISTINA BRITEZ / JAC Paraguay | $378 | 169,083 | 2.72% | 358 | $1.06 |
-| LUIS HEREBIA / Jac Paraguay | $329 | 126,676 | 2.53% | 216 | $1.52 |
+| WALTER VERA / JAC PARAGUAY | $450 | 177,967 | 3.03% | 252 | $1.79 |
+| JORGE IBARROLA / Jac Paraguay | $370 | 166,479 | 5.17% | 386 | $0.96 |
+| LUIS HEREBIA / Jac Paraguay | $357 | 156,363 | 2.53% | 222 | $1.61 |
+| CRISTINA BRITEZ / JAC Paraguay | $355 | 136,461 | 3.24% | 337 | $1.05 |
 | Carolina Lara / Jac Paraguay | $0 | 0 | — | 0 | — |
 | LUIS HEREBIA JAC | $0 | 0 | — | 0 | — |
 | Jorge Almada / JAC CDE | $0 | 0 | — | 0 | — |
@@ -49,46 +49,46 @@ Relacionado: [[Campañas Meta - ultimos 90 dias|Campañas]] · [[Mapa de cuentas
 
 | Asesor | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --: | --: | --: | --: | --: |
-| GUIDO RIQUELME / Jetour CDE | $713 | 240,684 | 2.61% | 282 | $2.53 |
-| KATHERINE VERA JETOUR | $622 | 322,625 | 5.23% | 993 | $0.63 |
-| YESSICA SPELT / JETOUR | $618 | 140,653 | 3.62% | 353 | $1.75 |
-| FERNANDO GONZALEZ JETOUR | $599 | 180,912 | 3.54% | 367 | $1.63 |
-| MONTSE MACIEL / JETOUR | $516 | 166,735 | 3.73% | 468 | $1.10 |
-| MIGUEL ACOSTA  JETOUR ST / CDE | $500 | 189,480 | 3.29% | 315 | $1.59 |
-| MATIAS MARTINEZ / Jetour | $444 | 189,894 | 3.33% | 281 | $1.58 |
-| RODRIGO DUARTE JETOUR | $386 | 176,430 | 2.78% | 457 | $0.84 |
-| CARLOS SILVERO / JETOUR | $330 | 91,080 | 5.01% | 247 | $1.33 |
-| DIEGO CARRAPATEIRA JETOUR | $309 | 190,750 | 3.32% | 503 | $0.61 |
-| JEREMIAS LOPEZ JETOUR | $297 | 178,069 | 1.77% | 246 | $1.21 |
-| LUIS ORTIZ / JETOUR | $196 | 89,195 | 2.65% | 163 | $1.20 |
-| LUIS RECALDE - Jetour | $180 | 132,736 | 1.66% | 136 | $1.32 |
+| KATHERINE VERA JETOUR | $737 | 364,508 | 4.77% | 1,009 | $0.73 |
+| YESSICA SPELT / JETOUR | $576 | 121,107 | 3.92% | 340 | $1.69 |
+| MONTSE MACIEL / JETOUR | $554 | 223,966 | 3.61% | 582 | $0.95 |
+| FERNANDO GONZALEZ JETOUR | $550 | 126,310 | 4.08% | 381 | $1.44 |
+| MATIAS MARTINEZ / Jetour | $550 | 224,919 | 3.82% | 396 | $1.39 |
+| MIGUEL ACOSTA  SOUEAST JETOUR ST / CDE | $550 | 231,500 | 2.98% | 352 | $1.56 |
+| GUIDO RIQUELME SOUEAST JETOUR CDE | $516 | 155,399 | 3.38% | 283 | $1.82 |
+| RODRIGO DUARTE JETOUR | $428 | 207,985 | 2.85% | 485 | $0.88 |
+| CARLOS SILVERO / JETOUR | $400 | 94,439 | 5.21% | 295 | $1.36 |
+| DIEGO CARRAPATEIRA JETOUR | $313 | 206,047 | 3.52% | 494 | $0.63 |
+| JEREMIAS LOPEZ JETOUR | $297 | 210,016 | 1.69% | 275 | $1.08 |
+| LUIS ORTIZ / JETOUR | $241 | 117,213 | 2.56% | 188 | $1.28 |
+| LUIS RECALDE - Jetour | $180 | 124,927 | 1.92% | 151 | $1.19 |
 | Oscar Morinigo / Jetour | $0 | 0 | — | 0 | — |
 
 ## Leapmotor
 
 | Asesor | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --: | --: | --: | --: | --: |
-| WALTER LEGUIZAMON LEAP/JMEV | $399 | 108,923 | 6.73% | 0 | — |
-| ALAN RIQUELME LEAP/JMEV | $150 | 23,485 | 4.45% | 76 | $1.97 |
+| WALTER LEGUIZAMON JMEV | $367 | 108,226 | 6.10% | 0 | — |
+| ALAN RIQUELME LEAP/JMEV | $50 | 8,907 | 3.77% | 21 | $2.37 |
 
 ## Mitsubishi
 
 | Asesor | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --: | --: | --: | --: | --: |
-| GERMAN PAEZ MITSUBISHI | $496 | 262,799 | 2.22% | 154 | $3.22 |
-| ELIAS ORTELLADO MITSUBISHI | $383 | 201,468 | 3.72% | 54 | $7.09 |
-| ALBERTO AMARILLA / MITSUBISHI CDE | $277 | 202,090 | 3.71% | 44 | $6.30 |
+| GERMAN PAEZ MITSUBISHI | $398 | 165,889 | 2.21% | 96 | $4.15 |
+| ALBERTO AMARILLA / MITSUBISHI CDE | $312 | 222,391 | 3.59% | 80 | $3.90 |
+| ELIAS ORTELLADO MITSUBISHI | $302 | 126,244 | 3.35% | 8 | $37.78 |
 | VANINA VILLALBA MITSUBISHI | $0 | 0 | — | 0 | — |
 
 ## Renault
 
 | Asesor | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --: | --: | --: | --: | --: |
-| FEDERICO CABALLERO RENAULT | $855 | 407,950 | 2.52% | 20 | $42.76 |
-| RODRIGO ADORNO / RENAULT | $789 | 667,227 | 1.63% | 9 | $87.67 |
-| LUZ RICARDO / RENAULT | $526 | 129,905 | 3.43% | 222 | $2.37 |
-| JUAN GARCIA RENAULT | $376 | 130,795 | 3.54% | 138 | $2.72 |
-| Leticia Galeano / RENAULT | $97 | 24,320 | 6.29% | 52 | $1.87 |
+| FEDERICO CABALLERO RENAULT | $699 | 351,837 | 2.85% | 0 | — |
+| RODRIGO ADORNO / RENAULT | $688 | 913,955 | 1.54% | 50 | $13.75 |
+| LUZ RICARDO / RENAULT | $468 | 111,216 | 4.03% | 224 | $2.09 |
+| JUAN GARCIA RENAULT | $85 | 18,880 | 1.43% | 0 | — |
+| Leticia Galeano / RENAULT | $51 | 13,728 | 6.23% | 32 | $1.59 |
 | Vanessa RENAULT | $0 | 0 | — | 0 | — |
 | Jose Ibañez / Renault | $0 | 0 | — | 0 | — |
 | act_2523001168157981 | $0 | 0 | — | 0 | — |
@@ -99,8 +99,8 @@ Relacionado: [[Campañas Meta - ultimos 90 dias|Campañas]] · [[Mapa de cuentas
 
 | Asesor | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --: | --: | --: | --: | --: |
-| RODNEY CESPEDES - RENEW | $300 | 131,994 | 3.65% | 300 | $1.00 |
-| OSVALDO DIONISI / RENEW | $252 | 47,123 | 3.40% | 93 | $2.71 |
+| RODNEY CESPEDES - RENEW | $300 | 166,045 | 3.25% | 332 | $0.90 |
+| OSVALDO DIONISI / RENEW | $264 | 56,303 | 2.86% | 121 | $2.18 |
 | ANGELA MEDINA / Renew | $76 | 52,258 | 3.21% | 0 | — |
 | Bianca Vargas / Renew | $0 | 0 | — | 0 | — |
 | Eduardo Rojas / Renew | $0 | 0 | — | 0 | — |
@@ -110,11 +110,11 @@ Relacionado: [[Campañas Meta - ultimos 90 dias|Campañas]] · [[Mapa de cuentas
 
 | Asesor | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --: | --: | --: | --: | --: |
-| ALEX TARANTO SOUEAST | $450 | 419,431 | 3.44% | 55 | $8.18 |
-| ZENON GONZALEZ SOUEAST | $444 | 87,916 | 4.75% | 354 | $1.26 |
-| ROCIO COZZOLI SOUEAST | $422 | 137,789 | 3.79% | 45 | $9.39 |
-| MATIAS FLORENTIN SOUEAST | $250 | 43,651 | 5.26% | 189 | $1.32 |
-| IVAN VAZQUEZ / SOUEAST ASU | $171 | 61,016 | 1.99% | 92 | $1.86 |
+| ZENON GONZALEZ SOUEAST | $450 | 95,662 | 4.50% | 355 | $1.27 |
+| ALEX TARANTO SOUEAST | $400 | 299,478 | 3.58% | 27 | $14.81 |
+| ROCIO COZZOLI SOUEAST | $399 | 120,291 | 4.06% | 82 | $4.86 |
+| MATIAS FLORENTIN SOUEAST | $293 | 53,564 | 4.97% | 227 | $1.29 |
+| IVAN VAZQUEZ / SOUEAST ASU | $47 | 18,804 | 2.05% | 29 | $1.63 |
 | Victor Silveira SOUEAST | $0 | 0 | — | 0 | — |
 
 ## Zeekr
@@ -129,17 +129,17 @@ Relacionado: [[Campañas Meta - ultimos 90 dias|Campañas]] · [[Mapa de cuentas
 
 | Cuenta | Marca | Inversión | Impresiones | CTR | Leads | CPL |
 | --- | --- | --: | --: | --: | --: | --: |
-| GWM Paraguay | GWM | $8,057 | 6,083,522 | 0.88% | 2,303 | $3.50 |
-| Mitsubishi Paraguay | Mitsubishi | $6,907 | 2,670,620 | 1.92% | 2,597 | $2.66 |
-| Jetour | Jetour | $6,695 | 3,032,246 | 2.10% | 4,014 | $1.67 |
-| Soueast Paraguay | Soueast | $5,695 | 1,198,498 | 2.21% | 1,489 | $3.82 |
-| JAC Paraguay | JAC | $5,245 | 2,048,362 | 1.82% | 2,796 | $1.88 |
-| Renault Santa Rosa Paraguay | Renault | $5,090 | 1,085,066 | 2.01% | 1,368 | $3.72 |
-| Renew Usados | Renew | $3,288 | 2,010,398 | 3.75% | 0 | — |
-| Zeekr Paraguay | Zeekr | $2,508 | 1,177,989 | 2.11% | 1,216 | $2.06 |
-| Leapmotor Paraguay | Leapmotor | $2,318 | 2,042,951 | 0.85% | 1,198 | $1.93 |
-| XPENG PARAGUAY | XPeng | $1,983 | 1,108,648 | 1.81% | 688 | $2.88 |
-| JMEV | JMEV | $1,022 | 626,248 | 3.71% | 1,640 | $0.62 |
+| Mitsubishi Paraguay | Mitsubishi | $8,255 | 3,264,867 | 2.17% | 3,042 | $2.71 |
+| Jetour | Jetour | $7,157 | 2,768,091 | 2.61% | 4,653 | $1.54 |
+| GWM Paraguay | GWM | $7,000 | 5,055,711 | 0.97% | 2,127 | $3.29 |
+| Soueast Paraguay | Soueast | $5,878 | 1,330,361 | 2.00% | 1,514 | $3.88 |
+| Renault Santa Rosa Paraguay | Renault | $5,531 | 1,352,723 | 2.08% | 1,747 | $3.17 |
+| JAC Paraguay | JAC | $5,123 | 1,922,989 | 2.03% | 2,789 | $1.84 |
+| Renew Usados | Renew | $3,229 | 2,947,823 | 2.73% | 0 | — |
+| Zeekr Paraguay | Zeekr | $2,626 | 1,247,037 | 2.43% | 1,609 | $1.63 |
+| Leapmotor Paraguay | Leapmotor | $2,438 | 2,284,141 | 1.45% | 1,323 | $1.84 |
+| JMEV | JMEV | $2,115 | 1,137,820 | 3.26% | 2,409 | $0.88 |
+| XPENG PARAGUAY | XPeng | $1,081 | 543,491 | 2.14% | 471 | $2.30 |
 | Renault Paraguay Oficial | Renault | $0 | 0 | — | 0 | — |
 | SANTA ROSA INSTITUCIONAL | Santa Rosa | $0 | 0 | — | 0 | — |
 

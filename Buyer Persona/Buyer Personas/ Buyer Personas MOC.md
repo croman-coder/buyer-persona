@@ -1,5 +1,5 @@
 ---
-created: 2026-11-01
+created: 2026-11-26
 type: moc
 tags:
   - buyer-persona
@@ -9,157 +9,157 @@ tags:
 
 # 🗺️ Buyer Personas - Mapa de Contenidos
 
-> Generado el **2026-11-01 06:40** con **97** perfiles, agrupados por marca.
+> Generado el **2026-11-26 06:48** con **97** perfiles, agrupados por marca.
 
-> **Período:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+> **Período:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 
 ## [[Renault]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador Renault]] | 35-44 | Masculino 73.5% | marca | | | | |
-| [[Renault Kwid]] | 25-34 | Masculino 79.0% | modelo | 83 | 135 | ⚖️ equilibrado | USD 747 |
-| [[Renault Master]] | 35-44 | Masculino 80.6% | modelo | 76 | 120 | ⚖️ equilibrado | USD 686 |
-| [[Renault Koleos]] | 35-44 | Masculino 68.1% | modelo | 57 | 113 | ⚖️ equilibrado | USD 513 |
-| [[Renault Kardian]] | 35-44 | Masculino 73.5% | marca | 28 | 124 | ⚖️ equilibrado | USD 253 |
-| [[Renault Oroch]] | 25-34 | Masculino 77.4% | modelo | 24 | 80 | ⚖️ equilibrado | USD 216 |
-| [[Renault Duster]] | 35-44 | Masculino 73.5% | marca | 11 | 96 | 🔴 sobre-pautado | USD 98 |
-| [[Renault Boreal]] | 35-44 | Masculino 76.2% | modelo | 4 | 21 | ⚖️ equilibrado | USD 36 |
-| [[Renault Arkana]] | 35-44 | Masculino 73.5% | marca | 2 | 33 | ⚖️ equilibrado | USD 18 |
-| [[Renault Clio]] | 35-44 | Masculino 73.5% | marca | 1 | 29 | ⚖️ equilibrado | USD 8 |
-| [[Renault Kangoo]] | 35-44 | Masculino 73.5% | marca | 242 | 26 | ⚖️ equilibrado | — |
-| [[Renault Captur]] | 35-44 | Masculino 73.5% | marca | 154 | 0 | ⚖️ equilibrado | — |
-| [[Renault Stepway]] | 35-44 | Masculino 73.5% | marca | 125 | 0 | ⚖️ equilibrado | — |
-| [[Renault Logan]] | 35-44 | Masculino 73.5% | marca | 21 | 0 | ⚖️ equilibrado | — |
+| [[Comprador Renault]] | 35-44 | Masculino 74.7% | marca | | | | |
+| [[Renault Kwid]] | 25-34 | Masculino 72.0% | modelo | 83 | 136 | ⚖️ equilibrado | USD 726 |
+| [[Renault Master]] | 35-44 | Masculino 78.5% | modelo | 76 | 131 | ⚖️ equilibrado | USD 666 |
+| [[Renault Koleos]] | 35-44 | Masculino 69.6% | modelo | 57 | 122 | ⚖️ equilibrado | USD 498 |
+| [[Renault Kardian]] | 35-44 | Masculino 74.7% | marca | 28 | 124 | ⚖️ equilibrado | USD 245 |
+| [[Renault Oroch]] | 35-44 | Masculino 81.4% | modelo | 24 | 82 | ⚖️ equilibrado | USD 210 |
+| [[Renault Duster]] | 35-44 | Masculino 74.7% | marca | 11 | 96 | 🔴 sobre-pautado | USD 95 |
+| [[Renault Boreal]] | 35-44 | Masculino 77.6% | modelo | 4 | 21 | ⚖️ equilibrado | USD 35 |
+| [[Renault Arkana]] | 35-44 | Masculino 74.7% | marca | 2 | 33 | ⚖️ equilibrado | USD 18 |
+| [[Renault Clio]] | 35-44 | Masculino 74.7% | marca | 1 | 29 | ⚖️ equilibrado | USD 8 |
+| [[Renault Kangoo]] | 35-44 | Masculino 74.7% | marca | 242 | 26 | ⚖️ equilibrado | — |
+| [[Renault Captur]] | 35-44 | Masculino 74.7% | marca | 154 | 0 | ⚖️ equilibrado | — |
+| [[Renault Stepway]] | 35-44 | Masculino 74.7% | marca | 125 | 0 | ⚖️ equilibrado | — |
+| [[Renault Logan]] | 35-44 | Masculino 74.7% | marca | 21 | 0 | ⚖️ equilibrado | — |
 
 ## [[Jetour]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador Jetour]] | 35-44 | Masculino 66.2% | marca | | | | |
-| [[Jetour X50]] | 25-34 | Masculino 67.2% | modelo | 291 | 80 | 🟢 sub-pautado | USD 988 |
-| [[Jetour Dashing]] | 35-44 | Masculino 69.5% | modelo | 243 | 175 | ⚖️ equilibrado | USD 825 |
-| [[Jetour X70]] | 65+ | Masculino 65.6% | modelo | 239 | 220 | ⚖️ equilibrado | USD 813 |
-| [[Jetour T2]] | 65+ | Masculino 61.7% | modelo | 219 | 206 | ⚖️ equilibrado | USD 743 |
-| [[Jetour T1]] | 65+ | Masculino 68.5% | modelo | 162 | 129 | ⚖️ equilibrado | USD 551 |
-| [[Jetour G700]] | 65+ | Masculino 50.9% | modelo | 46 | 23 | ⚖️ equilibrado | USD 155 |
-| [[Jetour X90]] | 65+ | Masculino 68.7% | modelo | 43 | 43 | ⚖️ equilibrado | — |
+| [[Comprador Jetour]] | 35-44 | Masculino 66.5% | marca | | | | |
+| [[Jetour X50]] | 25-34 | Masculino 67.5% | modelo | 291 | 88 | 🟢 sub-pautado | USD 1,054 |
+| [[Jetour Dashing]] | 35-44 | Masculino 68.9% | modelo | 243 | 179 | ⚖️ equilibrado | USD 880 |
+| [[Jetour X70]] | 35-44 | Masculino 63.7% | modelo | 239 | 225 | ⚖️ equilibrado | USD 867 |
+| [[Jetour T2]] | 65+ | Masculino 59.9% | modelo | 219 | 213 | ⚖️ equilibrado | USD 793 |
+| [[Jetour T1]] | 65+ | Masculino 68.1% | modelo | 162 | 134 | ⚖️ equilibrado | USD 588 |
+| [[Jetour G700]] | 65+ | Masculino 56.4% | modelo | 46 | 27 | ⚖️ equilibrado | USD 165 |
+| [[Jetour X90]] | 65+ | Masculino 56.5% | modelo | 43 | 43 | ⚖️ equilibrado | — |
 
 ## [[Mitsubishi]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador Mitsubishi]] | 35-44 | Masculino 81.1% | marca | | | | |
-| [[Mitsubishi L200]] | 35-44 | Masculino 83.2% | modelo | 190 | 116 | ⚖️ equilibrado | USD 1,945 |
-| [[Mitsubishi Montero Sport]] | 65+ | Masculino 76.5% | modelo | 66 | 76 | ⚖️ equilibrado | USD 675 |
-| [[Mitsubishi Eclipse Cross]] | 65+ | Masculino 65.0% | modelo | 17 | 48 | 🔴 sobre-pautado | USD 173 |
-| [[Mitsubishi Outlander]] | 45-54 | Masculino 80.9% | modelo | 6 | 26 | 🔴 sobre-pautado | USD 61 |
-| [[Mitsubishi Destinator]] | 35-44 | Masculino 87.6% | modelo | 3 | 20 | 🔴 sobre-pautado | USD 32 |
-| [[Mitsubishi Asx]] | 35-44 | Masculino 81.1% | marca | 74 | 0 | ⚖️ equilibrado | — |
-| [[Mitsubishi Mirage]] | 35-44 | Masculino 81.1% | marca | 50 | 14 | ⚖️ equilibrado | — |
+| [[Comprador Mitsubishi]] | 65+ | Masculino 75.3% | marca | | | | |
+| [[Mitsubishi L200]] | 25-34 | Masculino 80.7% | modelo | 190 | 125 | ⚖️ equilibrado | USD 2,087 |
+| [[Mitsubishi Montero Sport]] | 65+ | Masculino 69.7% | modelo | 66 | 86 | ⚖️ equilibrado | USD 725 |
+| [[Mitsubishi Eclipse Cross]] | 65+ | Masculino 56.7% | modelo | 17 | 48 | 🔴 sobre-pautado | USD 186 |
+| [[Mitsubishi Outlander]] | 45-54 | Masculino 81.3% | modelo | 6 | 26 | 🔴 sobre-pautado | USD 65 |
+| [[Mitsubishi Destinator]] | 35-44 | Masculino 86.7% | modelo | 3 | 20 | 🔴 sobre-pautado | USD 34 |
+| [[Mitsubishi Asx]] | 65+ | Masculino 75.3% | marca | 74 | 0 | ⚖️ equilibrado | — |
+| [[Mitsubishi Mirage]] | 65+ | Masculino 75.3% | marca | 50 | 14 | ⚖️ equilibrado | — |
 
 ## [[GWM]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador GWM]] | 35-44 | Masculino 78.0% | marca | | | | |
-| [[GWM Haval H6]] | 35-44 | Masculino 73.0% | modelo | 295 | 196 | ⚖️ equilibrado | USD 1,431 |
-| [[GWM Haval Jolion]] | 35-44 | Masculino 80.6% | modelo | 193 | 168 | ⚖️ equilibrado | USD 937 |
-| [[GWM Poer]] | 35-44 | Masculino 84.2% | modelo | 101 | 112 | ⚖️ equilibrado | USD 490 |
-| [[GWM Tank 400]] | 35-44 | Masculino 86.0% | modelo | 95 | 97 | ⚖️ equilibrado | USD 460 |
-| [[GWM Haval H9]] | 65+ | Masculino 67.0% | modelo | 70 | 47 | ⚖️ equilibrado | USD 338 |
-| [[GWM Wingle]] | 35-44 | Masculino 78.0% | marca | 44 | 12 | 🟢 sub-pautado | USD 215 |
-| [[GWM Tank 300]] | 35-44 | Masculino 78.0% | marca | 34 | 38 | ⚖️ equilibrado | USD 165 |
-| [[GWM Tank 500]] | 35-44 | Masculino 78.0% | marca | 19 | 10 | ⚖️ equilibrado | USD 93 |
-| [[GWM Haval H7]] | 65+ | Masculino 65.2% | modelo | 13 | 49 | 🔴 sobre-pautado | USD 63 |
-| [[GWM Ora]] | 35-44 | Masculino 80.6% | modelo | 6 | 53 | 🔴 sobre-pautado | USD 30 |
+| [[Comprador GWM]] | 35-44 | Masculino 77.3% | marca | | | | |
+| [[GWM Haval H6]] | 35-44 | Masculino 73.1% | modelo | 295 | 196 | ⚖️ equilibrado | USD 1,414 |
+| [[GWM Haval Jolion]] | 35-44 | Masculino 80.4% | modelo | 193 | 171 | ⚖️ equilibrado | USD 926 |
+| [[GWM Poer]] | 35-44 | Masculino 82.6% | modelo | 101 | 114 | ⚖️ equilibrado | USD 484 |
+| [[GWM Tank 400]] | 35-44 | Masculino 82.7% | modelo | 95 | 100 | ⚖️ equilibrado | USD 455 |
+| [[GWM Haval H9]] | 65+ | Masculino 68.8% | modelo | 70 | 49 | ⚖️ equilibrado | USD 334 |
+| [[GWM Wingle]] | 35-44 | Masculino 77.3% | marca | 44 | 12 | 🟢 sub-pautado | USD 213 |
+| [[GWM Tank 300]] | 35-44 | Masculino 77.3% | marca | 34 | 38 | ⚖️ equilibrado | USD 163 |
+| [[GWM Tank 500]] | 35-44 | Masculino 77.3% | marca | 19 | 10 | ⚖️ equilibrado | USD 92 |
+| [[GWM Haval H7]] | 65+ | Masculino 69.3% | modelo | 13 | 57 | 🔴 sobre-pautado | USD 63 |
+| [[GWM Ora]] | 35-44 | Masculino 79.9% | modelo | 6 | 53 | 🔴 sobre-pautado | USD 29 |
 
 ## [[Renew]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador Renew]] | 35-44 | Masculino 82.0% | marca | | | | |
-| [[Renew Jetour]] | 35-44 | Masculino 79.5% | modelo | 31 | 68 | ⚖️ equilibrado | USD 200 |
-| [[Renew Renault]] | 35-44 | Masculino 73.9% | modelo | 23 | 78 | ⚖️ equilibrado | USD 149 |
-| [[Renew GWM]] | 35-44 | Masculino 90.1% | modelo | 21 | 42 | ⚖️ equilibrado | USD 136 |
-| [[Renew Chevrolet]] | 25-34 | Masculino 77.5% | modelo | 16 | 42 | ⚖️ equilibrado | USD 103 |
-| [[Renew Kia]] | 25-34 | Masculino 78.7% | modelo | 14 | 46 | ⚖️ equilibrado | USD 91 |
-| [[Renew Nissan]] | 35-44 | Masculino 82.0% | marca | 13 | 22 | ⚖️ equilibrado | USD 84 |
-| [[Renew Volkswagen]] | 25-34 | Masculino 90.9% | modelo | 13 | 20 | ⚖️ equilibrado | USD 84 |
-| [[Renew SsangYong]] | 35-44 | Masculino 87.9% | modelo | 10 | 24 | ⚖️ equilibrado | USD 65 |
-| [[Renew Jeep]] | 45-54 | Masculino 72.5% | modelo | 7 | 14 | ⚖️ equilibrado | USD 46 |
-| [[Renew Toyota]] | 35-44 | Masculino 82.0% | marca | 7 | 17 | ⚖️ equilibrado | USD 46 |
-| [[Renew Ford]] | 35-44 | Masculino 85.0% | modelo | 7 | 19 | ⚖️ equilibrado | USD 46 |
-| [[Renew Hyundai]] | 35-44 | Masculino 66.6% | modelo | 6 | 29 | ⚖️ equilibrado | USD 38 |
-| [[Renew Honda]] | 35-44 | Masculino 93.3% | modelo | 6 | 14 | ⚖️ equilibrado | USD 38 |
-| [[Renew JAC]] | 35-44 | Masculino 94.6% | modelo | 6 | 8 | ⚖️ equilibrado | USD 38 |
-| [[Renew Fiat]] | 25-34 | Masculino 78.0% | modelo | 6 | 9 | ⚖️ equilibrado | USD 38 |
-| [[Renew Mini]] | 35-44 | Masculino 82.0% | marca | 6 | 14 | ⚖️ equilibrado | USD 38 |
-| [[Renew Peugeot]] | 45-54 | Masculino 86.5% | modelo | 5 | 31 | 🔴 sobre-pautado | USD 32 |
-| [[Renew Usados]] | 35-44 | Masculino 86.2% | modelo | 149 | 69 | 🔴 sobre-pautado | — |
-| [[Renew Mitsubishi]] | 35-44 | Masculino 82.0% | marca | 2 | 8 | ⚖️ equilibrado | — |
+| [[Comprador Renew]] | 35-44 | Masculino 81.9% | marca | | | | |
+| [[Renew Jetour]] | 35-44 | Masculino 78.5% | modelo | 31 | 77 | ⚖️ equilibrado | USD 207 |
+| [[Renew Renault]] | 25-34 | Masculino 68.9% | modelo | 23 | 83 | ⚖️ equilibrado | USD 154 |
+| [[Renew GWM]] | 25-34 | Masculino 82.5% | modelo | 21 | 45 | ⚖️ equilibrado | USD 141 |
+| [[Renew Chevrolet]] | 25-34 | Masculino 80.8% | modelo | 16 | 44 | ⚖️ equilibrado | USD 107 |
+| [[Renew Kia]] | 25-34 | Masculino 81.2% | modelo | 14 | 53 | ⚖️ equilibrado | USD 94 |
+| [[Renew Nissan]] | 35-44 | Masculino 81.9% | marca | 13 | 24 | ⚖️ equilibrado | USD 87 |
+| [[Renew Volkswagen]] | 25-34 | Masculino 91.3% | modelo | 13 | 20 | 🟢 sub-pautado | USD 87 |
+| [[Renew SsangYong]] | 35-44 | Masculino 87.9% | modelo | 10 | 25 | ⚖️ equilibrado | USD 67 |
+| [[Renew Jeep]] | 25-34 | Masculino 76.8% | modelo | 7 | 19 | ⚖️ equilibrado | USD 47 |
+| [[Renew Toyota]] | 35-44 | Masculino 81.9% | marca | 7 | 17 | ⚖️ equilibrado | USD 47 |
+| [[Renew Ford]] | 45-54 | Masculino 86.2% | modelo | 7 | 23 | ⚖️ equilibrado | USD 47 |
+| [[Renew Hyundai]] | 35-44 | Masculino 70.2% | modelo | 6 | 36 | ⚖️ equilibrado | USD 40 |
+| [[Renew Honda]] | 45-54 | Masculino 95.6% | modelo | 6 | 15 | ⚖️ equilibrado | USD 40 |
+| [[Renew JAC]] | 35-44 | Masculino 91.7% | modelo | 6 | 12 | ⚖️ equilibrado | USD 40 |
+| [[Renew Fiat]] | 25-34 | Masculino 78.0% | modelo | 6 | 9 | ⚖️ equilibrado | USD 40 |
+| [[Renew Mini]] | 35-44 | Masculino 81.9% | marca | 6 | 16 | ⚖️ equilibrado | USD 40 |
+| [[Renew Peugeot]] | 45-54 | Masculino 84.0% | modelo | 5 | 39 | 🔴 sobre-pautado | USD 33 |
+| [[Renew Usados]] | 35-44 | Masculino 84.1% | modelo | 149 | 126 | 🔴 sobre-pautado | — |
+| [[Renew Mitsubishi]] | 35-44 | Masculino 81.9% | marca | 2 | 8 | ⚖️ equilibrado | — |
 
 ## [[Soueast]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador Soueast]] | 35-44 | Masculino 76.8% | marca | | | | |
-| [[Soueast S06]] | 35-44 | Masculino 79.1% | modelo | 143 | 94 | ⚖️ equilibrado | USD 1,578 |
-| [[Soueast S08]] | 35-44 | Masculino 70.3% | modelo | 39 | 53 | ⚖️ equilibrado | USD 430 |
-| [[Soueast S09]] | 35-44 | Masculino 78.4% | modelo | 26 | 44 | ⚖️ equilibrado | USD 287 |
-| [[Soueast S07]] | 35-44 | Masculino 74.7% | modelo | 16 | 44 | 🔴 sobre-pautado | USD 176 |
+| [[Comprador Soueast]] | 35-44 | Masculino 75.6% | marca | | | | |
+| [[Soueast S06]] | 35-44 | Masculino 79.4% | modelo | 143 | 71 | ⚖️ equilibrado | USD 1,584 |
+| [[Soueast S08]] | 35-44 | Masculino 68.6% | modelo | 39 | 47 | ⚖️ equilibrado | USD 432 |
+| [[Soueast S09]] | 45-54 | Masculino 74.5% | modelo | 26 | 35 | ⚖️ equilibrado | USD 288 |
+| [[Soueast S07]] | 35-44 | Masculino 74.9% | modelo | 16 | 55 | 🔴 sobre-pautado | USD 176 |
 
 ## [[JAC]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador JAC]] | 35-44 | Masculino 86.6% | marca | | | | |
-| [[JAC X200]] | 35-44 | Masculino 90.6% | modelo | 36 | 67 | ⚖️ equilibrado | USD 540 |
-| [[JAC Sunray]] | 45-54 | Masculino 87.8% | modelo | 17 | 30 | ⚖️ equilibrado | USD 256 |
-| [[JAC LD250]] | 35-44 | Masculino 89.0% | modelo | 17 | 17 | 🟢 sub-pautado | USD 256 |
-| [[JAC T9]] | 35-44 | Masculino 89.6% | modelo | 14 | 100 | 🔴 sobre-pautado | USD 211 |
-| [[JAC T8]] | 35-44 | Masculino 95.9% | modelo | 14 | 42 | ⚖️ equilibrado | USD 211 |
-| [[JAC E30X]] | 35-44 | Masculino 88.0% | modelo | 12 | 37 | ⚖️ equilibrado | USD 179 |
-| [[JAC RF8]] | 35-44 | Masculino 85.6% | modelo | 11 | 53 | ⚖️ equilibrado | USD 166 |
-| [[JAC LD123]] | 25-34 | Masculino 90.5% | modelo | 9 | 14 | ⚖️ equilibrado | USD 136 |
-| [[JAC D8Bs0]] | 35-44 | Masculino 86.6% | marca | 8 | 0 | 🟢 sub-pautado | USD 120 |
-| [[JAC JS4]] | 35-44 | Masculino 70.1% | modelo | 7 | 70 | 🔴 sobre-pautado | USD 104 |
-| [[JAC LE420]] | 35-44 | Masculino 88.4% | modelo | 6 | 7 | ⚖️ equilibrado | USD 91 |
-| [[JAC E-JS1]] | 35-44 | Masculino 86.6% | marca | 0 | 16 | ⚖️ equilibrado | — |
+| [[Comprador JAC]] | 35-44 | Masculino 84.6% | marca | | | | |
+| [[JAC X200]] | 35-44 | Masculino 87.6% | modelo | 36 | 67 | ⚖️ equilibrado | USD 522 |
+| [[JAC Sunray]] | 35-44 | Masculino 87.6% | modelo | 17 | 22 | 🟢 sub-pautado | USD 248 |
+| [[JAC LD250]] | 35-44 | Masculino 79.9% | modelo | 17 | 13 | 🟢 sub-pautado | USD 248 |
+| [[JAC T9]] | 35-44 | Masculino 89.3% | modelo | 14 | 92 | 🔴 sobre-pautado | USD 204 |
+| [[JAC T8]] | 35-44 | Masculino 94.8% | modelo | 14 | 37 | ⚖️ equilibrado | USD 204 |
+| [[JAC E30X]] | 35-44 | Masculino 87.2% | modelo | 12 | 33 | ⚖️ equilibrado | USD 173 |
+| [[JAC RF8]] | 35-44 | Masculino 85.6% | modelo | 11 | 38 | ⚖️ equilibrado | USD 160 |
+| [[JAC LD123]] | 25-34 | Masculino 85.6% | modelo | 9 | 12 | 🟢 sub-pautado | USD 132 |
+| [[JAC D8Bs0]] | 35-44 | Masculino 84.6% | marca | 8 | 0 | 🟢 sub-pautado | USD 116 |
+| [[JAC JS4]] | 35-44 | Masculino 66.8% | modelo | 7 | 68 | 🔴 sobre-pautado | USD 101 |
+| [[JAC LE420]] | 35-44 | Masculino 84.6% | marca | 6 | 6 | ⚖️ equilibrado | USD 88 |
+| [[JAC E-JS1]] | 35-44 | Masculino 84.6% | marca | 0 | 15 | ⚖️ equilibrado | — |
 
 ## [[JMEV]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador JMEV]] | 35-44 | Masculino 83.7% | marca | | | | |
-| [[JMEV EV3]] | 35-44 | Masculino 81.7% | modelo | 41 | 17 | ⚖️ equilibrado | USD 299 |
-| [[JMEV EV2]] | 35-44 | Masculino 84.3% | modelo | 14 | 16 | ⚖️ equilibrado | USD 102 |
+| [[Comprador JMEV]] | 35-44 | Masculino 78.9% | marca | | | | |
+| [[JMEV EV3]] | 35-44 | Masculino 79.5% | modelo | 41 | 19 | ⚖️ equilibrado | USD 556 |
+| [[JMEV EV2]] | 25-34 | Masculino 78.5% | modelo | 14 | 19 | ⚖️ equilibrado | USD 190 |
 
 ## [[Leapmotor]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador Leapmotor]] | 35-44 | Masculino 80.8% | marca | | | | |
-| [[Leapmotor C10]] | 45-54 | Masculino 78.5% | modelo | 9 | 93 | ⚖️ equilibrado | USD 496 |
-| [[Leapmotor T03]] | 35-44 | Masculino 83.2% | modelo | 4 | 63 | ⚖️ equilibrado | USD 220 |
-| [[Leapmotor C16]] | 35-44 | Masculino 80.8% | marca | 4 | 18 | 🟢 sub-pautado | USD 220 |
-| [[Leapmotor C11]] | 35-44 | Masculino 80.8% | marca | 8 | 43 | 🔴 sobre-pautado | — |
+| [[Comprador Leapmotor]] | 35-44 | Masculino 77.8% | marca | | | | |
+| [[Leapmotor C10]] | 65+ | Masculino 74.4% | modelo | 9 | 93 | ⚖️ equilibrado | USD 512 |
+| [[Leapmotor T03]] | 45-54 | Masculino 88.3% | modelo | 4 | 63 | ⚖️ equilibrado | USD 227 |
+| [[Leapmotor C16]] | 35-44 | Masculino 77.8% | marca | 4 | 17 | 🟢 sub-pautado | USD 227 |
+| [[Leapmotor C11]] | 35-44 | Masculino 77.8% | marca | 8 | 43 | 🔴 sobre-pautado | — |
 
 ## [[Zeekr]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador Zeekr]] | 65+ | Masculino 71.4% | marca | | | | |
-| [[Zeekr X]] | 65+ | Masculino 63.8% | modelo | 12 | 64 | ⚖️ equilibrado | USD 504 |
-| [[Zeekr 001]] | 35-44 | Masculino 78.8% | modelo | 4 | 65 | 🔴 sobre-pautado | USD 168 |
-| [[Zeekr 7X]] | 65+ | Masculino 68.6% | modelo | 4 | 21 | ⚖️ equilibrado | USD 168 |
+| [[Comprador Zeekr]] | 65+ | Masculino 66.0% | marca | | | | |
+| [[Zeekr X]] | 65+ | Masculino 66.1% | modelo | 12 | 64 | ⚖️ equilibrado | USD 532 |
+| [[Zeekr 001]] | 65+ | Masculino 69.5% | modelo | 4 | 65 | 🔴 sobre-pautado | USD 177 |
+| [[Zeekr 7X]] | 65+ | Masculino 63.4% | modelo | 4 | 21 | ⚖️ equilibrado | USD 177 |
 
 ## [[XPeng]]
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Comprador XPeng]] | 65+ | Masculino 55.0% | marca | | | | |
-| [[XPeng G9]] | 65+ | Masculino 57.5% | modelo | 1 | 25 | ⚖️ equilibrado | USD 598 |
+| [[Comprador XPeng]] | 65+ | Masculino 51.6% | marca | | | | |
+| [[XPeng G9]] | 65+ | Masculino 54.6% | modelo | 1 | 25 | ⚖️ equilibrado | USD 327 |
 
 ## Segmentos (tipo de vehículo)
 

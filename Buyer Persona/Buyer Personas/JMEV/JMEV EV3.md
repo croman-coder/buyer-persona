@@ -6,7 +6,7 @@ age_range: 35-44
 gender: Masculino
 locations:
 - Asunción
-created: '2026-11-01'
+created: '2026-11-26'
 tags:
 - buyer-persona
 - marketing
@@ -20,7 +20,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-03 → 2026-11-01 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -28,25 +28,25 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (32.7% de los contactos) · perfil propio del modelo
-- **Género predominante:** Masculino (81.7%)
+- **Edad:** 35-44 (29.5% de los contactos) · perfil propio del modelo
+- **Género predominante:** Masculino (79.5%)
 - **Ubicación:** Asunción
-- **Período leído:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `JMEV EV3`
 - **Marca:** [[Comprador JMEV|JMEV]]
 - **Tipo de vehículo:** Eléctrico
 - **Ventas reales (ERP):** 46 unidades desde 2018 · últimos 12 meses: 41 · últimos 90 días: 11
-- **Pauta real (90 días):** 17 anuncios (9 activos)
-- **Brecha pauta/venta:** equilibrado ⚖️ — 74.5% de las ventas de la marca (12 meses) vs 51.5% de sus anuncios (ERP hasta 2026-09-11)
+- **Pauta real (90 días):** 19 anuncios (3 activos)
+- **Brecha pauta/venta:** equilibrado ⚖️ — 74.5% de las ventas de la marca (12 meses) vs 50.0% de sus anuncios (ERP hasta 2026-09-11)
   _Cómo se decide: **sub-pautado** si el modelo pone ≥5 % de las ventas de la marca y tiene menos de la mitad de anuncios que de ventas (escalar); **sobre-pautado** si pone ≥5 % de los anuncios y vende menos de la mitad de eso (revisar); **equilibrado** si no pasa ninguna de las dos._
 - **Ticket promedio (ERP, facturado):** USD 13,978
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 17,5 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,10×).
-- **Lo que más las atrae:** anuncios de *probar antes de comprar (test drive)* (18,3 % de mujeres contra 14,4 % del modelo).
-- **Lo que más atrae a los mayores de 55:** *probar antes de comprar (test drive)* (26,9 % contra 19,3 % del modelo).
+- **Meta:** ellas son el 23,7 % de los clics; con el mismo anuncio contactan 0,88× lo que ellos, pero con 2 conjuntos todavía es una tendencia.
+- **Lo que más las atrae:** anuncios de *probar antes de comprar (test drive)* (25,4 % de mujeres contra 19,1 % del modelo).
+- **Lo que más atrae a los mayores de 55:** *probar antes de comprar (test drive)* (39,2 % contra 27,2 % del modelo).
 - **Quién paga (ERP, 12 meses):** el 2,4 % de sus 41 ventas a cliente final las facturó una empresa.
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — JMEV]]
@@ -58,21 +58,21 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción
-- **Fuente edad/género:** anuncios de Meta que nombran a **JMEV EV3** (707 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 81.7%
-- **Distribución de edad (Meta):** 35-44: 32.7%, 25-34: 24.9%, 45-54: 17.8%, 65+: 9.3%, 18-24: 8.5%, 55-64: 6.8%
+- **Fuente edad/género:** anuncios de Meta que nombran a **JMEV EV3** (1,326 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 79.5%
+- **Distribución de edad (Meta):** 35-44: 29.5%, 25-34: 25.9%, 45-54: 15.5%, 65+: 12.7%, 18-24: 8.6%, 55-64: 7.8%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🎯 Intereses y Comportamientos
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (17 anuncios reales leídos):
-- Autos eléctricos y ahorro de combustible · 76.5% de los anuncios
-- Diseño y estatus · 41.2% de los anuncios
-- Garantía y respaldo posventa · 35.3% de los anuncios
-- Probar antes de comprar (test drive) · 29.4% de los anuncios
-- Tecnología y conectividad · 29.4% de los anuncios
-- Financiación en cuotas · 23.5% de los anuncios
+**Intereses observados** (19 anuncios reales leídos):
+- Autos eléctricos y ahorro de combustible · 78.9% de los anuncios
+- Diseño y estatus · 42.1% de los anuncios
+- Garantía y respaldo posventa · 36.8% de los anuncios
+- Probar antes de comprar (test drive) · 31.6% de los anuncios
+- Financiación en cuotas · 26.3% de los anuncios
+- Tecnología y conectividad · 26.3% de los anuncios
 
 > _Meta ya no expone intereses declarados de la audiencia (Audience Insights cerró en 2021); esto es lo que el público ve y con lo que interactúa._
 
@@ -81,7 +81,7 @@ _Qué es: los temas que aparecen en los anuncios que este público ve y clickea.
 - **NSE estimado:** C- / D (medio-bajo)
 - **Señales que se usaron:**
   - ticket promedio USD 13,978 (entrada)
-  - 17.6% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 15.4% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -105,7 +105,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!warning] 🔴 Dolores y Frustraciones
 
-> _De dónde sale: del texto de 17 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
+> _De dónde sale: del texto de 19 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
 >
 > - Ansiedad de autonomía/carga: evalúa km reales y tiempo de carga antes de decidir
 > - Compara el valor de la cuota mensual, no solo el precio de lista
@@ -132,8 +132,8 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Oferta:** la planilla de acciones comerciales cargada es de septiembre y ya venció (último dato: descuento hasta USD 500). No usar el descuento en el copy hasta cargar la de este mes.
 > **Formato:** Para la próxima pauta de formularios: **imagen (gráfica) con versión vertical (9:16)**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar el video para seguir comparando. Detalle: [[🎬 Materiales que funcionan — JMEV]].
 > **Públicos hoy:** los 5 adsets activos van a público frío (4 con Advantage+). Sumar retargeting (formulario abierto sin enviar, visitantes web) y la base de compradores del ERP.
-> **Presupuesto sugerido:** ~USD 299/mes (hoy ~USD 207/mes según su peso en anuncios) → ~433 leads/mes al CPL actual de la marca (USD 0.69).
-> _Base del cálculo: 74.5% de las ventas de la marca sobre USD 401/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
+> **Presupuesto sugerido:** ~USD 556/mes (hoy ~USD 373/mes según su peso en anuncios) → ~617 leads/mes al CPL actual de la marca (USD 0.9).
+> _Base del cálculo: 74.5% de las ventas de la marca sobre USD 746/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -141,29 +141,30 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — JMEV (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 1,736
+> **Total de leads de la marca en la ventana:** 2,487
 > **Pidieron este modelo:** 0 de esos leads (0.0 %)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — JMEV (90 días)
 
-> **Leads:** 1,903 → **convertidos:** 3 (0.2%)
-> **Por canal:** Meta madre 1,894, Otros canales 9
-> **Deals:** 31 — ganados 0, perdidos 1, en proceso 30 (win rate 0.0%)
+> **Leads:** 2,609 → **convertidos:** 4 (0.2%)
+> **Por canal:** Meta madre 2,595, Otros canales 14
+> **Deals:** 43 — ganados 1, perdidos 1, en proceso 41 (win rate 50.0%)
+> **Monto ganado:** USD 14,990 · ticket promedio USD 14,990
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
 
 
 > [!danger] ⚔️ Precio de mercado y competencia directa — uso interno (Datacar)
 
-> **Precio de lista:** USD 13,990 · segmento B-HATCHBACK · tercio más barato
+> **Precio de lista:** USD 14,990 · segmento B-HATCHBACK · tercio más barato
 > **Competencia directa (±25% de precio):**
-> - CHEVROLET ONIX 1.0T LT AT — USD 13,990 (+0%) · Grupo Garden
-> - CITROËN C3 LIVE MT — USD 13,990 (+0%) · Automaq
-> - SUZUKI SWIFT GLX MT — USD 13,490 (-4%) · Chacomer
-> - HYUNDAI HB20 1.0 Flex MT — USD 12,990 (-7%) · Automotor
-> - FIAT ARGO Drive 1.0 MT (2027) — USD 12,500 (-11%) · Grupo Garden
-> - MG MG3 Híbrido Autorecargable — USD 15,500 (+11%) · Condor
+> - HYUNDAI HB20 1.6 Nafta AT — USD 14,990 (+0%) · Automotor
+> - CITROËN C3 FEEL MT — USD 14,990 (+0%) · Automaq
+> - MG MG3 Híbrido Autorecargable — USD 15,500 (+3%) · Condor
+> - FIAT ARGO Trekking 1.3 AT (2027) — USD 15,990 (+7%) · Grupo Garden
+> - CHEVROLET ONIX 1.0T LT AT — USD 13,990 (-7%) · Grupo Garden
+> - SUZUKI SWIFT GLX AT — USD 15,990 (+7%) · Chacomer
 > Detalle completo: [[💰 Precios Mercado 0km (Datacar)]]. _No usar en copies públicos._
 
 
@@ -184,7 +185,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-01 06:40*
+*Generado el 2026-11-26 06:48*
 
 ## 🔗 Contenido Relacionado
 

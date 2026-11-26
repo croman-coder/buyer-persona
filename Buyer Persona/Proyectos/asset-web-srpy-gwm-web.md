@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: 52a96ee3420bc195e679d806c4f7a45d5efa1464b388ae7148e4bf7bce2a70c2
+firma: aebbfde793aae552c2c686891936593dbddae03e07805c3f5a4dda5dcc12bdcb
 git_rama: main
 git_remoto: https://github.com/croman-coder/gwmweb.git
-git_sin_subir: 0
-git_ultimo_commit: '2026-10-15 a70489b fix: quitar menciones de país en los textos
-  públicos del ORA 5'
+git_sin_subir: 1
+git_ultimo_commit: '2026-11-24 78e73ed feat: redirecciones del sitio viejo y HSTS
+  para el traslado de gwm.com.py (#1)'
 hijos: []
 nombre: GWM WEB
 resumen: null
@@ -18,7 +18,7 @@ stack:
 - node
 - web
 tipo: proyecto
-ultima_actividad: '2026-10-15'
+ultima_actividad: '2026-11-24'
 ---
 
 <!-- hermes:inicio -->
@@ -27,10 +27,10 @@ ultima_actividad: '2026-10-15'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-15 |
+| Última actividad | 2026-11-24 |
 | Stack | docker, git, node, web |
 | Rama | main |
-| Último commit | 2026-10-15 a70489b fix: quitar menciones de país en los textos públicos del ORA 5 |
-| Sin subir | 0 |
+| Último commit | 2026-11-24 78e73ed feat: redirecciones del sitio viejo y HSTS para el traslado de gwm.com.py (#1) |
+| Sin subir | 1 |
 | Ruta | `/home/croman/Escritorio/ASSET WEB SRPY/GWM WEB` |
 <!-- hermes:fin -->

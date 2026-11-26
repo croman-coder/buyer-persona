@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: eb520c2155a5c5584b5a5e14ccb37bd1c8f6d227ca55d30261c868e686f34abd
+firma: 46b9c7d725b55cfc7b3c73618666d89fdc1097d1d599386919ddfea9bd034884
 git_rama: main
 git_remoto: https://github.com/croman-coder/monitoreo-srpy.git
 git_sin_subir: 0
-git_ultimo_commit: '2026-10-28 73933ea feat: vigía de túneles de Cloudflare con aviso
-  por ntfy'
+git_ultimo_commit: '2026-11-19 d7f94ab fix(ufw): el 3002 (Compras) queda abierto en
+  la LAN: se usa por IP'
 hijos: []
 nombre: MONITOREO SRPY
 resumen: Proyecto en /home/croman/Escritorio/MONITOREO SRPY. Basado en Python.
@@ -16,7 +16,7 @@ stack:
 - git
 - python
 tipo: proyecto
-ultima_actividad: '2026-10-28'
+ultima_actividad: '2026-11-19'
 ---
 
 <!-- hermes:inicio -->
@@ -25,10 +25,10 @@ ultima_actividad: '2026-10-28'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-28 |
+| Última actividad | 2026-11-19 |
 | Stack | git, python |
 | Rama | main |
-| Último commit | 2026-10-28 73933ea feat: vigía de túneles de Cloudflare con aviso por ntfy |
+| Último commit | 2026-11-19 d7f94ab fix(ufw): el 3002 (Compras) queda abierto en la LAN: se usa por IP |
 | Sin subir | 0 |
 | Ruta | `/home/croman/Escritorio/MONITOREO SRPY` |
 <!-- hermes:fin -->

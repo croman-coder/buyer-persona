@@ -14,15 +14,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Familia y espacio, Garantía y respaldo posventa, Probar antes de comprar (test drive), Seguridad y asistencias a la conducción
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Garantía y respaldo posventa, Familia y espacio, Probar antes de comprar (test drive), Seguridad y asistencias a la conducción
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 235 caracteres
 ```
 🚗 Hyundai usados certificados
 ✅ Financiación: planes y formas de pago a tu medida.
-✅ Espacio y comodidad para viajar en familia.
 ✅ Usado certificado: revisado y con el respaldo de Renew.
+✅ Espacio y comodidad para viajar en familia.
 
 Coordiná tu visita y probalo antes de decidir 👇
 ```

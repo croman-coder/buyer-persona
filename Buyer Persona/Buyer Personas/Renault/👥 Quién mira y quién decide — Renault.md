@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: Renault
-periodo_meta: 2026-08-03 a 2026-11-01
-created: 2026-11-01
+periodo_meta: 2026-08-28 a 2026-11-26
+created: 2026-11-26
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,11 +12,10 @@ tags:
 # 👥 Quién mira y quién decide — Renault
 
 > [!summary] En una línea
-> En Meta, ellas son el 26,8 % de los clics y contactan igual que ellos con el mismo anuncio (1,02×). El 39,6 % de las compras a cliente final las factura una empresa. En el 0,8 % de los chats el cliente nombra a otra persona.
+> En Meta, ellas son el 24,5 % de los clics y contactan igual que ellos con el mismo anuncio (1,07×). El 39,6 % de las compras a cliente final las factura una empresa. En el 1,5 % de los chats el cliente nombra a otra persona.
 
 > [!tip] 🎯 Qué hacer en Meta Ads
-> 1. **Una pieza que les hable a ellas, que son las que avanzan** — «Espacio para todos». Detalle en la sección 5.
-> 2. **Una pieza para quien compra a nombre de su empresa** — «Para tu empresa». Detalle en la sección 5.
+> 1. **Una pieza para quien compra a nombre de su empresa** — «Para tu empresa». Detalle en la sección 5.
 
 > [!question]- Cómo leer esta nota (abrir)
 > - **El Buyer Persona describe a quien compra. Esta nota agrega a los otros papeles**: quien investiga o influye, quien da el paso (deja el contacto) y quien paga.
@@ -28,23 +27,23 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-03** al **2026-11-01**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **Renault** | 26,8 % | 26,7 % | **1,02×** | 28 (ellas menos en 12) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renault Koleos|Renault Koleos]] | 33,1 % | 31,9 % | 1,02× | 11 (ellas menos en 6) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renault Master|Renault Master]] | 20,1 % | 18,0 % | 0,89× | 6 (ellas menos en 3) | Misma tendencia, con pocos conjuntos para confirmarlo |
-| [[Renault Oroch|Renault Oroch]] | 19,4 % | 23,0 % | 1,24× | 4 (ellas menos en 1) | Las que miran, contactan más que ellos |
-| [[Renault Boreal|Renault Boreal]] | 19,0 % | 23,8 % | 1,14× | 3 (ellas menos en 1) | Las que miran, contactan más que ellos |
+| **Renault** | 24,5 % | 25,4 % | **1,07×** | 25 (ellas menos en 9) | Sin diferencia: ellas y ellos contactan igual |
+| [[Renault Koleos|Renault Koleos]] | 29,1 % | 30,4 % | 1,15× | 9 (ellas menos en 5) | Las que miran, contactan más que ellos |
+| [[Renault Master|Renault Master]] | 22,1 % | 20,3 % | 0,94× | 5 (ellas menos en 2) | Sin diferencia: ellas y ellos contactan igual |
+| [[Renault Oroch|Renault Oroch]] | 15,3 % | 18,2 % | 1,14× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
+| [[Renault Boreal|Renault Boreal]] | 18,6 % | 22,4 % | 1,16× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 21,9 % | 16,8 % | 20,1 % | 20,0 % | 17,1 % | 14,9 % |
+| 22,1 % | 15,1 % | 19,5 % | 20,7 % | 17,8 % | 11,8 % |
 
-Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,84×).
+Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,91×).
 
 ## 2. ¿Qué le interesa a cada uno?
 
@@ -54,10 +53,9 @@ Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema su
 
 | Modelo | Tema del anuncio | 55+ en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Renault Koleos | Financiación en cuotas | 28,8 % | +7,2 | 9.717 (19) |
-| Renault Master | Seguridad y asistencias a la conducción | 24,7 % | +7,2 | 1.807 (8) |
+| Renault Master | Seguridad y asistencias a la conducción | 22,1 % | +6,9 | 2.170 (12) |
 
-**Lo que menos las atrae** (evitarlo en la pieza para ellas): Renault Oroch: familia y espacio (-7,8); Renault Master: seguridad y asistencias a la conducción (-4,8).
+**Lo que menos las atrae** (evitarlo en la pieza para ellas): Renault Master: seguridad y asistencias a la conducción (-7,0); Renault Koleos: financiación en cuotas (-6,4).
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -76,31 +74,16 @@ Cuando compra una empresa hay un **comité**: decide el dueño o un gerente, pag
 
 ## 4. ¿Quién más aparece en las conversaciones?
 
-Chats de **Messenger e Instagram** de las páginas de Renault y de sus asesores, del 2026-07-28 al 2026-10-26. Se cuenta en cuántos el cliente nombra a otra persona; no se guarda ningún mensaje. WhatsApp no deja leer el historial por API, así que no entra.
+Chats de **Messenger e Instagram** de las páginas de Renault y de sus asesores, del 2026-08-25 al 2026-11-23. Se cuenta en cuántos el cliente nombra a otra persona; no se guarda ningún mensaje. WhatsApp no deja leer el historial por API, así que no entra.
 
-- **976** chats con texto del cliente · **0,8 %** nombran a otra persona.
-  - empresa o socio: 8
+- **954** chats con texto del cliente · **1,5 %** nombran a otra persona.
+  - empresa o socio: 14
 
 _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más que cuántas veces._
 
 ## 5. 🎯 Cómo usarlo en Meta Ads
 
-### 5.1 Una pieza que les hable a ellas, que son las que avanzan
-
-**Por qué:** Ellas son solo el 19,4 % de los clics, pero las que hacen clic contactan 1,24× lo que ellos con el mismo anuncio: cuando la pieza les llega, avanzan. Más fuerte en Renault Oroch (1,24×).
-
-**Modelos donde más pesa:** Renault Oroch
-
-**La pieza (texto base, ajustar al tono de la marca):**
-
-> **Espacio para todos**
-> Traé a tu familia a conocerla: espacio, comodidad y lugar para todo lo del día a día.
-
-**Dónde ponerla:** Como un anuncio más en el conjunto del modelo, con el mismo formulario o WhatsApp. Sin cortar por género: si la pieza les habla, Meta se la muestra más a ellas solo.
-
-**Cómo medirla:** Ads Manager → Desglose → Por entrega → Edad y Sexo: que suba la parte de mujeres en los resultados sin subir el costo por resultado. Mirarlo después de 7 días y con al menos 30 resultados.
-
-### 5.2 Una pieza para quien compra a nombre de su empresa
+### 5.1 Una pieza para quien compra a nombre de su empresa
 
 **Por qué:** El 39,6 % de las compras a cliente final de Renault las factura una empresa (275 ventas en 12 meses). Más alto en Renault Master (68,1 %), Renault Kwid (50,6 %). Cuando compra una empresa, decide el dueño o un gerente y maneja otro: el mensaje de la persona (familia, estilo) no le habla a quien firma.
 
@@ -128,9 +111,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-03 a 2026-11-01, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: ventas a cliente final, 2025-09-11 a 2026-09-11.
-- Chats: Messenger e Instagram, lectura semanal (2026-10-26).
-- Generado el 2026-11-01 06:40 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Chats: Messenger e Instagram, lectura semanal (2026-11-23).
+- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[Renault|Volver a Renault]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

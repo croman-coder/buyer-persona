@@ -14,7 +14,7 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción, Ciudad del Este
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Tecnología y conectividad, Familia y espacio, Probar antes de comprar (test drive), Autos eléctricos y ahorro de combustible
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Tecnología y conectividad, Familia y espacio, Probar antes de comprar (test drive), Garantía y respaldo posventa
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 241 caracteres

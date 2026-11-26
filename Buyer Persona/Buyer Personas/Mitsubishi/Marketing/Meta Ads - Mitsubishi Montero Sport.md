@@ -15,15 +15,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 65+
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción, Ciudad del Este
-- **Temas que atraen** (para el creativo, no para segmentar): Garantía y respaldo posventa, Financiación en cuotas, Tecnología y conectividad, Probar antes de comprar (test drive), Seguridad y asistencias a la conducción
+- **Temas que atraen** (para el creativo, no para segmentar): Garantía y respaldo posventa, Financiación en cuotas, Probar antes de comprar (test drive), Tecnología y conectividad, Familia y espacio
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
-**Opción 1** · 249 caracteres
+**Opción 1** · 242 caracteres
 ```
 🚗 Mitsubishi Montero Sport
 ✅ Posventa oficial: service y repuestos originales de la marca.
 ✅ Financiación: planes y formas de pago a tu medida.
-✅ Tecnología y conectividad para el día a día, según la versión.
+✅ Test drive sin compromiso, el día y horario que elijas.
 
 Coordiná tu test drive sin compromiso 👇
 ```

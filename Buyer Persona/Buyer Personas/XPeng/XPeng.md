@@ -1,7 +1,7 @@
 ---
 type: moc-marca
 marca: XPeng
-created: 2026-11-01
+created: 2026-11-26
 tags:
   - moc
   - marca/xpeng
@@ -9,16 +9,16 @@ tags:
 
 # 🚗 XPeng
 
-> Generado el **2026-11-01 06:40** · 1 modelos con persona propia.
+> Generado el **2026-11-26 06:48** · 1 modelos con persona propia.
 
 ## 👤 Comprador de la marca
 
 - [[Comprador XPeng]]
-- **Inversión Meta:** ~USD 598/mes · CPL USD 2.72 · 659 leads en la ventana
+- **Inversión Meta:** ~USD 327/mes · CPL USD 2.3 · 427 leads en la ventana
 
 ## 👥 Quién mira y quién decide
 
-- En Meta, ellas son el 45,5 % de los clics; con el mismo anuncio contactan 0,88× lo que ellos, pero con 2 conjuntos todavía es una tendencia.
+- En Meta, ellas son el 50,5 % de los clics; con el mismo anuncio contactan 0,90× lo que ellos, pero con 2 conjuntos todavía es una tendencia.
 - **Qué hacer en Meta Ads y cómo leerlo:** [[👥 Quién mira y quién decide — XPeng]]
 
 ## 🎬 Materiales que mejor funcionan
@@ -33,7 +33,7 @@ tags:
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[XPeng G9]] | 65+ | Masculino 57.5% | modelo | 1 | 25 | ⚖️ equilibrado | USD 598 |
+| [[XPeng G9]] | 65+ | Masculino 54.6% | modelo | 1 | 25 | ⚖️ equilibrado | USD 327 |
 
 _Demo = de dónde sale edad/género: **modelo** (anuncios propios del modelo) o **marca** (heredado, pocos clics propios). Brecha: 🟢 sub-pautado = vende más de lo que se pauta, 🔴 sobre-pautado, 🆕 lanzamiento sin ventas en el ERP aún._
 

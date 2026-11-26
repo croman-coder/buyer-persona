@@ -15,15 +15,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción, San Lorenzo
-- **Temas que atraen** (para el creativo, no para segmentar): Tecnología y conectividad, Diseño y estatus, Seguridad y asistencias a la conducción, Financiación en cuotas, Probar antes de comprar (test drive)
+- **Temas que atraen** (para el creativo, no para segmentar): Tecnología y conectividad, Diseño y estatus, Financiación en cuotas, Seguridad y asistencias a la conducción, Probar antes de comprar (test drive)
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
-**Opción 1** · 226 caracteres
+**Opción 1** · 218 caracteres
 ```
 🚗 GWM Haval Jolion
 ✅ Tecnología y conectividad para el día a día, según la versión.
 ✅ Un diseño que se nota en cada detalle.
-✅ Seguridad y asistencias a la conducción, según la versión.
+✅ Financiación: planes y formas de pago a tu medida.
 
 Coordiná tu test drive sin compromiso 👇
 ```

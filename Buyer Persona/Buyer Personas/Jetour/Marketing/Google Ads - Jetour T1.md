@@ -20,8 +20,8 @@ tags: [marketing, google-ads]
 | 4 | Concesionario Oficial Jetour | 28 |
 | 5 | Agendá tu Test Drive | 20 |
 | 6 | Tecnología y Conectividad | 25 |
-| 7 | Diseño que se Nota | 18 |
-| 8 | Eficiencia en Cada Kilómetro | 28 |
+| 7 | Eficiencia en Cada Kilómetro | 28 |
+| 8 | Diseño que se Nota | 18 |
 | 9 | Financiación a tu Medida | 24 |
 | 10 | T1 0km | 6 |
 | 11 | Versiones y Equipamiento | 24 |
@@ -33,8 +33,8 @@ tags: [marketing, google-ads]
 |---|---|---|
 | 1 | Jetour T1: cotizá y agendá tu test drive en el concesionario oficial. | 69 |
 | 2 | Tecnología y conectividad que usás todos los días. Pedí tu cotización. | 70 |
-| 3 | Un diseño que se nota en cada detalle. Vení a conocerlo en persona. | 67 |
-| 4 | Consultá consumo, autonomía y costo de mantenimiento con un asesor. | 67 |
+| 3 | Consultá consumo, autonomía y costo de mantenimiento con un asesor. | 67 |
+| 4 | Un diseño que se nota en cada detalle. Vení a conocerlo en persona. | 67 |
 
 **URL visible:** `…/T1/Cotizar` (cada tramo, máx. 15 caracteres)
 

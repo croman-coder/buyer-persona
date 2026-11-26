@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 606650f7e81560ada312a245f9ff70aa2480c5f90004ec855398fc78a82b0bc8
+firma: a932ba8d0d3c8f9586873d3329d11034848f620db57cd97c5daa813e5aa670fa
 git_rama: main
 git_remoto: https://github.com/croman-coder/jmev-paraguay.git
 git_sin_subir: 0

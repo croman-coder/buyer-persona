@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: 4c087052dc328af74948ff6ff15b6751aa2d3b2bf79fe8c76cc31e17b43e0855
+estado: dormido
+firma: e7fb330edfb9eca8d54384516277f0dbb4cfdee5ea56001bcdf9f82e2e5b55ad
 git_rama: main
 git_remoto: https://github.com/croman-coder/xpeng-paraguay.git
 git_sin_subir: 0
@@ -26,7 +26,7 @@ ultima_actividad: '2026-10-07'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-07 |
 | Stack | git, node, web |
 | Rama | main |

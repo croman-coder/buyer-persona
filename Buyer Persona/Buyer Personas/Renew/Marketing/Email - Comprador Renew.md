@@ -22,8 +22,8 @@ Hola {nombre}:
 Gracias por tu interés en los usados certificados de Renew. Esto es lo que más nos consultan:
 
 • Financiación: planes y formas de pago a tu medida.
+• Usado certificado: revisado y con el respaldo de Renew.
 • Test drive sin compromiso, el día y horario que elijas.
-• Espacio y comodidad para viajar en familia.
 
 Lo mejor es verlo en persona: coordiná tu visita y probalo antes de decidir.
 

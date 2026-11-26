@@ -15,7 +15,7 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción, Ciudad del Este, San Lorenzo
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Tecnología y conectividad, Diseño y estatus, Garantía y respaldo posventa, Seguridad y asistencias a la conducción
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Tecnología y conectividad, Diseño y estatus, Garantía y respaldo posventa, Probar antes de comprar (test drive)
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 216 caracteres

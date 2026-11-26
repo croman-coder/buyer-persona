@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: e3c54d7991624c840ac35a4d1c64fbc9944dc8e04ef8b8fe2193935367504c99
+estado: dormido
+firma: 9616536cb62197e8e16f0d4f4e605e6579f7dfaea58238003e09b989d39ab58d
 git_rama: main
 git_remoto: https://github.com/bortiz-source-srpy/CotizacionSR.git
 git_sin_subir: 0
@@ -26,7 +26,7 @@ ultima_actividad: '2026-10-06'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-06 |
 | Stack | docker, git, node |
 | Rama | main |

@@ -19,8 +19,8 @@ tags: [marketing, google-ads]
 | 3 | Cotizá tu Asx | 13 |
 | 4 | Concesionario Oficial | 21 |
 | 5 | Agendá tu Test Drive | 20 |
-| 6 | Financiación a tu Medida | 24 |
-| 7 | Respaldo de Posventa Oficial | 28 |
+| 6 | Respaldo de Posventa Oficial | 28 |
+| 7 | Financiación a tu Medida | 24 |
 | 8 | Tecnología y Conectividad | 25 |
 | 9 | Diseño que se Nota | 18 |
 | 10 | Asx 0km | 7 |
@@ -32,8 +32,8 @@ tags: [marketing, google-ads]
 | # | Descripción | Caract. |
 |---|---|---|
 | 1 | Mitsubishi Asx: cotizá y agendá tu test drive en el concesionario oficial. | 74 |
-| 2 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
-| 3 | Service oficial y repuestos originales, con el respaldo de la marca. | 68 |
+| 2 | Service oficial y repuestos originales, con el respaldo de la marca. | 68 |
+| 3 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
 | 4 | Tecnología y conectividad que usás todos los días. Pedí tu cotización. | 70 |
 
 **URL visible:** `…/Asx/Cotizar` (cada tramo, máx. 15 caracteres)

@@ -33,7 +33,7 @@ tags: [marketing, google-ads]
 | 1 | Mitsubishi Montero Sport: cotizá y agendá tu test drive en el concesionario oficial. | 84 |
 | 2 | Service oficial y repuestos originales, con el respaldo de la marca. | 68 |
 | 3 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
-| 4 | Tecnología y conectividad que usás todos los días. Pedí tu cotización. | 70 |
+| 4 | Probalo antes de decidir: coordiná tu test drive en el día y horario que prefieras. | 83 |
 
 **URL visible:** `…/Montero-Sport/Cotizar` (cada tramo, máx. 15 caracteres)
 

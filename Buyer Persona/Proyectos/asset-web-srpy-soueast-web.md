@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: 469365441edc5bc53c4aa1fcf63b07a3728af8ee0dba7f18834f61fe17328c81
+firma: 639cc37648b4d4f2887344594a23fa4815ff058d41a41b2de4ea22cb1f10e7bb
 git_rama: main
 git_remoto: https://github.com/croman-coder/soueastweb.git
 git_sin_subir: 0
-git_ultimo_commit: '2026-10-13 7edd2be feat(chat): robot del chat de marcas en el
-  sitio; /api/lead acepta origen chat y devuelve leadId al chat'
+git_ultimo_commit: '2026-11-16 5ea0620 feat(iconos): favicon con el monograma «SE»
+  sobre el naranja de la marca'
 hijos: []
 nombre: SOUEAST WEB
 resumen: Proyecto en /home/croman/Escritorio/ASSET WEB SRPY/SOUEAST WEB. Sin README.
@@ -16,7 +16,7 @@ stack:
 - docker
 - git
 tipo: proyecto
-ultima_actividad: '2026-10-13'
+ultima_actividad: '2026-11-16'
 ---
 
 <!-- hermes:inicio -->
@@ -25,10 +25,10 @@ ultima_actividad: '2026-10-13'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-13 |
+| Última actividad | 2026-11-16 |
 | Stack | docker, git |
 | Rama | main |
-| Último commit | 2026-10-13 7edd2be feat(chat): robot del chat de marcas en el sitio; /api/lead acepta origen chat y devuelve leadId al chat |
+| Último commit | 2026-11-16 5ea0620 feat(iconos): favicon con el monograma «SE» sobre el naranja de la marca |
 | Sin subir | 0 |
 | Ruta | `/home/croman/Escritorio/ASSET WEB SRPY/SOUEAST WEB` |
 <!-- hermes:fin -->

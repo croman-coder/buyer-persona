@@ -1,5 +1,5 @@
 ---
-estado: dormido
+estado: archivado
 firma: ec61d9ab2d85f0c2380dff43a1c622773e083052a9ab5b18922ea942e0065158
 git_rama: null
 git_remoto: null
@@ -24,7 +24,7 @@ ultima_actividad: '2026-05-25'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | dormido |
+| Estado | archivado |
 | Última actividad | 2026-05-25 |
 | Stack | node |
 | Rama | — |

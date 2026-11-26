@@ -1,7 +1,7 @@
 ---
 tipo: competencia
 tema: herramientas de marketing de las webs del mercado
-actualizado: 2026-10-26
+actualizado: 2026-11-23
 tags: [competencia, marketing, pixel, generado]
 ---
 
@@ -16,16 +16,16 @@ Relacionado: [[⚔️ Benchmark Competitivo]] · [[⚔️ Bitácora de Competenc
 
 | Sitio | Pauta | Medición | Programática y datos | CRM, chat y automatización |
 |---|---|---|---|---|
-| [Nissan Paraguay](https://www.nissan.com.py) *(leído el 2026-10-19)* | Campaign Manager 360, Google Ads, Meta Conversions API (gateway), Meta Pixel, TikTok Pixel | Adobe Analytics, Adobe Launch (tags), Google Analytics 4, Google Tag Manager | Adobe Advertising (DSP), Adobe Audience Manager, e-planning | Customer.io |
+| [Nissan Paraguay](https://www.nissan.com.py) *(leído el 2026-11-09)* | Campaign Manager 360, Google Ads, Meta Conversions API (gateway), Meta Pixel, TikTok Pixel | Adobe Analytics, Adobe Launch (tags), Google Analytics 4, Google Tag Manager | Adobe Advertising (DSP), Adobe Audience Manager, e-planning | Customer.io |
 | [Nipon (Mitsubishi)](https://www.nipon.com.py) | — | Google Analytics 4, Google Tag Manager | — | — |
-| [Kia Paraguay (Garden)](https://kia.com.py) *(leído el 2026-10-19)* | Campaign Manager 360, Google Ads, Meta Conversions API (gateway), Meta Pixel, TikTok Pixel, X (Twitter) Ads | Google Analytics 4, Google Tag Manager, Microsoft Clarity | Adobe Advertising (DSP), Adobe Audience Manager, BidSwitch, Eyeota, Index Exchange, LiveIntent, LiveRamp, Media.net, Neustar (TransUnion), Nexxen (Tremor), OpenX, PubMatic, Xandr, Zeta Global | Customer.io |
+| [Kia Paraguay (Garden)](https://kia.com.py) | Campaign Manager 360, Google Ads, Meta Conversions API (gateway), Meta Pixel, TikTok Pixel, X (Twitter) Ads | Google Analytics 4, Google Tag Manager, Microsoft Clarity | Adobe Advertising (DSP), Adobe Audience Manager, BidSwitch, Eyeota, Index Exchange, LiveIntent, LiveRamp, Media.net, Neustar (TransUnion), Nexxen (Tremor), OpenX, PubMatic, Xandr, Zeta Global | Customer.io |
 | [Chery Paraguay (Garden)](https://www.chery.com.py) | Google Ads, Meta Pixel, TikTok Pixel | Google Analytics 4, Google Tag Manager | — | — |
 | [Geely Paraguay](https://geelyparaguay.com) | Google Ads, Meta Pixel, TikTok Pixel | Google Analytics 4, Google Tag Manager, Hotjar | — | — |
 | [Hyundai Paraguay](https://www.hyundai.com.py) | Google Ads, Meta Pixel, TikTok Pixel | Cloudflare Web Analytics, Google Analytics 4, Google Tag Manager | Adobe Advertising (DSP), Adobe Audience Manager, BidSwitch, Index Exchange, LiveIntent, LiveRamp, Media.net, Neustar (TransUnion), Nexxen (Tremor), OpenX, PubMatic, Xandr, Zeta Global | — |
 | [Diesa (VW/Honda/BYD)](https://www.diesa.com.py) | — | Google Analytics 4 | — | — |
 | [Toyotoshi (Toyota)](https://www.toyotoshi.com.py) | Meta Pixel | Google Analytics 4, Google Tag Manager, Microsoft Clarity | — | — |
 | [Automaq (Peugeot/Citroën)](https://automaq.com.py) | Meta Pixel | Google Analytics 4, Google Tag Manager, Microsoft Clarity | — | — |
-| [Grupo Garden](https://www.garden.com.py) *(leído el 2026-10-19)* | LinkedIn Insight, Meta Pixel, TikTok Pixel | Google Analytics 4, Google Tag Manager | Lotame | iCommKT (email marketing) |
+| [Grupo Garden](https://www.garden.com.py) | LinkedIn Insight, Meta Pixel, TikTok Pixel | Google Analytics 4, Google Tag Manager | Lotame | iCommKT (email marketing) |
 | [DLS Motors (GAC)](https://www.dlsmotors.com.py) | Google Ads | — | — | — |
 
 ## Nuestros sitios
@@ -33,7 +33,7 @@ Relacionado: [[⚔️ Benchmark Competitivo]] · [[⚔️ Bitácora de Competenc
 | Sitio | Pauta | Medición | Programática y datos | CRM, chat y automatización |
 |---|---|---|---|---|
 | [GWM Paraguay](https://www.gwm.com.py) | Google Ads, Meta Pixel | Google Analytics 4, Google Tag Manager | — | — |
-| [Jetour Paraguay](https://www.jetour.com.py) | Meta Pixel | Google Analytics 4 | — | — |
+| [Jetour Paraguay](https://www.jetour.com.py) | Meta Pixel | Google Analytics 4 | — | Chat Santa Rosa |
 | [Renault Paraguay](https://www.renault.com.py) | Campaign Manager 360, Google Ads, Meta Pixel | Google Analytics 4, Google Tag Manager | — | — |
 | [JAC Paraguay](https://www.jac.com.py) | — | Google Analytics 4 | — | Chat Santa Rosa |
 | [Mitsubishi Paraguay](https://www.mitsubishi.com.py) | Meta Conversions API (gateway), Meta Pixel | Google Analytics 4, Google Tag Manager | — | — |
@@ -138,24 +138,26 @@ Relacionado: [[⚔️ Benchmark Competitivo]] · [[⚔️ Bitácora de Competenc
 > | Grupo Garden | Meta Pixel | 809492716049946 |
 > | Grupo Garden | TikTok Pixel | D2P0VFBC77U8AD2FNK40 |
 
-> [!note]- Dominios de terceros sin clasificar (13): si alguno es una herramienta, sumarle una firma en `FIRMAS`
+> [!note]- Dominios de terceros sin clasificar (15): si alguno es una herramienta, sumarle una firma en `FIRMAS`
 > - `brands.metaads.io` — Nissan Paraguay
-> - `d3-36c34dc0877246a0b32c4f4e24be6ce8.ecs.us-east-1.on.aws` — Kia Paraguay (Garden)
-> - `fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws` — Renault Paraguay
 > - `i.ibb.co` — Santa Rosa
 > - `libs.nissan-cdn.net` — Nissan Paraguay
 > - `md-eecad2978f7a43f5b7838c919258e6de.ecs.us-east-2.on.aws` — Kia Paraguay (Garden)
+> - `mpc-pilot-1-s6uit34pua-uc.a.run.app` — Jetour Paraguay
+> - `mpc2-prod-28-is5qnl632q-ue.a.run.app` — Mitsubishi Paraguay
 > - `org-www.kia.com` — Kia Paraguay (Garden)
+> - `p0-b38350eb7d034b0fb67b0b36c767d56f.ecs.us-east-1.on.aws` — Renault Paraguay
+> - `p9d7yl57za5z.cloud.run` — Kia Paraguay (Garden), Grupo Garden
 > - `res.cloudinary.com` — Santa Rosa
 > - `ut.om-meta.com` — Nissan Paraguay
 > - `wt.rqtrk.eu` — Kia Paraguay (Garden), Hyundai Paraguay
 > - `www.nissan-cdn.net` — Nissan Paraguay
-> - `xd-f1cf3d4fdb19408ea770fc6f80817dcb.ecs.us-east-1.on.aws` — Renault Paraguay
-> - `xu-09276e15336d4e8a84ba8249edcf1fca.ecs.ap-south-1.on.aws` — Nissan Paraguay, Kia Paraguay (Garden), Grupo Garden
+> - `xu-09276e15336d4e8a84ba8249edcf1fca.ecs.ap-south-1.on.aws` — Nissan Paraguay
+> - `yf-b498ef1790e74b69af7f2475cece9e0e.ecs.us-west-2.on.aws` — Kia Paraguay (Garden)
 
 > [!danger] Uso interno
 > Por ley de Paraguay no se puede hacer publicidad comparativa nombrando marcas o modelos de la competencia. Esto sirve para decidir qué medir y dónde pautar nosotros, nunca para un copy público.
 
-*Generado el 2026-10-26 por stack_marketing_competencia.py*
+*Generado el 2026-11-23 por stack_marketing_competencia.py*
 
 <!-- hermes:fin -->

@@ -18,8 +18,8 @@ tags: [marketing, google-ads]
 | 3 | Mitsubishi 0km | 14 |
 | 4 | Conocé la Gama Mitsubishi | 25 |
 | 5 | Agendá tu Test Drive | 20 |
-| 6 | Financiación a tu Medida | 24 |
-| 7 | Respaldo de Posventa Oficial | 28 |
+| 6 | Respaldo de Posventa Oficial | 28 |
+| 7 | Financiación a tu Medida | 24 |
 | 8 | Tecnología y Conectividad | 25 |
 | 9 | Diseño que se Nota | 18 |
 | 10 | Mitsubishi L200 | 15 |
@@ -32,8 +32,8 @@ tags: [marketing, google-ads]
 | # | Descripción | Caract. |
 |---|---|---|
 | 1 | Conocé la gama Mitsubishi en el concesionario oficial. Pedí tu cotización hoy. | 78 |
-| 2 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
-| 3 | Service oficial y repuestos originales, con el respaldo de la marca. | 68 |
+| 2 | Service oficial y repuestos originales, con el respaldo de la marca. | 68 |
+| 3 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
 | 4 | Tecnología y conectividad que usás todos los días. Pedí tu cotización. | 70 |
 
 **URL visible:** `…/Mitsubishi/Modelos` (cada tramo, máx. 15 caracteres)

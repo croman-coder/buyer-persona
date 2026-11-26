@@ -19,8 +19,8 @@ tags: [marketing, google-ads]
 | 3 | Cotizá tu LD250 | 15 |
 | 4 | Concesionario Oficial JAC | 25 |
 | 5 | Agendá tu Test Drive | 20 |
-| 6 | Lista para Trabajar | 19 |
-| 7 | Financiación a tu Medida | 24 |
+| 6 | Financiación a tu Medida | 24 |
+| 7 | Lista para Trabajar | 19 |
 | 8 | Respaldo de Posventa Oficial | 28 |
 | 9 | Espacio para Toda la Familia | 28 |
 | 10 | LD250 0km | 9 |
@@ -32,8 +32,8 @@ tags: [marketing, google-ads]
 | # | Descripción | Caract. |
 |---|---|---|
 | 1 | JAC LD250: cotizá y agendá tu test drive en el concesionario oficial. | 69 |
-| 2 | Capacidad y respaldo para tu trabajo y tu negocio, todos los días. | 66 |
-| 3 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
+| 2 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
+| 3 | Capacidad y respaldo para tu trabajo y tu negocio, todos los días. | 66 |
 | 4 | Service oficial y repuestos originales, con el respaldo de la marca. | 68 |
 
 **URL visible:** `…/LD250/Cotizar` (cada tramo, máx. 15 caracteres)

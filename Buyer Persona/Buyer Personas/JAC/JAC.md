@@ -1,7 +1,7 @@
 ---
 type: moc-marca
 marca: JAC
-created: 2026-11-01
+created: 2026-11-26
 tags:
   - moc
   - marca/jac
@@ -9,44 +9,44 @@ tags:
 
 # 🚗 JAC
 
-> Generado el **2026-11-01 06:40** · 12 modelos con persona propia.
+> Generado el **2026-11-26 06:48** · 12 modelos con persona propia.
 
 ## 👤 Comprador de la marca
 
 - [[Comprador JAC]]
-- **Inversión Meta:** ~USD 2,268/mes · CPL USD 2.1 · 3,240 leads en la ventana
-- **Públicos:** 96.8% de 63 adsets activos a público frío
+- **Inversión Meta:** ~USD 2,195/mes · CPL USD 2.06 · 3,195 leads en la ventana
+- **Públicos:** 100.0% de 44 adsets activos a público frío
 
 ## 👥 Quién mira y quién decide
 
-- En Meta, ellas son el 17,3 % de los clics y contactan igual que ellos con el mismo anuncio (0,94×).
+- En Meta, ellas son el 20,6 % de los clics; con el mismo anuncio contactan 0,91× lo que ellos, pero con 38 conjuntos todavía es una tendencia.
 - El 46,6 % de las compras a cliente final las factura una empresa.
 - **Qué hacer en Meta Ads y cómo leerlo:** [[👥 Quién mira y quién decide — JAC]]
 
 ## 🎬 Materiales que mejor funcionan
 
 - Para la próxima pauta de formularios: **video**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar la imagen (gráfica) para seguir comparando.
-- **Formularios — formato:** **El video** trae el lead más barato: 30 % menos que la imagen (gráfica) en campañas comparables (marca · volumen: USD 1,89 contra USD 2,92; asesores · volumen: USD 1,22 contra USD 1,34; marca · calidad: USD 1,36 contra USD 2,13; base: 5.728 leads). Se repite: ganó en 3 de 5 meses.
-- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Reels USD 1,88 · Feed USD 1,90 · Stories USD 2,12).
-- **Formularios — duración del video:** Los videos de 16 a 30 s y los videos de 31 a 60 s cuestan parecido en campañas comparables (marca · volumen: USD 1,59 y USD 2,39; asesores · volumen: USD 2,25 y USD 0,99; marca · calidad: USD 0,76 y USD 1,96 por lead): menos de 15 % de diferencia no alcanza para elegir.
+- **Formularios — formato:** **El video** trae el lead más barato: 30 % menos que la imagen (gráfica) en campañas comparables (marca · volumen: USD 1,88 contra USD 2,94; asesores · volumen: USD 1,29 contra USD 1,40; marca · calidad: USD 1,39 contra USD 2,17; base: 6.598 leads). Se repite: ganó en 3 de 5 meses.
+- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Reels USD 1,87 · Feed USD 1,90 · Stories USD 2,11).
+- **Formularios — duración del video:** Los videos de 16 a 30 s y los videos de 31 a 60 s cuestan parecido en campañas comparables (marca · volumen: USD 1,60 y USD 2,21; asesores · volumen: USD 2,24 y USD 1,05; marca · calidad: USD 0,81 y USD 1,77 por lead): menos de 15 % de diferencia no alcanza para elegir.
 - **Formato, ubicación, duración, mes a mes y mejores anuncios:** [[🎬 Materiales que funcionan — JAC]]
 
 ## 🚘 Modelos
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[JAC X200]] | 35-44 | Masculino 90.6% | modelo | 36 | 67 | ⚖️ equilibrado | USD 540 |
-| [[JAC Sunray]] | 45-54 | Masculino 87.8% | modelo | 17 | 30 | ⚖️ equilibrado | USD 256 |
-| [[JAC LD250]] | 35-44 | Masculino 89.0% | modelo | 17 | 17 | 🟢 sub-pautado | USD 256 |
-| [[JAC T9]] | 35-44 | Masculino 89.6% | modelo | 14 | 100 | 🔴 sobre-pautado | USD 211 |
-| [[JAC T8]] | 35-44 | Masculino 95.9% | modelo | 14 | 42 | ⚖️ equilibrado | USD 211 |
-| [[JAC E30X]] | 35-44 | Masculino 88.0% | modelo | 12 | 37 | ⚖️ equilibrado | USD 179 |
-| [[JAC RF8]] | 35-44 | Masculino 85.6% | modelo | 11 | 53 | ⚖️ equilibrado | USD 166 |
-| [[JAC LD123]] | 25-34 | Masculino 90.5% | modelo | 9 | 14 | ⚖️ equilibrado | USD 136 |
-| [[JAC D8Bs0]] | 35-44 | Masculino 86.6% | marca | 8 | 0 | 🟢 sub-pautado | USD 120 |
-| [[JAC JS4]] | 35-44 | Masculino 70.1% | modelo | 7 | 70 | 🔴 sobre-pautado | USD 104 |
-| [[JAC LE420]] | 35-44 | Masculino 88.4% | modelo | 6 | 7 | ⚖️ equilibrado | USD 91 |
-| [[JAC E-JS1]] | 35-44 | Masculino 86.6% | marca | 0 | 16 | ⚖️ equilibrado | — |
+| [[JAC X200]] | 35-44 | Masculino 87.6% | modelo | 36 | 67 | ⚖️ equilibrado | USD 522 |
+| [[JAC Sunray]] | 35-44 | Masculino 87.6% | modelo | 17 | 22 | 🟢 sub-pautado | USD 248 |
+| [[JAC LD250]] | 35-44 | Masculino 79.9% | modelo | 17 | 13 | 🟢 sub-pautado | USD 248 |
+| [[JAC T9]] | 35-44 | Masculino 89.3% | modelo | 14 | 92 | 🔴 sobre-pautado | USD 204 |
+| [[JAC T8]] | 35-44 | Masculino 94.8% | modelo | 14 | 37 | ⚖️ equilibrado | USD 204 |
+| [[JAC E30X]] | 35-44 | Masculino 87.2% | modelo | 12 | 33 | ⚖️ equilibrado | USD 173 |
+| [[JAC RF8]] | 35-44 | Masculino 85.6% | modelo | 11 | 38 | ⚖️ equilibrado | USD 160 |
+| [[JAC LD123]] | 25-34 | Masculino 85.6% | modelo | 9 | 12 | 🟢 sub-pautado | USD 132 |
+| [[JAC D8Bs0]] | 35-44 | Masculino 84.6% | marca | 8 | 0 | 🟢 sub-pautado | USD 116 |
+| [[JAC JS4]] | 35-44 | Masculino 66.8% | modelo | 7 | 68 | 🔴 sobre-pautado | USD 101 |
+| [[JAC LE420]] | 35-44 | Masculino 84.6% | marca | 6 | 6 | ⚖️ equilibrado | USD 88 |
+| [[JAC E-JS1]] | 35-44 | Masculino 84.6% | marca | 0 | 15 | ⚖️ equilibrado | — |
 
 _Demo = de dónde sale edad/género: **modelo** (anuncios propios del modelo) o **marca** (heredado, pocos clics propios). Brecha: 🟢 sub-pautado = vende más de lo que se pauta, 🔴 sobre-pautado, 🆕 lanzamiento sin ventas en el ERP aún._
 

@@ -24,7 +24,7 @@ Gracias por tu interés en Mitsubishi Montero Sport. Esto es lo que más nos con
 
 • Posventa oficial: service y repuestos originales de la marca.
 • Financiación: planes y formas de pago a tu medida.
-• Tecnología y conectividad para el día a día, según la versión.
+• Test drive sin compromiso, el día y horario que elijas.
 
 Lo mejor es probarlo: coordiná tu test drive el día y horario que prefieras, sin compromiso.
 

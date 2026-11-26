@@ -12,17 +12,17 @@ tags: [marketing, meta-ads]
 > Los textos no prometen tasas, plazos, garantías ni urgencias: salen del modelo y de los temas que más se repiten en sus anuncios, no del análisis interno de la ficha. La oferta del mes va aparte, al final. La campaña se crea en pausa. Cómo armarla y cuándo juzgarla: [[📘 Manual Buyer Persona#4.3 Flujo con Meta (hoy)|Manual, 4.3 y 4.4]].
 
 ## Público sugerido (de la ficha)
-- **Edad:** 35-44
+- **Edad:** 25-34
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción, Ciudad del Este
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Garantía y respaldo posventa, Tecnología y conectividad, Seguridad y asistencias a la conducción, Probar antes de comprar (test drive)
+- **Temas que atraen** (para el creativo, no para segmentar): Garantía y respaldo posventa, Financiación en cuotas, Tecnología y conectividad, Probar antes de comprar (test drive), Seguridad y asistencias a la conducción
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 240 caracteres
 ```
 🚗 Mitsubishi L200
-✅ Financiación: planes y formas de pago a tu medida.
 ✅ Posventa oficial: service y repuestos originales de la marca.
+✅ Financiación: planes y formas de pago a tu medida.
 ✅ Tecnología y conectividad para el día a día, según la versión.
 
 Coordiná tu test drive sin compromiso 👇

@@ -11,18 +11,18 @@ tags: [marketing, meta-ads]
 > Los textos no prometen tasas, plazos, garantías ni urgencias: salen del modelo y de los temas que más se repiten en sus anuncios, no del análisis interno de la ficha. La oferta del mes va aparte, al final. La campaña se crea en pausa. Cómo armarla y cuándo juzgarla: [[📘 Manual Buyer Persona#4.3 Flujo con Meta (hoy)|Manual, 4.3 y 4.4]].
 
 ## Público sugerido (de la ficha)
-- **Edad:** 35-44
+- **Edad:** 45-54
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Probar antes de comprar (test drive), Ofertas y promociones, Familia y espacio, Tecnología y conectividad
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Ofertas y promociones, Probar antes de comprar (test drive), Garantía y respaldo posventa, Familia y espacio
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
-**Opción 1** · 232 caracteres
+**Opción 1** · 244 caracteres
 ```
 🚗 Ford usados certificados
 ✅ Financiación: planes y formas de pago a tu medida.
 ✅ Test drive sin compromiso, el día y horario que elijas.
-✅ Espacio y comodidad para viajar en familia.
+✅ Usado certificado: revisado y con el respaldo de Renew.
 
 Coordiná tu visita y probalo antes de decidir 👇
 ```

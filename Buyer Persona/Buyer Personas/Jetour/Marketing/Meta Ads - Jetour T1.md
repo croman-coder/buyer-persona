@@ -15,15 +15,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 65+
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Tecnología y conectividad, Diseño y estatus, Autos eléctricos y ahorro de combustible, Financiación en cuotas, Garantía y respaldo posventa
+- **Temas que atraen** (para el creativo, no para segmentar): Tecnología y conectividad, Autos eléctricos y ahorro de combustible, Diseño y estatus, Financiación en cuotas, Garantía y respaldo posventa
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 226 caracteres
 ```
 🚗 Jetour T1
 ✅ Tecnología y conectividad para el día a día, según la versión.
-✅ Un diseño que se nota en cada detalle.
 ✅ Consumo y autonomía: te pasamos los datos reales de cada versión.
+✅ Un diseño que se nota en cada detalle.
 
 Coordiná tu test drive sin compromiso 👇
 ```

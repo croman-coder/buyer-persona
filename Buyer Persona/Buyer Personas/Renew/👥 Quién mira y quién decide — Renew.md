@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: Renew
-periodo_meta: 2026-08-03 a 2026-11-01
-created: 2026-11-01
+periodo_meta: 2026-08-28 a 2026-11-26
+created: 2026-11-26
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,7 +12,10 @@ tags:
 # 👥 Quién mira y quién decide — Renew
 
 > [!summary] En una línea
-> En Meta, ellas son el 18,8 % de los clics y contactan igual que ellos con el mismo anuncio (1,00×). El 11,1 % de las compras a cliente final las factura una empresa.
+> En Meta, ellas son el 16,7 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,12×). El 11,1 % de las compras a cliente final las factura una empresa. En el 0,0 % de los chats el cliente nombra a otra persona.
+
+> [!tip] 🎯 Qué hacer en Meta Ads
+> 1. **Una pieza que les hable a ellas, que son las que avanzan** — «Espacio para todos». Detalle en la sección 5.
 
 > [!question]- Cómo leer esta nota (abrir)
 > - **El Buyer Persona describe a quien compra. Esta nota agrega a los otros papeles**: quien investiga o influye, quien da el paso (deja el contacto) y quien paga.
@@ -24,33 +27,33 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-03** al **2026-11-01**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **Renew** | 18,8 % | 18,0 % | **1,00×** | 12 (ellas menos en 4) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renew Usados|Renew Usados]] | 13,7 % | 13,8 % | 0,99× | 9 (ellas menos en 5) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renew Kia|Renew Kia]] | 18,5 % | 21,3 % | 1,11× | 7 (ellas menos en 0) | Las que miran, contactan más que ellos |
-| [[Renew Chevrolet|Renew Chevrolet]] | 22,0 % | 22,5 % | 1,03× | 1 (ellas menos en 0) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renew GWM|Renew GWM]] | 14,7 % | 9,9 % | 0,94× | 2 (ellas menos en 1) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renew Hyundai|Renew Hyundai]] | 28,5 % | 33,4 % | 0,94× | 1 (ellas menos en 1) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renew JAC|Renew JAC]] | 7,0 % | 5,4 % | 0,76× | 2 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
-| [[Renew Peugeot|Renew Peugeot]] | 12,4 % | 13,5 % | 1,08× | 3 (ellas menos en 1) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renew Jetour|Renew Jetour]] | 20,1 % | 20,5 % | 0,93× | 4 (ellas menos en 3) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renew Volkswagen|Renew Volkswagen]] | 9,5 % | 9,1 % | 0,96× | 1 (ellas menos en 1) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renew Honda|Renew Honda]] | 7,2 % | 6,7 % | 0,94× | 2 (ellas menos en 2) | Sin diferencia: ellas y ellos contactan igual |
+| **Renew** | 16,7 % | 18,1 % | **1,12×** | 15 (ellas menos en 3) | Las que miran, contactan más que ellos |
+| [[Renew Usados|Renew Usados]] | 14,2 % | 15,9 % | 1,09× | 13 (ellas menos en 4) | Las que miran, contactan más que ellos |
+| [[Renew Kia|Renew Kia]] | 17,6 % | 18,8 % | 1,19× | 7 (ellas menos en 0) | Las que miran, contactan más que ellos |
+| [[Renew Hyundai|Renew Hyundai]] | 27,0 % | 29,8 % | 1,01× | 3 (ellas menos en 1) | Sin diferencia: ellas y ellos contactan igual |
+| [[Renew JAC|Renew JAC]] | 9,1 % | 8,3 % | 0,87× | 3 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| [[Renew Peugeot|Renew Peugeot]] | 15,0 % | 16,0 % | 1,13× | 4 (ellas menos en 2) | Las que miran, contactan más que ellos |
+| [[Renew GWM|Renew GWM]] | 15,4 % | 17,5 % | 1,31× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
+| [[Renew Chevrolet|Renew Chevrolet]] | 16,6 % | 19,2 % | 1,05× | 2 (ellas menos en 0) | Sin diferencia: ellas y ellos contactan igual |
+| [[Renew Jetour|Renew Jetour]] | 18,0 % | 21,5 % | 1,22× | 5 (ellas menos en 1) | Las que miran, contactan más que ellos |
+| [[Renew Volkswagen|Renew Volkswagen]] | 9,8 % | 8,7 % | 0,87× | 1 (ellas menos en 1) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| [[Renew Ford|Renew Ford]] | 9,8 % | 13,8 % | 1,35× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 26,7 % | 15,6 % | 15,1 % | 12,7 % | 8,8 % | 6,9 % |
+| 21,7 % | 15,8 % | 13,3 % | 10,5 % | 8,9 % | 5,8 % |
 
-Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,82×).
+Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,85×).
 
 ## 2. ¿Qué le interesa a cada uno?
 
-_Ningún tema se aparta lo suficiente del promedio con anuncios variados._
+Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema suma 10 puntos de mujeres (o de mayores de 55) sobre lo normal del modelo. Clics y cantidad de anuncios entre paréntesis.
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -66,15 +69,28 @@ Cuando compra una empresa hay un **comité**: decide el dueño o un gerente, pag
 
 ## 4. ¿Quién más aparece en las conversaciones?
 
-Chats de **Messenger e Instagram** de las páginas de Renew y de sus asesores, del 2026-07-28 al 2026-10-26. Se cuenta en cuántos el cliente nombra a otra persona; no se guarda ningún mensaje. WhatsApp no deja leer el historial por API, así que no entra.
+Chats de **Messenger e Instagram** de las páginas de Renew y de sus asesores, del 2026-08-25 al 2026-11-23. Se cuenta en cuántos el cliente nombra a otra persona; no se guarda ningún mensaje. WhatsApp no deja leer el historial por API, así que no entra.
 
-- **87** chats con texto del cliente · **0,0 %** nombran a otra persona.
+- **109** chats con texto del cliente · **0,0 %** nombran a otra persona.
 
 _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más que cuántas veces._
 
 ## 5. 🎯 Cómo usarlo en Meta Ads
 
-_Sin una señal clara que justifique una pieza distinta: seguir con la pauta actual._
+### 5.1 Una pieza que les hable a ellas, que son las que avanzan
+
+**Por qué:** Ellas son solo el 16,7 % de los clics, pero las que hacen clic contactan 1,12× lo que ellos con el mismo anuncio: cuando la pieza les llega, avanzan. Más fuerte en Renew Jetour (1,22×).
+
+**Modelos donde más pesa:** Renew Jetour
+
+**La pieza (texto base, ajustar al tono de la marca):**
+
+> **Espacio para todos**
+> Traé a tu familia a conocerla: espacio, comodidad y lugar para todo lo del día a día.
+
+**Dónde ponerla:** Como un anuncio más en el conjunto del modelo, con el mismo formulario o WhatsApp. Sin cortar por género: si la pieza les habla, Meta se la muestra más a ellas solo.
+
+**Cómo medirla:** Ads Manager → Desglose → Por entrega → Edad y Sexo: que suba la parte de mujeres en los resultados sin subir el costo por resultado. Mirarlo después de 7 días y con al menos 30 resultados.
 
 > [!warning] Reglas que no cambian
 > - Por ley, **nunca nombrar marcas ni modelos de la competencia** en los anuncios: solo argumentos propios.
@@ -89,9 +105,9 @@ _Sin una señal clara que justifique una pieza distinta: seguir con la pauta act
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-03 a 2026-11-01, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: ventas a cliente final, 2025-09-11 a 2026-09-11.
-- Chats: Messenger e Instagram, lectura semanal (2026-10-26).
-- Generado el 2026-11-01 06:40 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Chats: Messenger e Instagram, lectura semanal (2026-11-23).
+- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[Renew|Volver a Renew]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

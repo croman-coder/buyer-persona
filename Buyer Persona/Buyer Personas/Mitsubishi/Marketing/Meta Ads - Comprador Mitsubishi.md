@@ -11,17 +11,17 @@ tags: [marketing, meta-ads]
 > Los textos no prometen tasas, plazos, garantías ni urgencias: salen del modelo y de los temas que más se repiten en sus anuncios, no del análisis interno de la ficha. La oferta del mes va aparte, al final. La campaña se crea en pausa. Cómo armarla y cuándo juzgarla: [[📘 Manual Buyer Persona#4.3 Flujo con Meta (hoy)|Manual, 4.3 y 4.4]].
 
 ## Público sugerido (de la ficha)
-- **Edad:** 35-44
+- **Edad:** 65+
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción, Ciudad del Este
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Garantía y respaldo posventa, Tecnología y conectividad, Diseño y estatus, Probar antes de comprar (test drive)
+- **Temas que atraen** (para el creativo, no para segmentar): Garantía y respaldo posventa, Financiación en cuotas, Tecnología y conectividad, Diseño y estatus, Probar antes de comprar (test drive)
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 238 caracteres
 ```
 🚗 Gama Mitsubishi
-✅ Financiación: planes y formas de pago a tu medida.
 ✅ Posventa oficial: service y repuestos originales de la marca.
+✅ Financiación: planes y formas de pago a tu medida.
 ✅ Tecnología y conectividad para el día a día, según la versión.
 
 Vení a conocer los modelos al salón 👇
@@ -42,7 +42,7 @@ Planes de financiación y formas de pago a tu medida. Escribinos y te pasamos la
 | 2 | Concesionario Oficial Mitsubishi | 32 |
 | 3 | Conocé la Gama Mitsubishi | 25 |
 | 4 | Pedí tu Cotización | 18 |
-| 5 | Financiación a tu Medida | 24 |
+| 5 | Respaldo de Posventa Oficial | 28 |
 
 **Descripción** (máx. 30): Concesionario oficial · **Botón:** Obtener cotización
 

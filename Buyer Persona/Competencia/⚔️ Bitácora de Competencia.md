@@ -15,6 +15,31 @@ Relacionado: [[⚔️ Benchmark Competitivo]] · [[⚔️ Battle Cards Modelo vs
 
 <!-- INICIO EVENTOS -->
 
+## 2026-11
+
+- **23/11 21:53** · Leapmotor Paraguay (propio) — modelo nuevo en la web: Leapmotor C10, Leapmotor C16, Leapmotor T03
+
+- **23/11 15:50** · Leapmotor Paraguay (propio) — ya no lista: Leapmotor C10, Leapmotor C16, Leapmotor T03
+
+- **18/11 20:48** · Jetour Paraguay (propio) — Jetour X70: USD 16.990 → USD 21.990 (+29.4%)
+- **18/11 20:48** · Jetour Paraguay (propio) — Jetour T1: USD 27.990 → USD 30.990 (+10.7%)
+- **18/11 20:49** · Nissan Paraguay (competencia) — Nissan Pathfinder: USD 56.990 → USD 48.990 (-14.0%)
+
+- **12/11 19:28** · Jetour Paraguay (propio) — Jetour Dashing: USD 20.990 → USD 21.990 (+4.8%)
+
+- **06/11 18:10** · Renault Paraguay (propio) — precio publicado Renault Kwid: USD 10.990
+- **06/11 18:12** · Hyundai Paraguay (competencia) — ya no lista: Hyundai Ioniq
+
+- **06/11 00:02** · Kia Paraguay (Garden) (competencia) — ya no lista: Kia EV9, Kia Niro
+
+- **06/11 00:00** · Kia Paraguay — cambio en la oferta · 🎯 Promociones > Ver más Test Drive Sucursales Descargar Ficha Técnica 
+- **03/11 17:34** · Hyundai Paraguay (competencia) — ya no lista: Hyundai Staria
+
+- **02/11 23:24** · Geely Paraguay (competencia) — ya no lista: Geely Azkarra
+
+- **02/11 17:21** · Hyundai Paraguay (competencia) — modelo nuevo en la web: Hyundai Ioniq
+
+- **02/11 05:00** · Jetour Paraguay (propio) — empezó a usar Chat Santa Rosa
 ## 2026-10
 
 - **27/10 22:02** · Renault Paraguay (propio) — precio publicado Renault Oroch: USD 18.990

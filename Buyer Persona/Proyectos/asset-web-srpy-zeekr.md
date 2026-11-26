@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: cf0a68668af35d7ce1ca6434706c9a048d58cb724543516d7a93d2b050b59930
+estado: dormido
+firma: 35e9889b65715852389b5bf20a52a63ca5e1173ddaba8cb38cfc0235c2f0dbef
 git_rama: main
 git_remoto: https://github.com/croman-coder/zeekrweb.git
 git_sin_subir: 0
@@ -25,7 +25,7 @@ ultima_actividad: '2026-10-13'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-13 |
 | Stack | docker, git, web |
 | Rama | main |

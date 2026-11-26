@@ -24,7 +24,7 @@ Gracias por tu interés en Jetour G700. Esto es lo que más nos consultan:
 
 • Posventa oficial: service y repuestos originales de la marca.
 • Consumo y autonomía: te pasamos los datos reales de cada versión.
-• Financiación: planes y formas de pago a tu medida.
+• Tecnología y conectividad para el día a día, según la versión.
 
 Lo mejor es verlo en persona: coordiná tu visita al salón el día y horario que prefieras.
 

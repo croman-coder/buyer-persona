@@ -19,8 +19,8 @@ tags: [marketing, google-ads]
 | 3 | Cotizá tu C16 | 13 |
 | 4 | Concesionario Oficial | 21 |
 | 5 | Conocelo en el Salón | 20 |
-| 6 | Espacio para Toda la Familia | 28 |
-| 7 | Eficiencia en Cada Kilómetro | 28 |
+| 6 | Eficiencia en Cada Kilómetro | 28 |
+| 7 | Espacio para Toda la Familia | 28 |
 | 8 | Diseño que se Nota | 18 |
 | 9 | Tecnología y Conectividad | 25 |
 | 10 | C16 0km | 7 |
@@ -32,8 +32,8 @@ tags: [marketing, google-ads]
 | # | Descripción | Caract. |
 |---|---|---|
 | 1 | Leapmotor C16: cotizá y conocelo en el concesionario oficial. | 61 |
-| 2 | Espacio y comodidad para viajar con toda la familia. Vení a conocerlo. | 70 |
-| 3 | Consultá consumo, autonomía y costo de mantenimiento con un asesor. | 67 |
+| 2 | Consultá consumo, autonomía y costo de mantenimiento con un asesor. | 67 |
+| 3 | Espacio y comodidad para viajar con toda la familia. Vení a conocerlo. | 70 |
 | 4 | Un diseño que se nota en cada detalle. Vení a conocerlo en persona. | 67 |
 
 **URL visible:** `…/C16/Cotizar` (cada tramo, máx. 15 caracteres)

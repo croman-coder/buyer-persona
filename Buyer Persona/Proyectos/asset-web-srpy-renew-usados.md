@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: 940fee3eb1f2df63d6ac9f570ce689523e56e28eebc4aadbce8ffd856dab2cd0
+estado: dormido
+firma: 1f7ac308e082d2a54908c51d12c5d60145fdc66d40eb5cc449d94cc2ea972c5b
 git_rama: feat/loop-ofertas-subastas-plan-a
 git_remoto: https://github.com/croman-coder/renewweb.git
 git_sin_subir: 5
@@ -28,7 +28,7 @@ ultima_actividad: '2026-10-22'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-22 |
 | Stack | git, node, web |
 | Rama | feat/loop-ofertas-subastas-plan-a |

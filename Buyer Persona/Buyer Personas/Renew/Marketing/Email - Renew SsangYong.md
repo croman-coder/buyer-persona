@@ -23,7 +23,7 @@ Gracias por tu interés en SsangYong usados certificados. Esto es lo que más no
 
 • Financiación: planes y formas de pago a tu medida.
 • Espacio y comodidad para viajar en familia.
-• Un diseño que se nota en cada detalle.
+• Usado certificado: revisado y con el respaldo de Renew.
 
 Lo mejor es verlo en persona: coordiná tu visita y probalo antes de decidir.
 

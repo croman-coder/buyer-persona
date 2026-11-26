@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 6e151cd81ff47ef6d220662e8cba8d726f242ddc491ae96e1f204bb615577de9
+firma: 6de571310121de08632f0688b9c64ca17804ada0dd45ac578ae5bd0e3d1ae13e
 git_rama: main
 git_remoto: https://github.com/croman-coder/jetour-paraguay.git
 git_sin_subir: 0

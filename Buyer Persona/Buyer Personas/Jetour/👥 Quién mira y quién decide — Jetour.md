@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: Jetour
-periodo_meta: 2026-08-03 a 2026-11-01
-created: 2026-11-01
+periodo_meta: 2026-08-28 a 2026-11-26
+created: 2026-11-26
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,12 +12,13 @@ tags:
 # 👥 Quién mira y quién decide — Jetour
 
 > [!summary] En una línea
-> En Meta, ellas son el 37,0 % de los clics y contactan igual que ellos con el mismo anuncio (1,08×). El 25,8 % de las compras a cliente final las factura una empresa. En el 56,2 % de los chats el cliente nombra a otra persona.
+> En Meta, ellas son el 37,7 % de los clics y contactan igual que ellos con el mismo anuncio (1,06×). El 25,8 % de las compras a cliente final las factura una empresa. En el 52,3 % de los chats el cliente nombra a otra persona.
 
 > [!tip] 🎯 Qué hacer en Meta Ads
 > 1. **Una pieza para quien acompaña la decisión** — «Respaldo para manejar tranquilos». Detalle en la sección 5.
-> 2. **Una pieza para quien compra a nombre de su empresa** — «Para tu empresa». Detalle en la sección 5.
-> 3. **Darle al cliente algo para mostrarle a quien decide con él** — «Compartila con quien decide con vos». Detalle en la sección 5.
+> 2. **Una pieza que les hable a ellas, que son las que avanzan** — «Respaldo para manejar tranquilos». Detalle en la sección 5.
+> 3. **Una pieza para quien compra a nombre de su empresa** — «Para tu empresa». Detalle en la sección 5.
+> 4. **Darle al cliente algo para mostrarle a quien decide con él** — «Compartila con quien decide con vos». Detalle en la sección 5.
 
 > [!question]- Cómo leer esta nota (abrir)
 > - **El Buyer Persona describe a quien compra. Esta nota agrega a los otros papeles**: quien investiga o influye, quien da el paso (deja el contacto) y quien paga.
@@ -29,26 +30,25 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-03** al **2026-11-01**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **Jetour** | 37,0 % | 33,6 % | **1,08×** | 52 (ellas menos en 21) | Sin diferencia: ellas y ellos contactan igual |
-| [[Jetour X50|Jetour X50]] | 31,9 % | 32,8 % | 1,10× | 15 (ellas menos en 5) | Las que miran, contactan más que ellos |
-| [[Jetour Dashing|Jetour Dashing]] | 30,2 % | 30,5 % | 1,15× | 10 (ellas menos en 3) | Las que miran, contactan más que ellos |
-| [[Jetour T2|Jetour T2]] | 45,2 % | 38,3 % | 0,91× | 7 (ellas menos en 4) | Misma tendencia, con pocos conjuntos para confirmarlo |
-| [[Jetour T1|Jetour T1]] | 41,1 % | 31,5 % | 0,86× | 13 (ellas menos en 9) | Ellas miran y el contacto lo deja él |
-| [[Jetour X70|Jetour X70]] | 38,9 % | 34,4 % | 0,87× | 7 (ellas menos en 4) | Misma tendencia, con pocos conjuntos para confirmarlo |
-| [[Jetour G700|Jetour G700]] | 40,8 % | 49,1 % | 1,27× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
-| [[Jetour X90|Jetour X90]] | 43,0 % | 31,3 % | 0,60× | 1 (ellas menos en 1) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| **Jetour** | 37,7 % | 33,4 % | **1,06×** | 55 (ellas menos en 24) | Sin diferencia: ellas y ellos contactan igual |
+| [[Jetour X50|Jetour X50]] | 31,8 % | 32,5 % | 1,11× | 18 (ellas menos en 7) | Las que miran, contactan más que ellos |
+| [[Jetour T2|Jetour T2]] | 46,0 % | 40,1 % | 1,00× | 8 (ellas menos en 5) | Sin diferencia: ellas y ellos contactan igual |
+| [[Jetour Dashing|Jetour Dashing]] | 30,5 % | 31,1 % | 1,16× | 9 (ellas menos en 3) | Las que miran, contactan más que ellos |
+| [[Jetour T1|Jetour T1]] | 40,9 % | 31,9 % | 0,82× | 13 (ellas menos en 10) | Ellas miran y el contacto lo deja él |
+| [[Jetour X70|Jetour X70]] | 39,3 % | 36,3 % | 1,00× | 7 (ellas menos en 4) | Sin diferencia: ellas y ellos contactan igual |
+| [[Jetour G700|Jetour G700]] | 36,5 % | 43,6 % | 1,31× | 3 (ellas menos en 0) | Las que miran, contactan más que ellos |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 17,6 % | 19,9 % | 18,6 % | 17,8 % | 9,4 % | 8,5 % |
+| 19,4 % | 20,2 % | 18,9 % | 18,2 % | 10,3 % | 8,6 % |
 
-Los **mayores de 55** hacen clic pero, con el mismo anuncio, contactan 0,74× lo que los menores de 55: miran mucho y el contacto suele dejarlo alguien más joven (o no lo deja). Pieza sugerida: invitarlos a probarla con quien los acompaña.
+Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,81×).
 
 ## 2. ¿Qué le interesa a cada uno?
 
@@ -58,32 +58,32 @@ Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema su
 
 | Modelo | Tema del anuncio | Mujeres en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Jetour T1 | Garantía y respaldo posventa | 48,5 % | +12,0 | 3.094 (8) |
-| Jetour T2 | Autos eléctricos y ahorro de combustible | 49,8 % | +8,7 | 5.532 (12) |
-| Jetour T1 | Probar antes de comprar (test drive) | 44,7 % | +8,2 | 10.302 (16) |
-| Jetour T1 | Familia y espacio | 43,7 % | +7,2 | 3.159 (11) |
-| Jetour T2 | Probar antes de comprar (test drive) | 48,3 % | +7,2 | 10.603 (17) |
-| Jetour T2 | Garantía y respaldo posventa | 46,3 % | +5,2 | 11.703 (12) |
-| Jetour T2 | Tecnología y conectividad | 45,6 % | +4,5 | 12.759 (18) |
-| Jetour X50 | Garantía y respaldo posventa | 34,8 % | +4,3 | 12.916 (9) |
-| Jetour X70 | Probar antes de comprar (test drive) | 38,9 % | +4,2 | 5.660 (8) |
-| Jetour X70 | Garantía y respaldo posventa | 38,8 % | +4,1 | 9.398 (8) |
+| Jetour X70 | Garantía y respaldo posventa | 41,7 % | +8,5 | 7.471 (11) |
+| Jetour T1 | Garantía y respaldo posventa | 44,7 % | +8,3 | 6.017 (8) |
+| Jetour T1 | Probar antes de comprar (test drive) | 43,6 % | +7,2 | 10.929 (15) |
+| Jetour T2 | Probar antes de comprar (test drive) | 49,7 % | +7,0 | 15.711 (22) |
+| Jetour X70 | Diseño y estatus | 40,0 % | +6,7 | 6.395 (10) |
+| Jetour X70 | Probar antes de comprar (test drive) | 39,6 % | +6,3 | 5.885 (11) |
+| Jetour T2 | Garantía y respaldo posventa | 48,7 % | +6,1 | 9.843 (17) |
+| Jetour X70 | Tecnología y conectividad | 39,2 % | +5,9 | 4.687 (8) |
+| Jetour T1 | Diseño y estatus | 40,4 % | +4,0 | 10.777 (21) |
 
 **Lo que más atrae a los mayores de 55:**
 
 | Modelo | Tema del anuncio | 55+ en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Jetour T2 | Autos eléctricos y ahorro de combustible | 82,3 % | +22,0 | 5.532 (12) |
-| Jetour T1 | Garantía y respaldo posventa | 76,9 % | +18,9 | 3.094 (8) |
-| Jetour T2 | Probar antes de comprar (test drive) | 78,1 % | +17,8 | 10.603 (17) |
-| Jetour T1 | Probar antes de comprar (test drive) | 74,9 % | +16,9 | 10.302 (16) |
-| Jetour T2 | Tecnología y conectividad | 71,6 % | +11,4 | 12.759 (18) |
-| Jetour T1 | Familia y espacio | 69,0 % | +11,1 | 3.159 (11) |
-| Jetour T2 | Garantía y respaldo posventa | 71,1 % | +10,8 | 11.703 (12) |
-| Jetour X70 | Garantía y respaldo posventa | 52,2 % | +8,9 | 9.398 (8) |
-| Jetour X50 | Garantía y respaldo posventa | 27,2 % | +7,0 | 12.916 (9) |
+| Jetour T2 | Probar antes de comprar (test drive) | 78,8 % | +17,0 | 15.711 (22) |
+| Jetour X70 | Garantía y respaldo posventa | 53,2 % | +15,0 | 7.471 (11) |
+| Jetour T1 | Garantía y respaldo posventa | 71,5 % | +14,3 | 6.017 (8) |
+| Jetour T1 | Probar antes de comprar (test drive) | 71,5 % | +14,3 | 10.929 (15) |
+| Jetour T2 | Garantía y respaldo posventa | 75,2 % | +13,3 | 9.843 (17) |
+| Jetour X70 | Diseño y estatus | 48,6 % | +10,5 | 6.395 (10) |
+| Jetour T2 | Tecnología y conectividad | 72,2 % | +10,4 | 12.225 (21) |
+| Jetour X70 | Probar antes de comprar (test drive) | 48,3 % | +10,1 | 5.885 (11) |
+| Jetour X70 | Tecnología y conectividad | 47,5 % | +9,3 | 4.687 (8) |
+| Jetour G700 | Garantía y respaldo posventa | 52,5 % | +6,7 | 6.881 (10) |
 
-**Lo que menos las atrae** (evitarlo en la pieza para ellas): Jetour X70: tecnología y conectividad (-5,7); Jetour Dashing: financiación en cuotas (-5,3).
+**Lo que menos las atrae** (evitarlo en la pieza para ellas): Jetour Dashing: financiación en cuotas (-4,7).
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -104,10 +104,10 @@ Cuando compra una empresa hay un **comité**: decide el dueño o un gerente, pag
 
 ## 4. ¿Quién más aparece en las conversaciones?
 
-Chats de **Messenger e Instagram** de las páginas de Jetour y de sus asesores, del 2026-07-28 al 2026-10-26. Se cuenta en cuántos el cliente nombra a otra persona; no se guarda ningún mensaje. WhatsApp no deja leer el historial por API, así que no entra.
+Chats de **Messenger e Instagram** de las páginas de Jetour y de sus asesores, del 2026-08-25 al 2026-11-23. Se cuenta en cuántos el cliente nombra a otra persona; no se guarda ningún mensaje. WhatsApp no deja leer el historial por API, así que no entra.
 
-- **217** chats con texto del cliente · **56,2 %** nombran a otra persona.
-  - empresa o socio: 122
+- **304** chats con texto del cliente · **52,3 %** nombran a otra persona.
+  - empresa o socio: 159
 
 _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más que cuántas veces._
 
@@ -115,9 +115,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ### 5.1 Una pieza para quien acompaña la decisión
 
-**Por qué:** Donde más se nota: Jetour T1 (0,86×). El tema **garantía y respaldo posventa** es el que más las atrae: en Jetour T1, Jetour T2, Jetour X50 suma entre 4 y 12 puntos de mujeres sobre el promedio del modelo (hasta 48,5 %).
+**Por qué:** Donde más se nota: Jetour T1 (0,82×). El tema **garantía y respaldo posventa** es el que más las atrae: en Jetour T1, Jetour T2, Jetour X70 suma entre 6 y 8 puntos de mujeres sobre el promedio del modelo (hasta 41,7 %).
 
-**Modelos donde más pesa:** Jetour T1, Jetour T2, Jetour X50, Jetour X70
+**Modelos donde más pesa:** Jetour T1, Jetour T2, Jetour X70
 
 **La pieza (texto base, ajustar al tono de la marca):**
 
@@ -128,7 +128,22 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 **Cómo medirla:** Ads Manager → Desglose → Por entrega → Edad y Sexo. Tasa de contacto = resultados ÷ clics en el enlace. Éxito: que la tasa de ellas en la pieza nueva se acerque a la de ellos, sin subir el costo por resultado del conjunto. Mirarlo después de 7 días y con al menos 30 resultados.
 
-### 5.2 Una pieza para quien compra a nombre de su empresa
+### 5.2 Una pieza que les hable a ellas, que son las que avanzan
+
+**Por qué:** Ellas son solo el 36,5 % de los clics, pero las que hacen clic contactan 1,31× lo que ellos con el mismo anuncio: cuando la pieza les llega, avanzan. Más fuerte en Jetour G700 (1,31×).
+
+**Modelos donde más pesa:** Jetour G700
+
+**La pieza (texto base, ajustar al tono de la marca):**
+
+> **Respaldo para manejar tranquilos**
+> Garantía y servicio Santa Rosa: la tranquilidad también se prueba.
+
+**Dónde ponerla:** Como un anuncio más en el conjunto del modelo, con el mismo formulario o WhatsApp. Sin cortar por género: si la pieza les habla, Meta se la muestra más a ellas solo.
+
+**Cómo medirla:** Ads Manager → Desglose → Por entrega → Edad y Sexo: que suba la parte de mujeres en los resultados sin subir el costo por resultado. Mirarlo después de 7 días y con al menos 30 resultados.
+
+### 5.3 Una pieza para quien compra a nombre de su empresa
 
 **Por qué:** El 25,8 % de las compras a cliente final de Jetour las factura una empresa (1161 ventas en 12 meses). Más alto en Jetour G700 (65,2 %), Jetour T2 (41,0 %). Cuando compra una empresa, decide el dueño o un gerente y maneja otro: el mensaje de la persona (familia, estilo) no le habla a quien firma.
 
@@ -143,9 +158,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 **Cómo medirla:** Resultados y costo por resultado de la pieza contra el anuncio principal, y en Bitrix/ERP cuántas ventas salen facturadas a empresa. Mirarlo a los 14 días.
 
-### 5.3 Darle al cliente algo para mostrarle a quien decide con él
+### 5.4 Darle al cliente algo para mostrarle a quien decide con él
 
-**Por qué:** En el 56,2 % de los chats de Messenger e Instagram el cliente nombra a otra persona (sobre todo: empresa o socio 122).
+**Por qué:** En el 52,3 % de los chats de Messenger e Instagram el cliente nombra a otra persona (sobre todo: empresa o socio 159).
 
 **La pieza (texto base, ajustar al tono de la marca):**
 
@@ -169,9 +184,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-03 a 2026-11-01, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: ventas a cliente final, 2025-09-11 a 2026-09-11.
-- Chats: Messenger e Instagram, lectura semanal (2026-10-26).
-- Generado el 2026-11-01 06:40 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Chats: Messenger e Instagram, lectura semanal (2026-11-23).
+- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[Jetour|Volver a Jetour]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

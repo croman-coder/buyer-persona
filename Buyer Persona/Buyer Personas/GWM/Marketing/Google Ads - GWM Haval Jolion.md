@@ -21,8 +21,8 @@ tags: [marketing, google-ads]
 | 5 | Agendá tu Test Drive | 20 |
 | 6 | Tecnología y Conectividad | 25 |
 | 7 | Diseño que se Nota | 18 |
-| 8 | Seguridad en Cada Viaje | 23 |
-| 9 | Financiación a tu Medida | 24 |
+| 8 | Financiación a tu Medida | 24 |
+| 9 | Seguridad en Cada Viaje | 23 |
 | 10 | Haval Jolion 0km | 16 |
 | 11 | Versiones y Equipamiento | 24 |
 | 12 | Hablá con un Asesor | 19 |
@@ -34,7 +34,7 @@ tags: [marketing, google-ads]
 | 1 | GWM Haval Jolion: cotizá y agendá tu test drive en el concesionario oficial. | 76 |
 | 2 | Tecnología y conectividad que usás todos los días. Pedí tu cotización. | 70 |
 | 3 | Un diseño que se nota en cada detalle. Vení a conocerlo en persona. | 67 |
-| 4 | Seguridad y asistencias a la conducción para cuidar a los que viajan con vos. | 77 |
+| 4 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
 
 **URL visible:** `…/Haval-Jolion/Cotizar` (cada tramo, máx. 15 caracteres)
 

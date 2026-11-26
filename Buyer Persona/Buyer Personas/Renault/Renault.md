@@ -1,7 +1,7 @@
 ---
 type: moc-marca
 marca: Renault
-created: 2026-11-01
+created: 2026-11-26
 tags:
   - moc
   - marca/renault
@@ -9,45 +9,45 @@ tags:
 
 # 🚗 Renault
 
-> Generado el **2026-11-01 06:40** · 13 modelos con persona propia.
+> Generado el **2026-11-26 06:48** · 13 modelos con persona propia.
 
 ## 👤 Comprador de la marca
 
 - [[Comprador Renault]]
-- **Inversión Meta:** ~USD 2,577/mes · CPL USD 4.55 · 1,698 leads en la ventana
+- **Inversión Meta:** ~USD 2,503/mes · CPL USD 3.75 · 2,002 leads en la ventana
 - **Públicos:** 94.4% de 107 adsets activos a público frío
 
 ## 👥 Quién mira y quién decide
 
-- En Meta, ellas son el 26,8 % de los clics y contactan igual que ellos con el mismo anuncio (1,02×).
+- En Meta, ellas son el 24,5 % de los clics y contactan igual que ellos con el mismo anuncio (1,07×).
 - El 39,6 % de las compras a cliente final las factura una empresa.
 - **Qué hacer en Meta Ads y cómo leerlo:** [[👥 Quién mira y quién decide — Renault]]
 
 ## 🎬 Materiales que mejor funcionan
 
 - En formularios, el video y la imagen (gráfica) no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto.
-- **Formularios — formato:** **El video** trae el lead más barato: 30 % menos que la imagen (gráfica) en campañas comparables (marca · volumen: USD 4,33 contra USD 6,32; asesores · volumen: USD 1,85 contra USD 2,56; base: 2.759 leads). Pero ganó solo en 2 de 5 meses: tomarlo como pista, no como regla.
-- **Formularios — Reels, Stories o Feed:** el lead más barato sale en **Stories** (USD 3,41); después Reels USD 3,90 · Feed USD 4,44. Son las mismas piezas en distintas ubicaciones: tener la versión para la que rinde.
-- **Formularios — duración del video:** **Los videos de 16 a 30 s** traen el lead más barato: 39 % menos que los videos de 31 a 60 s en campañas comparables (marca · volumen: USD 2,37 contra USD 4,00; asesores · volumen: USD 1,36 contra USD 2,00; base: 1.576 leads). Se repite: ganó en 2 de 3 meses.
+- **Formularios — formato:** **El video** trae el lead más barato: 35 % menos que la imagen (gráfica) en campañas comparables (marca · volumen: USD 3,96 contra USD 6,30; asesores · volumen: USD 1,82 contra USD 2,56; base: 3.377 leads). Pero ganó solo en 2 de 5 meses: tomarlo como pista, no como regla.
+- **Formularios — Reels, Stories o Feed:** el lead más barato sale en **Stories** (USD 3,27); después Reels USD 3,69 · Feed USD 4,09. Son las mismas piezas en distintas ubicaciones: tener la versión para la que rinde.
+- **Formularios — duración del video:** **Los videos de 16 a 30 s** traen el lead más barato: 32 % menos que los videos de 31 a 60 s en campañas comparables (marca · volumen: USD 2,50 contra USD 3,63; asesores · volumen: USD 1,36 contra USD 2,09; base: 2.079 leads). Se repite: ganó en 2 de 3 meses.
 - **Formato, ubicación, duración, mes a mes y mejores anuncios:** [[🎬 Materiales que funcionan — Renault]]
 
 ## 🚘 Modelos
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Renault Kwid]] | 25-34 | Masculino 79.0% | modelo | 83 | 135 | ⚖️ equilibrado | USD 747 |
-| [[Renault Master]] | 35-44 | Masculino 80.6% | modelo | 76 | 120 | ⚖️ equilibrado | USD 686 |
-| [[Renault Koleos]] | 35-44 | Masculino 68.1% | modelo | 57 | 113 | ⚖️ equilibrado | USD 513 |
-| [[Renault Kardian]] | 35-44 | Masculino 73.5% | marca | 28 | 124 | ⚖️ equilibrado | USD 253 |
-| [[Renault Oroch]] | 25-34 | Masculino 77.4% | modelo | 24 | 80 | ⚖️ equilibrado | USD 216 |
-| [[Renault Duster]] | 35-44 | Masculino 73.5% | marca | 11 | 96 | 🔴 sobre-pautado | USD 98 |
-| [[Renault Boreal]] | 35-44 | Masculino 76.2% | modelo | 4 | 21 | ⚖️ equilibrado | USD 36 |
-| [[Renault Arkana]] | 35-44 | Masculino 73.5% | marca | 2 | 33 | ⚖️ equilibrado | USD 18 |
-| [[Renault Clio]] | 35-44 | Masculino 73.5% | marca | 1 | 29 | ⚖️ equilibrado | USD 8 |
-| [[Renault Kangoo]] | 35-44 | Masculino 73.5% | marca | 242 | 26 | ⚖️ equilibrado | — |
-| [[Renault Captur]] | 35-44 | Masculino 73.5% | marca | 154 | 0 | ⚖️ equilibrado | — |
-| [[Renault Stepway]] | 35-44 | Masculino 73.5% | marca | 125 | 0 | ⚖️ equilibrado | — |
-| [[Renault Logan]] | 35-44 | Masculino 73.5% | marca | 21 | 0 | ⚖️ equilibrado | — |
+| [[Renault Kwid]] | 25-34 | Masculino 72.0% | modelo | 83 | 136 | ⚖️ equilibrado | USD 726 |
+| [[Renault Master]] | 35-44 | Masculino 78.5% | modelo | 76 | 131 | ⚖️ equilibrado | USD 666 |
+| [[Renault Koleos]] | 35-44 | Masculino 69.6% | modelo | 57 | 122 | ⚖️ equilibrado | USD 498 |
+| [[Renault Kardian]] | 35-44 | Masculino 74.7% | marca | 28 | 124 | ⚖️ equilibrado | USD 245 |
+| [[Renault Oroch]] | 35-44 | Masculino 81.4% | modelo | 24 | 82 | ⚖️ equilibrado | USD 210 |
+| [[Renault Duster]] | 35-44 | Masculino 74.7% | marca | 11 | 96 | 🔴 sobre-pautado | USD 95 |
+| [[Renault Boreal]] | 35-44 | Masculino 77.6% | modelo | 4 | 21 | ⚖️ equilibrado | USD 35 |
+| [[Renault Arkana]] | 35-44 | Masculino 74.7% | marca | 2 | 33 | ⚖️ equilibrado | USD 18 |
+| [[Renault Clio]] | 35-44 | Masculino 74.7% | marca | 1 | 29 | ⚖️ equilibrado | USD 8 |
+| [[Renault Kangoo]] | 35-44 | Masculino 74.7% | marca | 242 | 26 | ⚖️ equilibrado | — |
+| [[Renault Captur]] | 35-44 | Masculino 74.7% | marca | 154 | 0 | ⚖️ equilibrado | — |
+| [[Renault Stepway]] | 35-44 | Masculino 74.7% | marca | 125 | 0 | ⚖️ equilibrado | — |
+| [[Renault Logan]] | 35-44 | Masculino 74.7% | marca | 21 | 0 | ⚖️ equilibrado | — |
 
 _Demo = de dónde sale edad/género: **modelo** (anuncios propios del modelo) o **marca** (heredado, pocos clics propios). Brecha: 🟢 sub-pautado = vende más de lo que se pauta, 🔴 sobre-pautado, 🆕 lanzamiento sin ventas en el ERP aún._
 

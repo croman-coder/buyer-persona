@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: c9c37f3f041ea4694d0764b4b1dbf3d53551e7be57c4a4823ed2b6981db13c90
+firma: 87069b0c5b390896ef8fa40ad644380a3e4210a0f0bc17df665b64431599ed14
 git_rama: null
 git_remoto: null
 git_sin_subir: null
@@ -14,7 +14,7 @@ ruta: /home/croman/Escritorio/Agente Bot
 slug: agente-bot
 stack: []
 tipo: cajon
-ultima_actividad: '2026-10-30'
+ultima_actividad: '2026-11-20'
 ---
 
 <!-- hermes:inicio -->
@@ -23,7 +23,7 @@ ultima_actividad: '2026-10-30'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-30 |
+| Última actividad | 2026-11-20 |
 | Stack | — |
 | Rama | — |
 | Último commit | — |

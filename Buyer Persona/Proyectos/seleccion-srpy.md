@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: b9878e666d296394806a71b5b92cfc7e59f45bc2c1109c297116fca5faeec25b
+firma: b42a8646ba3b3960a40e9d945d0c32bea67b5d5b071331263682467f1823a47f
 git_rama: main
 git_remoto: git@github-croman:croman-coder/seleccion-srpy.git
 git_sin_subir: 0
-git_ultimo_commit: '2026-10-23 35f9d91 docs(fase-2): execution log with every ruling
-  and deferred finding of delivery 1'
+git_ultimo_commit: '2026-11-24 f17b90f fix(permisos): endurecer login, adjuntos y
+  sesiones'
 hijos: []
 nombre: SELECCION SRPY
 resumen: null
@@ -16,7 +16,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-10-30'
+ultima_actividad: '2026-11-24'
 ---
 
 <!-- hermes:inicio -->
@@ -25,10 +25,10 @@ ultima_actividad: '2026-10-30'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-30 |
+| Última actividad | 2026-11-24 |
 | Stack | git, node |
 | Rama | main |
-| Último commit | 2026-10-23 35f9d91 docs(fase-2): execution log with every ruling and deferred finding of delivery 1 |
+| Último commit | 2026-11-24 f17b90f fix(permisos): endurecer login, adjuntos y sesiones |
 | Sin subir | 0 |
 | Ruta | `/home/croman/Escritorio/SELECCION SRPY` |
 <!-- hermes:fin -->
@@ -58,7 +58,7 @@ Procesos que faltan y vienen después, uno por uno: *antes* (aprobar el pedido d
 | Qué | Dónde |
 | --- | --- |
 | App (panel y API) | https://talento.santarosa.lat — `GET /api/salud` da `{ok, version: 0.1.0+<commit>, db}` |
-| Formulario público | https://santarosa.com.py/trabaja-con-nosotros (repo de la web, Netlify; el envío va a `POST /api/postular`) |
+| Formulario público | https://santarosa.com.py/trabaja-con-nosotros (repo de la web, Netlify; el envío va a `POST /api/postular`); desde el 02/11/2026 también está en el menú de arriba, después de Contacto (pedido de TTHH) |
 | Repo | `croman-coder/seleccion-srpy` (privado), rama `main`; pushes por el alias `github-croman` |
 | Servidor | SRPY186 (`ssh srpy-servidor`), Coolify: app `seleccion-srpy` (`mmxf31pyp7eplofkkwotqd2t`), Nixpacks, Node 22, puerto 3000 |
 | Base | Postgres 17 en `srpy-postgres`, base y rol `seleccion`. Migraciones **a mano** (nunca `drizzle-kit push`) |

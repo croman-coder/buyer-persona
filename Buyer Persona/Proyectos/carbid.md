@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 1b809cda1000aa7d85f4bd31d7b74b6223238a1650417d5a819bebee7a640456
+firma: 4f142a37fd38591e3ccae733797ea9b8025641bd5dca9fa0528e8f145dd5bcd1
 git_rama: feat/loop-ofertas-subastas-plan-a
 git_remoto: git@github-croman:croman-coder/RenewSubastas.git
 git_sin_subir: 0
@@ -16,7 +16,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-10-07'
+ultima_actividad: '2026-11-10'
 ---
 
 <!-- hermes:inicio -->
@@ -25,7 +25,7 @@ ultima_actividad: '2026-10-07'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-07 |
+| Última actividad | 2026-11-10 |
 | Stack | git, node |
 | Rama | feat/loop-ofertas-subastas-plan-a |
 | Último commit | 2026-09-18 9f79353 fix(oportunidades): cancelar una oportunidad archiva el vehículo, no lo vuelve a ready |

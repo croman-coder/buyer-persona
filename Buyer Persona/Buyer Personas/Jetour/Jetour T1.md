@@ -6,7 +6,7 @@ age_range: 65+
 gender: Masculino
 locations:
 - Asunción
-created: '2026-11-01'
+created: '2026-11-26'
 tags:
 - buyer-persona
 - marketing
@@ -20,7 +20,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-03 → 2026-11-01 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -28,15 +28,15 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 65+ (30.9% de los contactos) · perfil propio del modelo
-- **Género predominante:** Masculino (68.5%)
+- **Edad:** 65+ (30.0% de los contactos) · perfil propio del modelo
+- **Género predominante:** Masculino (68.1%)
 - **Ubicación:** Asunción
-- **Período leído:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `Jetour T1`
 - **Marca:** [[Comprador Jetour|Jetour]]
 - **Tipo de vehículo:** SUV
 - **Ventas reales (ERP):** 178 unidades desde 2018 · últimos 12 meses: 162 · últimos 90 días: 42
-- **Pauta real (90 días):** 129 anuncios (62 activos)
+- **Pauta real (90 días):** 134 anuncios (50 activos)
 - **Brecha pauta/venta:** equilibrado ⚖️ — 13.5% de las ventas de la marca (12 meses) vs 14.7% de sus anuncios (ERP hasta 2026-09-11)
   _Cómo se decide: **sub-pautado** si el modelo pone ≥5 % de las ventas de la marca y tiene menos de la mitad de anuncios que de ventas (escalar); **sobre-pautado** si pone ≥5 % de los anuncios y vende menos de la mitad de eso (revisar); **equilibrado** si no pasa ninguna de las dos._
 - **Ticket promedio (ERP, facturado):** USD 30,645
@@ -44,9 +44,9 @@ tags:
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 41,1 % de los clics pero, viendo el mismo anuncio, contactan 0,86× lo que ellos (menos en 9 de 13 conjuntos): **ella investiga y él da el paso**.
-- **Lo que más las atrae:** anuncios de *garantía y respaldo posventa* (48,5 % de mujeres contra 36,5 % del modelo).
-- **Lo que más atrae a los mayores de 55:** *garantía y respaldo posventa* (76,9 % contra 57,9 % del modelo).
+- **Meta:** ellas son el 40,9 % de los clics pero, viendo el mismo anuncio, contactan 0,82× lo que ellos (menos en 10 de 13 conjuntos): **ella investiga y él da el paso**.
+- **Lo que más las atrae:** anuncios de *garantía y respaldo posventa* (44,7 % de mujeres contra 36,4 % del modelo).
+- **Lo que más atrae a los mayores de 55:** *garantía y respaldo posventa* (71,5 % contra 57,1 % del modelo).
 - **Quién paga (ERP, 12 meses):** el 15,9 % de sus 151 ventas a cliente final las facturó una empresa.
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — Jetour]]
@@ -58,21 +58,21 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 65+
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción
-- **Fuente edad/género:** anuncios de Meta que nombran a **Jetour T1** (1,581 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 68.5%
-- **Distribución de edad (Meta):** 65+: 30.9%, 35-44: 20.9%, 45-54: 18.0%, 25-34: 14.1%, 55-64: 12.3%, 18-24: 3.7%
+- **Fuente edad/género:** anuncios de Meta que nombran a **Jetour T1** (1,845 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 68.1%
+- **Distribución de edad (Meta):** 65+: 30.0%, 35-44: 19.5%, 45-54: 18.3%, 55-64: 16.5%, 25-34: 12.7%, 18-24: 3.0%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🎯 Intereses y Comportamientos
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (129 anuncios reales leídos):
-- Tecnología y conectividad · 62.0% de los anuncios
-- Diseño y estatus · 34.1% de los anuncios
-- Autos eléctricos y ahorro de combustible · 33.3% de los anuncios
-- Financiación en cuotas · 28.7% de los anuncios
-- Garantía y respaldo posventa · 24.8% de los anuncios
-- Probar antes de comprar (test drive) · 20.9% de los anuncios
+**Intereses observados** (134 anuncios reales leídos):
+- Tecnología y conectividad · 61.9% de los anuncios
+- Autos eléctricos y ahorro de combustible · 35.1% de los anuncios
+- Diseño y estatus · 35.1% de los anuncios
+- Financiación en cuotas · 28.4% de los anuncios
+- Garantía y respaldo posventa · 25.4% de los anuncios
+- Probar antes de comprar (test drive) · 21.6% de los anuncios
 
 _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, para no tener el mismo número dos veces._
 
@@ -83,7 +83,7 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C+ (medio-alto)
 - **Señales que se usaron:**
   - ticket promedio USD 30,645 (gama media-alta)
-  - 25.4% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 23.9% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -112,7 +112,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!warning] 🔴 Dolores y Frustraciones
 
-> _De dónde sale: del texto de 129 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
+> _De dónde sale: del texto de 134 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
 >
 > - Compara el valor de la cuota mensual, no solo el precio de lista
 > - Necesita espacio y capacidad suficiente para uso familiar
@@ -129,8 +129,8 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!info] 💡 Motivaciones de Compra
 
 > - Tecnología y conectividad de última generación
-> - Status y diseño en el segmento premium
 > - Ahorro de combustible y mantenimiento a largo plazo
+> - Status y diseño en el segmento premium
 > - Confianza en la garantía y el respaldo de posventa de la marca/concesionaria
 > - Seguridad y tecnología de asistencia a la conducción verificable
 
@@ -140,10 +140,10 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Mensaje clave:** Enfoca la comunicación en 'Jetour T1'.
 > **Canales:** Prioriza Showroom.
 > **Oferta:** la planilla de acciones comerciales cargada es de septiembre y ya venció (último dato: descuento hasta USD 1,500). No usar el descuento en el copy hasta cargar la de este mes.
-> **Formato:** Para la próxima pauta de formularios: **imagen (gráfica)**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar el carrusel para seguir comparando. Detalle: [[🎬 Materiales que funcionan — Jetour]].
-> **Públicos hoy:** 99.6% de los adsets activos van a público frío; 1 de 259 adsets usan base propia (1 lookalike).
-> **Presupuesto sugerido:** ~USD 551/mes (hoy ~USD 600/mes según su peso en anuncios) → ~348 leads/mes al CPL actual de la marca (USD 1.58).
-> _Base del cálculo: 13.5% de las ventas de la marca sobre USD 4,084/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
+> **Formato:** Para la próxima pauta de formularios: **imagen (gráfica)**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar el video para seguir comparando. Detalle: [[🎬 Materiales que funcionan — Jetour]].
+> **Públicos hoy:** 99.6% de los adsets activos van a público frío; 1 de 236 adsets usan base propia (1 lookalike).
+> **Presupuesto sugerido:** ~USD 588/mes (hoy ~USD 640/mes según su peso en anuncios) → ~386 leads/mes al CPL actual de la marca (USD 1.52).
+> _Base del cálculo: 13.5% de las ventas de la marca sobre USD 4,354/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -151,19 +151,19 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Jetour (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 7,740
-> **Pidieron este modelo:** 47 de esos leads (0.6 %)
-> **Modelos más pedidos (toda la marca):** X50 (119), X70 (93), Dashing (63)
-> **Ciudad:** Asunción (472), Ciudad del Este (176), Luque (83)
-> **Interés de compra:** solo_estoy_averiguando (2), nececito saber como es el plan de 330c ds por mes (1), Colonia Mayor Otaño (1)
+> **Total de leads de la marca en la ventana:** 8,618
+> **Pidieron este modelo:** 67 de esos leads (0.8 %)
+> **Modelos más pedidos (toda la marca):** G700 (154), X50 (144), X70 (108)
+> **Ciudad:** Asunción (554), Ciudad del Este (216), Luque (110)
+> **Interés de compra:** solo_estoy_averiguando (2), nececito saber como es el plan de 330c ds por mes (1), inmediatamente (1)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Jetour (90 días)
 
-> **Leads:** 6,840 → **convertidos:** 181 (2.6%)
-> **Por canal:** Meta madre 3,472, Meta asesores 3,143, Otros canales 225
-> **Deals:** 437 — ganados 28, perdidos 24, en proceso 385 (win rate 53.8%)
-> **Monto ganado:** USD 693,730 · ticket promedio USD 24,776
+> **Leads:** 9,240 → **convertidos:** 333 (3.6%)
+> **Por canal:** Meta madre 4,813, Meta asesores 4,182, Otros canales 245
+> **Deals:** 757 — ganados 58, perdidos 35, en proceso 664 (win rate 62.4%)
+> **Monto ganado:** USD 1,429,479 · ticket promedio USD 24,646
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
 
@@ -178,13 +178,13 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > - VOLKSWAGEN TAOS Comfortline — USD 32,500 (+2%) · Diesa
 > - ICAUR 03T REEV Luxury — USD 32,990 (+3%) · Grupo Garden
 > - LYNK & CO 01 PRO — USD 30,990 (-3%) · Automotor
-> **Solapa con modelos propios:** GWM NEW HAVAL H6 (-3%), RENAULT BOREAL (-3%), MITSUBISHI ECLIPSE CROSS (-3%), ZEEKR X (+9%)
+> **Solapa con modelos propios:** RENAULT BOREAL (+0%), GWM NEW HAVAL H6 (-3%), MITSUBISHI ECLIPSE CROSS (-3%), ZEEKR X (+6%)
 > Detalle completo: [[💰 Precios Mercado 0km (Datacar)]]. _No usar en copies públicos._
 
 
 > [!info] 📦 Stock, oferta y objetivos — uso interno
 
-> **Stock al 18-09:** 40 unidades (35 disponibles, 0 en viaje, 7 con propuesta) · 101 días promedio en stock.
+> **Stock al 18-09:** 40 unidades (35 disponibles, 0 en viaje, 7 con propuesta) · 126 días promedio en stock.
 > **Precio de lista (2026-09, planilla vencida):** USD 27,990 a 35,990 en 3 versión(es) · descuento hasta USD 1,500 (vencido) · ritmo 12 unidades/mes.
 > **Negociaciones abiertas del modelo:** 1 (2026-09 semana 1).
 > **Objetivo de la marca (según el ERP):** mes 11/2026: 0 de 108 (0.0%) · acumulado 2026: 882 de 1099 (80.3%) · anual 1205 unidades. Ventas cargadas hasta 2026-09-11: lo vendido después de esa fecha todavía no cuenta acá.
@@ -202,7 +202,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-01 06:40*
+*Generado el 2026-11-26 06:48*
 
 ## 🔗 Contenido Relacionado
 

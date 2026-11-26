@@ -1,8 +1,8 @@
 ---
 type: materiales-meta
 marca: XPeng
-periodo: 2026-06-01 a 2026-11-01
-created: 2026-11-01
+periodo: 2026-06-01 a 2026-11-26
+created: 2026-11-26
 tags:
   - meta-ads
   - materiales
@@ -12,7 +12,7 @@ tags:
 # 🎬 Materiales que funcionan — XPeng
 
 > [!info] De dónde sale
-> Todos los anuncios de Meta de XPeng de **jun a nov (al 1) (6 meses, del 2026-06-01 al 2026-11-01)**: 36 anuncios con gasto en 1 cuenta (la de la marca y las de los asesores), USD 4.020 de inversión. Se lee anuncio por anuncio de la API de Meta (formato, duración y tamaño de cada pieza, ubicación y resultados) y se cruza con las ventas del ERP. Se actualiza en cada corrida: **no editar a mano**.
+> Todos los anuncios de Meta de XPeng de **jun a nov (al 26) (6 meses, del 2026-06-01 al 2026-11-26)**: 36 anuncios con gasto en 1 cuenta (la de la marca y las de los asesores), USD 4.020 de inversión. Se lee anuncio por anuncio de la API de Meta (formato, duración y tamaño de cada pieza, ubicación y resultados) y se cruza con las ventas del ERP. Se actualiza en cada corrida: **no editar a mano**.
 
 ## ✅ Qué dice el historial
 
@@ -125,7 +125,7 @@ Costo por lead del doble o más que el promedio de su contexto, o sin leads.
 
 | Anuncio | Formato | Dónde | Meses | Inversión | Leads | Costo por lead | Contra su contexto | CTR | Ventas |
 |---|---|---|---|---|---|---|---|---|---|
-| G9_Grafica_26/06_USD_57.990_CDE | Imagen (gráfica) | Marca · volumen | jun–ago | USD 174 | 24 | USD 7,24 | +140 % | 0,76 % | 0 |
+| G9_Grafica_26/06_USD_57.990_CDE | Imagen (gráfica) | Marca · volumen | jun–ago | USD 174 | 24 | USD 7,24 | +140 % | 0,76 % | — |
 
 ## 💬 WhatsApp y mensajes
 

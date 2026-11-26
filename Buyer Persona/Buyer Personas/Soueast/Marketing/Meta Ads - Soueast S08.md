@@ -15,14 +15,14 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Familia y espacio, Autos eléctricos y ahorro de combustible, Garantía y respaldo posventa, Tecnología y conectividad, Diseño y estatus
+- **Temas que atraen** (para el creativo, no para segmentar): Autos eléctricos y ahorro de combustible, Familia y espacio, Garantía y respaldo posventa, Tecnología y conectividad, Diseño y estatus
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 232 caracteres
 ```
 🚗 Soueast S08
-✅ Espacio y comodidad para viajar en familia.
 ✅ Consumo y autonomía: te pasamos los datos reales de cada versión.
+✅ Espacio y comodidad para viajar en familia.
 ✅ Posventa oficial: service y repuestos originales de la marca.
 
 Coordiná tu test drive sin compromiso 👇

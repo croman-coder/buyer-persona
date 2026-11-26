@@ -14,15 +14,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Familia y espacio, Diseño y estatus, Garantía y respaldo posventa, Seguridad y asistencias a la conducción
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Familia y espacio, Garantía y respaldo posventa, Diseño y estatus, Seguridad y asistencias a la conducción
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
-**Opción 1** · 220 caracteres
+**Opción 1** · 237 caracteres
 ```
 🚗 SsangYong usados certificados
 ✅ Financiación: planes y formas de pago a tu medida.
 ✅ Espacio y comodidad para viajar en familia.
-✅ Un diseño que se nota en cada detalle.
+✅ Usado certificado: revisado y con el respaldo de Renew.
 
 Coordiná tu visita y probalo antes de decidir 👇
 ```

@@ -9,24 +9,24 @@ _18 públicos únicos encontrados en las cuentas de JAC. Reusalos para remarketi
 
 | Audiencia | Tipo | Tamaño aprox. |
 |---|---|---|
-| RMK FB | General (365) | Interacción (IG/FB/anuncios) | 9,000 |
-| RMK IG | General (365) | Interacción Instagram | 7,500 |
-| JAC | Público 2 | Instagram | Interacción Instagram | 7,100 |
-| RMK FORM | Abrió no envió Camiones | 90D | Interacción (IG/FB/anuncios) | 5,100 |
-| RMK FORM | Abrió no envió Utilitarios | 90D | Interacción (IG/FB/anuncios) | 2,200 |
-| Público similar (5%) - RMK FORM | Enviaron formulario utilitarios | 90D | Público similar (Lookalike) | 1,000 |
+| RMK FB | General (365) | Interacción (IG/FB/anuncios) | 9,900 |
+| RMK IG | General (365) | Interacción Instagram | 8,300 |
+| JAC | Público 2 | Instagram | Interacción Instagram | 6,800 |
+| RMK FORM | Abrió no envió Camiones | 90D | Interacción (IG/FB/anuncios) | 4,800 |
+| RMK FORM | Abrió no envió Utilitarios | 90D | Interacción (IG/FB/anuncios) | 2,500 |
 | RMK FORM | Enviaron formulario utilitarios | 90D | Interacción (IG/FB/anuncios) | 1,000 |
-| Público similar (5%) - RMK FORM | Enviaron formulario camiones | 90D | Público similar (Lookalike) | 1,000 |
 | RMK FORM | Enviaron formulario camiones | 90D | Interacción (IG/FB/anuncios) | 1,000 |
-| Público similar (5%) - RMK FORM | Abrió no envió Camiones | 90D | Público similar (Lookalike) | 1,000 |
-| Público similar (5%) - RMK FORM | Abrió no envió Utilitarios | 90D | Público similar (Lookalike) | 1,000 |
-| Público similar (3%) - RMK WEB | Todos los visitantes del sitio web (180) | Público similar (Lookalike) | 1,000 |
 | RMK WEB | Todos los visitantes del sitio web (180) | Visitantes del sitio | 1,000 |
-| Público similar (5%) - RMK WEB | Page View (180) | Público similar (Lookalike) | 1,000 |
 | RMK WEB | Page View (180) | Visitantes del sitio | 1,000 |
-| Público similar (1%) - RMK IG | General (365) | Público similar (Lookalike) | 1,000 |
-| Público similar (1%) - RMK FB | General (365) | Público similar (Lookalike) | 1,000 |
 | JAC | Público 1 | Formulario | Interacción (IG/FB/anuncios) | 1,000 |
+| Público similar (5%) - RMK FORM | Enviaron formulario utilitarios | 90D | Público similar (Lookalike) | N/D |
+| Público similar (5%) - RMK FORM | Enviaron formulario camiones | 90D | Público similar (Lookalike) | N/D |
+| Público similar (5%) - RMK FORM | Abrió no envió Camiones | 90D | Público similar (Lookalike) | N/D |
+| Público similar (5%) - RMK FORM | Abrió no envió Utilitarios | 90D | Público similar (Lookalike) | N/D |
+| Público similar (3%) - RMK WEB | Todos los visitantes del sitio web (180) | Público similar (Lookalike) | N/D |
+| Público similar (5%) - RMK WEB | Page View (180) | Público similar (Lookalike) | N/D |
+| Público similar (1%) - RMK IG | General (365) | Público similar (Lookalike) | N/D |
+| Público similar (1%) - RMK FB | General (365) | Público similar (Lookalike) | N/D |
 
 ## 🔗 Personas de esta marca
 

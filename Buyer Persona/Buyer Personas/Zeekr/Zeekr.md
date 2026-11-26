@@ -1,7 +1,7 @@
 ---
 type: moc-marca
 marca: Zeekr
-created: 2026-11-01
+created: 2026-11-26
 tags:
   - moc
   - marca/zeekr
@@ -9,34 +9,34 @@ tags:
 
 # 🚗 Zeekr
 
-> Generado el **2026-11-01 06:40** · 3 modelos con persona propia.
+> Generado el **2026-11-26 06:48** · 3 modelos con persona propia.
 
 ## 👤 Comprador de la marca
 
 - [[Comprador Zeekr]]
-- **Inversión Meta:** ~USD 839/mes · CPL USD 1.94 · 1,297 leads en la ventana
+- **Inversión Meta:** ~USD 886/mes · CPL USD 1.55 · 1,716 leads en la ventana
 - **Públicos:** 82.4% de 17 adsets activos a público frío
 
 ## 👥 Quién mira y quién decide
 
-- En Meta, ellas son el 33,8 % de los clics pero, viendo el mismo anuncio, contactan 0,79× lo que ellos (menos en 5 de 5 conjuntos): **ella investiga y él da el paso**.
+- En Meta, ellas son el 37,9 % de los clics pero, viendo el mismo anuncio, contactan 0,86× lo que ellos (menos en 5 de 5 conjuntos): **ella investiga y él da el paso**.
 - **Qué hacer en Meta Ads y cómo leerlo:** [[👥 Quién mira y quién decide — Zeekr]]
 
 ## 🎬 Materiales que mejor funcionan
 
 - Para la próxima pauta de formularios: **video de 31 a 60 s**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar la imagen (gráfica) para seguir comparando.
-- **Formularios — formato:** **El video** trae el lead más barato: 21 % menos que la imagen (gráfica) en campañas comparables (marca · volumen: USD 1,88 contra USD 2,40; marca · calidad: USD 2,10 contra USD 2,62; base: 1.856 leads). Se repite: ganó en 3 de 5 meses.
-- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Feed USD 2,07 · Reels USD 2,25 · Stories USD 2,31).
-- **Formularios — duración del video:** **Los videos de 31 a 60 s** traen el lead más barato: 21 % menos que los videos de 16 a 30 s en campañas comparables (marca · volumen: USD 1,68 contra USD 2,13; base: 874 leads). Se repite: ganó en 2 de 3 meses.
+- **Formularios — formato:** **El video** trae el lead más barato: 15 % menos que la imagen (gráfica) en campañas comparables (marca · volumen: USD 1,77 contra USD 2,08; marca · calidad: USD 2,10 contra USD 2,62; base: 2.464 leads). Se repite: ganó en 3 de 5 meses.
+- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Feed USD 1,89 · Stories USD 2,07 · Reels USD 2,08).
+- **Formularios — duración del video:** **Los videos de 31 a 60 s** traen el lead más barato: 21 % menos que los videos de 16 a 30 s en campañas comparables (marca · volumen: USD 1,59 contra USD 2,01; base: 1.212 leads). Se repite: ganó en 2 de 3 meses.
 - **Formato, ubicación, duración, mes a mes y mejores anuncios:** [[🎬 Materiales que funcionan — Zeekr]]
 
 ## 🚘 Modelos
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Zeekr X]] | 65+ | Masculino 63.8% | modelo | 12 | 64 | ⚖️ equilibrado | USD 504 |
-| [[Zeekr 001]] | 35-44 | Masculino 78.8% | modelo | 4 | 65 | 🔴 sobre-pautado | USD 168 |
-| [[Zeekr 7X]] | 65+ | Masculino 68.6% | modelo | 4 | 21 | ⚖️ equilibrado | USD 168 |
+| [[Zeekr X]] | 65+ | Masculino 66.1% | modelo | 12 | 64 | ⚖️ equilibrado | USD 532 |
+| [[Zeekr 001]] | 65+ | Masculino 69.5% | modelo | 4 | 65 | 🔴 sobre-pautado | USD 177 |
+| [[Zeekr 7X]] | 65+ | Masculino 63.4% | modelo | 4 | 21 | ⚖️ equilibrado | USD 177 |
 
 _Demo = de dónde sale edad/género: **modelo** (anuncios propios del modelo) o **marca** (heredado, pocos clics propios). Brecha: 🟢 sub-pautado = vende más de lo que se pauta, 🔴 sobre-pautado, 🆕 lanzamiento sin ventas en el ERP aún._
 

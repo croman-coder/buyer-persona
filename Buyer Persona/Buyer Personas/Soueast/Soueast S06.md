@@ -6,7 +6,7 @@ age_range: 35-44
 gender: Masculino
 locations:
 - Asunción
-created: '2026-11-01'
+created: '2026-11-26'
 tags:
 - buyer-persona
 - marketing
@@ -20,7 +20,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-03 → 2026-11-01 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -28,23 +28,23 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (32.7% de los contactos) · perfil propio del modelo
-- **Género predominante:** Masculino (79.1%)
+- **Edad:** 35-44 (31.1% de los contactos) · perfil propio del modelo
+- **Género predominante:** Masculino (79.4%)
 - **Ubicación:** Asunción
-- **Período leído:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `Soueast S06`
 - **Marca:** [[Comprador Soueast|Soueast]]
 - **Tipo de vehículo:** SUV
 - **Ventas reales (ERP):** 164 unidades desde 2018 · últimos 12 meses: 143 · últimos 90 días: 48
-- **Pauta real (90 días):** 94 anuncios (20 activos)
-- **Brecha pauta/venta:** equilibrado ⚖️ — 63.8% de las ventas de la marca (12 meses) vs 40.0% de sus anuncios (ERP hasta 2026-09-11)
+- **Pauta real (90 días):** 71 anuncios (5 activos)
+- **Brecha pauta/venta:** equilibrado ⚖️ — 63.8% de las ventas de la marca (12 meses) vs 34.1% de sus anuncios (ERP hasta 2026-09-11)
   _Cómo se decide: **sub-pautado** si el modelo pone ≥5 % de las ventas de la marca y tiene menos de la mitad de anuncios que de ventas (escalar); **sobre-pautado** si pone ≥5 % de los anuncios y vende menos de la mitad de eso (revisar); **equilibrado** si no pasa ninguna de las dos._
 - **Ticket promedio (ERP, facturado):** USD 26,121
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 18,7 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,23×).
+- **Meta:** ellas son el 18,7 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,24×).
 - **Quién paga (ERP, 12 meses):** el 12,5 % de sus 136 ventas a cliente final las facturó una empresa.
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — Soueast]]
@@ -56,21 +56,21 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción
-- **Fuente edad/género:** anuncios de Meta que nombran a **Soueast S06** (2,525 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 79.1%
-- **Distribución de edad (Meta):** 35-44: 32.7%, 25-34: 24.1%, 45-54: 20.6%, 55-64: 10.3%, 18-24: 7.2%, 65+: 5.1%
+- **Fuente edad/género:** anuncios de Meta que nombran a **Soueast S06** (1,500 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 79.4%
+- **Distribución de edad (Meta):** 35-44: 31.1%, 25-34: 24.1%, 45-54: 19.2%, 55-64: 11.6%, 18-24: 7.7%, 65+: 6.3%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🎯 Intereses y Comportamientos
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (94 anuncios reales leídos):
-- Tecnología y conectividad · 65.6% de los anuncios
-- Garantía y respaldo posventa · 64.5% de los anuncios
-- Diseño y estatus · 40.9% de los anuncios
-- Autos eléctricos y ahorro de combustible · 36.6% de los anuncios
-- Probar antes de comprar (test drive) · 14.0% de los anuncios
-- Seguridad y asistencias a la conducción · 11.8% de los anuncios
+**Intereses observados** (71 anuncios reales leídos):
+- Tecnología y conectividad · 78.6% de los anuncios
+- Garantía y respaldo posventa · 61.4% de los anuncios
+- Diseño y estatus · 54.3% de los anuncios
+- Autos eléctricos y ahorro de combustible · 31.4% de los anuncios
+- Probar antes de comprar (test drive) · 17.1% de los anuncios
+- Ofertas y promociones · 14.3% de los anuncios
 
 _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, para no tener el mismo número dos veces._
 
@@ -81,7 +81,7 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C (medio)
 - **Señales que se usaron:**
   - ticket promedio USD 26,121 (gama media)
-  - 24.1% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 23.4% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -110,18 +110,16 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!warning] 🔴 Dolores y Frustraciones
 
-> _De dónde sale: del texto de 93 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
+> _De dónde sale: del texto de 70 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
 >
-> - Compara el valor de la cuota mensual, no solo el precio de lista
 > - Sensible a promociones y precio por tiempo limitado
-> - Necesita espacio y capacidad suficiente para uso familiar
+> - Compara el valor de la cuota mensual, no solo el precio de lista
 
 
 > [!tip] 🎯 Objetivos y Necesidades
 
 > - Probar el vehículo antes de decidir (test drive)
 > - Conseguir financiación accesible con cuotas manejables
-> - Encontrar un vehículo con espacio adecuado para la familia
 
 
 > [!info] 💡 Motivaciones de Compra
@@ -138,10 +136,10 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Mensaje clave:** Enfoca la comunicación en 'Soueast S06'.
 > **Canales:** Prioriza Showroom.
 > **Oferta:** la planilla de acciones comerciales cargada es de septiembre y ya venció (último dato: descuento hasta USD 2,000). No usar el descuento en el copy hasta cargar la de este mes.
-> **Formato:** Para la próxima pauta de formularios: **video de 31 a 60 s**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar la imagen (gráfica) para seguir comparando. Detalle: [[🎬 Materiales que funcionan — Soueast]].
-> **Públicos hoy:** 37.5% de los adsets activos van a público frío; 30 de 48 adsets usan base propia (8 lookalike).
-> **Presupuesto sugerido:** ~USD 1,578/mes (hoy ~USD 989/mes según su peso en anuncios) → ~323 leads/mes al CPL actual de la marca (USD 4.88).
-> _Base del cálculo: 63.8% de las ventas de la marca sobre USD 2,473/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
+> **Formato:** Para la próxima pauta de formularios: **video**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar la imagen (gráfica) para seguir comparando. Detalle: [[🎬 Materiales que funcionan — Soueast]].
+> **Públicos hoy:** 85.7% de los adsets activos van a público frío; 2 de 14 adsets usan base propia (2 lookalike).
+> **Presupuesto sugerido:** ~USD 1,584/mes (hoy ~USD 846/mes según su peso en anuncios) → ~319 leads/mes al CPL actual de la marca (USD 4.96).
+> _Base del cálculo: 63.8% de las ventas de la marca sobre USD 2,482/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -149,39 +147,40 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Soueast (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 1,520
-> **Pidieron este modelo:** 109 de esos leads (7.2 %)
-> **Modelos más pedidos (toda la marca):** Pago 2 (303), S07 Lite (119), S08 Phev (108)
-> **Interés de compra:** en_1_a_3_meses (683), inmediatamente (418)
+> **Total de leads de la marca en la ventana:** 1,500
+> **Pidieron este modelo:** 118 de esos leads (7.9 %)
+> **Modelos más pedidos (toda la marca):** Pago 2 (564), S07 Lite (339), S08 Phev (185)
+> **Ciudad:** Asunción (5), Hohenau (1), Ciudad del Este (1)
+> **Interés de compra:** en_1_a_3_meses (437), inmediatamente (279), Quilmes (1)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Soueast (90 días)
 
-> **Leads:** 3,028 → **convertidos:** 4 (0.1%)
-> **Por canal:** Meta madre 1,805, Meta asesores 1,180, Otros canales 22, Meta otros 21
-> **Deals:** 138 — ganados 28, perdidos 7, en proceso 103 (win rate 80.0%)
-> **Monto ganado:** USD 751,347 · ticket promedio USD 26,834
+> **Leads:** 3,152 → **convertidos:** 4 (0.1%)
+> **Por canal:** Meta madre 1,761, Meta asesores 1,359, Otros canales 32
+> **Deals:** 164 — ganados 38, perdidos 6, en proceso 120 (win rate 86.4%)
+> **Monto ganado:** USD 1,003,767 · ticket promedio USD 26,415
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
 
 
 > [!danger] ⚔️ Precio de mercado y competencia directa — uso interno (Datacar)
 
-> **Precio de lista:** USD 24,490 – 27,490 · segmento C-SUV · tercio más barato
+> **Precio de lista:** USD 24,990 – 28,990 · segmento C-SUV · tercio más barato
 > **Competencia directa (±25% de precio):**
-> - OMODA E5 FL LUX — USD 25,200 (-1%) · Toyotoshi
-> - KAIYI X7 LUX 1.6T 7S — USD 24,990 (-2%) · Automaq
-> - CHANGAN CS55 PLUS Elite — USD 24,990 (-2%) · Gorostiaga
-> - GEELY CITYRAY GK Exclusive — USD 24,990 (-2%) · Automotor
-> - MG S5 EV EV 49 kWh — USD 24,990 (-2%) · Condor
-> - MAZDA CX-30 CORE SEMIFULL — USD 25,990 (+2%) · Grupo Garden
-> **Solapa con modelos propios:** JETOUR DASHING (-2%), GWM NEW HAVAL H6 (-2%), GWM ORA 5 (-2%), RENAULT BOREAL (+10%)
+> - MAZDA CX-30 CORE SEMIFULL — USD 25,990 (+0%) · Grupo Garden
+> - GAC GS4 MAX HEV GL — USD 25,990 (+0%) · De la Sobera
+> - SSANGYONG KGM KORANDO Deluxe — USD 26,490 (+2%) · Automotor
+> - JAECOO J7 PHEV Comfort — USD 26,600 (+2%) · Toyotoshi
+> - OMODA E5 FL LUX — USD 25,200 (-3%) · Toyotoshi
+> - KAIYI X7 LUX 1.6T 7S — USD 24,990 (-4%) · Automaq
+> **Solapa con modelos propios:** JETOUR DASHING (-4%), GWM NEW HAVAL H6 (-4%), GWM ORA 5 (-4%), RENAULT BOREAL (+8%)
 > Detalle completo: [[💰 Precios Mercado 0km (Datacar)]]. _No usar en copies públicos._
 
 
 > [!info] 📦 Stock, oferta y objetivos — uso interno
 
-> **Stock al 18-09:** 72 unidades (9 disponibles, 55 en viaje, 18 con propuesta) · 75 días promedio en stock.
+> **Stock al 18-09:** 72 unidades (9 disponibles, 55 en viaje, 18 con propuesta) · 100 días promedio en stock.
 > **Precio de lista (2026-09, planilla vencida):** USD 24,990 a 28,990 en 3 versión(es) · descuento hasta USD 2,000 (vencido).
 > **Acción comercial:** 1000$ bono y escritura gratis s/precio full
 > **Acción comercial:** -
@@ -201,7 +200,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-01 06:40*
+*Generado el 2026-11-26 06:48*
 
 ## 🔗 Contenido Relacionado
 

@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: f8addf7331f931f2c7badce128260b412a001fea04ae4f92f5e8c1075221db27
+estado: dormido
+firma: 4f4355a8a992827f258556f3f4c37e574add09053f04729c0e8f12b26d3a64bd
 git_rama: main
 git_remoto: https://github.com/debpalash/VoiceStudio.git
 git_sin_subir: 0
@@ -25,7 +25,7 @@ ultima_actividad: '2026-10-20'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-20 |
 | Stack | git, node, python |
 | Rama | main |

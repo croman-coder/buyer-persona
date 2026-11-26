@@ -1,22 +1,27 @@
 ---
 type: monitor-competencia
-created: '2026-10-31'
+created: '2026-11-25'
 tags:
 - competencia
 - monitor
 - promociones
-last_scan: '2026-10-31 08:00'
+last_scan: '2026-11-25 08:00'
 ---
 
 # 📢 Promociones de la Competencia
 
-> [!info] Última actualización: **2026-10-31 08:00** · Próximo scan automático
+> [!info] Última actualización: **2026-11-25 08:00** · Próximo scan automático
 
 > [!warning] 🔴 = Cambio detectado en este scan · 🟢 = Sin cambios
 
-## ✅ Sin Cambios Detectados
+## 🚨 Cambios Detectados en Este Scan
 
-No se detectaron cambios en promociones, precios o modelos desde el último scan (2026-10-31 08:00).
+### ⚠️ Automaq (Peugeot/Citroën)
+
+**Marcas afectadas:** Peugeot, Citroën
+
+**Prioridad:** BAJA
+**URL:** [https://automaq.com.py](https://automaq.com.py)
 
 ---
 
@@ -35,7 +40,7 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 - `prueba de manejo`
 - `test drive`
 
-**Modelos mencionados:** Frontier, Pathfinder, X-Trail E-Power, Kait, X-Trail, Kicks, Qashqai, Patrol
+**Modelos mencionados:** Kicks, Patrol, Pathfinder, X-Trail, X-Trail E-Power, Qashqai, Kait, Frontier
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -43,7 +48,7 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 - ESTO ES NISSAN X-TERRA
 - ESTO ES NISSAN KICKS
 - NUEVA NISSAN X-TRAIL E-POWER
-- ESTO ES NISSAN QASHQAI
+- ESTO ES NUEVA NISSAN PATHFINDER
 - SERVICE EN CASA
 - ME GUSTARÍA
 - NISSAN SOCIAL
@@ -72,7 +77,7 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 
 - `0km`
 
-**Modelos mencionados:** Montero, Triton, L200, Eclipse Cross
+**Modelos mencionados:** Montero, L200, Eclipse Cross, Triton
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -102,7 +107,7 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 - `0 km`
 - `test drive`
 
-**Modelos mencionados:** Picanto, K3, EV5, Soluto, K2700, Carnival, Sportage, Tasman, Seltos, Carens, Niro, EV9, Sorento, Sonet
+**Modelos mencionados:** EV5, Soluto, Carnival, Picanto, K3, Sportage, Seltos, Carens, Tasman, Sonet, K2700, Sorento
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -126,7 +131,7 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 **Marcas que compiten con:** Chery (SUV chino, compite con Jetour/Soueast)
 **URL:** [https://www.chery.com.py](https://www.chery.com.py)
 
-**Modelos mencionados:** T7 Pro, T2 Pro, M7, T8 Pro, T4 Pro, Himla
+**Modelos mencionados:** T4 Pro, Himla, T2 Pro, M7, T7 Pro, T8 Pro
 
 ---
 
@@ -140,7 +145,7 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 - `0km`
 - `test drive`
 
-**Modelos mencionados:** Cityray, Starray, Coolray, EX5, GX3, Azkarra
+**Modelos mencionados:** EX5, Starray, GX3, Coolray, Cityray
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -168,7 +173,7 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 
 - `exclusivo`
 
-**Modelos mencionados:** Polo, Amarok, T-Cross
+**Modelos mencionados:** T-Cross, Amarok, Polo
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -210,19 +215,19 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 
 ---
 
-### 🟢 📌 Automaq (Peugeot/Citroën)
+### 🔴 📌 Automaq (Peugeot/Citroën)
 
 **Marcas que compiten con:** Peugeot, Citroën
 **URL:** [https://automaq.com.py](https://automaq.com.py)
 
 **Promociones / Keywords detectados:**
 
-- `0km`
 - `beneficio`
 - `entrega`
 
 <details><summary>📄 Headings de la página</summary>
 
+- Automaq SAECA - Automotores y Maquinaria
 - Soluciones para cada sector del país
 - Agrícola
 - Agrícola
@@ -232,7 +237,6 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 - Logística
 - Vial & Forestal
 - Vial & Forestal
-- Neumáticos
 
 </details>
 
@@ -269,8 +273,8 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 ## 📋 Resumen Ejecutivo
 
 - **Competidores monitoreados:** 9
-- **Con cambios detectados:** 0 🔴
-- **Sin cambios:** 9 🟢
+- **Con cambios detectados:** 1 🔴
+- **Sin cambios:** 8 🟢
 
 ## 🔗 Auditoría Meta Ads (verificar anuncios activos)
 
@@ -288,4 +292,4 @@ No se detectaron cambios en promociones, precios o modelos desde el último scan
 - [[Buyer Personas MOC]]
 
 ---
-*Generado automáticamente el 2026-10-31 08:00 por monitor_competencia.py*
+*Generado automáticamente el 2026-11-25 08:00 por monitor_competencia.py*

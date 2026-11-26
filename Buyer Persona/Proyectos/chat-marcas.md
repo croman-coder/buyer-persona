@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: 600a502c903d300b9ea137f7d9ecbdebf3659f63b1a85ec9b2349ad63d38977d
+firma: 8b0f74fcb716a1fe1646a8489d4b15daa801d8f8f6cb67ef7357e6bdcd72c8ba
 git_rama: main
 git_remoto: https://github.com/croman-coder/chat-marcas.git
 git_sin_subir: 1
-git_ultimo_commit: '2026-10-27 4be9d35 docs(plan-3): fichas de Jetour y JMEV comparadas
-  con las webs; examen local'
+git_ultimo_commit: '2026-11-20 b02ad04 feat(precios): aviso por ntfy antes de que
+  venza la lista de precios del chat'
 hijos: []
 nombre: CHAT MARCAS
 resumen: Proyecto en /home/croman/Escritorio/CHAT MARCAS. Sin README.
@@ -17,7 +17,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-10-27'
+ultima_actividad: '2026-11-20'
 ---
 
 <!-- hermes:inicio -->
@@ -26,10 +26,10 @@ ultima_actividad: '2026-10-27'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-27 |
+| Última actividad | 2026-11-20 |
 | Stack | docker, git, node |
 | Rama | main |
-| Último commit | 2026-10-27 4be9d35 docs(plan-3): fichas de Jetour y JMEV comparadas con las webs; examen local |
+| Último commit | 2026-11-20 b02ad04 feat(precios): aviso por ntfy antes de que venza la lista de precios del chat |
 | Sin subir | 1 |
 | Ruta | `/home/croman/Escritorio/CHAT MARCAS` |
 <!-- hermes:fin -->

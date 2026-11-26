@@ -11,10 +11,10 @@ tags: [marketing, meta-ads]
 > Los textos no prometen tasas, plazos, garantías ni urgencias: salen del modelo y de los temas que más se repiten en sus anuncios, no del análisis interno de la ficha. La oferta del mes va aparte, al final. La campaña se crea en pausa. Cómo armarla y cuándo juzgarla: [[📘 Manual Buyer Persona#4.3 Flujo con Meta (hoy)|Manual, 4.3 y 4.4]].
 
 ## Público sugerido (de la ficha)
-- **Edad:** 35-44
+- **Edad:** 25-34
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Familia y espacio, Probar antes de comprar (test drive), Diseño y estatus, Seguridad y asistencias a la conducción
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Familia y espacio, Probar antes de comprar (test drive), Diseño y estatus, Garantía y respaldo posventa
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 231 caracteres

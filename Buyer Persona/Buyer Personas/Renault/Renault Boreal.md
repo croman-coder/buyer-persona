@@ -6,7 +6,7 @@ age_range: 35-44
 gender: Masculino
 locations:
 - Asunción
-created: '2026-11-01'
+created: '2026-11-26'
 tags:
 - buyer-persona
 - marketing
@@ -20,7 +20,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-03 → 2026-11-01 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -28,23 +28,23 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (35.5% de los contactos) · perfil propio del modelo
-- **Género predominante:** Masculino (76.2%)
+- **Edad:** 35-44 (38.3% de los contactos) · perfil propio del modelo
+- **Género predominante:** Masculino (77.6%)
 - **Ubicación:** Asunción
-- **Período leído:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `Renault Boreal`
 - **Marca:** [[Comprador Renault|Renault]]
 - **Tipo de vehículo:** SUV
 - **Ventas reales (ERP):** 4 unidades desde 2018 · últimos 12 meses: 4 · últimos 90 días: 3
 - **Pauta real (90 días):** 21 anuncios (2 activos)
-- **Brecha pauta/venta:** equilibrado ⚖️ — 1.4% de las ventas de la marca (12 meses) vs 2.7% de sus anuncios (ERP hasta 2026-09-11)
+- **Brecha pauta/venta:** equilibrado ⚖️ — 1.4% de las ventas de la marca (12 meses) vs 2.6% de sus anuncios (ERP hasta 2026-09-11)
   _Cómo se decide: **sub-pautado** si el modelo pone ≥5 % de las ventas de la marca y tiene menos de la mitad de anuncios que de ventas (escalar); **sobre-pautado** si pone ≥5 % de los anuncios y vende menos de la mitad de eso (revisar); **equilibrado** si no pasa ninguna de las dos._
 - **Ticket promedio (ERP, facturado):** USD 25,788
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 19,0 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,14×).
+- **Meta:** ellas son el 18,6 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,16×).
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — Renault]]
 
@@ -55,8 +55,8 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción
-- **Fuente edad/género:** anuncios de Meta que nombran a **Renault Boreal** (186 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 76.2%
-- **Distribución de edad (Meta):** 35-44: 35.5%, 45-54: 22.6%, 55-64: 15.6%, 25-34: 15.1%, 65+: 7.0%, 18-24: 4.3%
+- **Fuente edad/género:** anuncios de Meta que nombran a **Renault Boreal** (183 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 77.6%
+- **Distribución de edad (Meta):** 35-44: 38.3%, 45-54: 23.5%, 55-64: 15.3%, 25-34: 14.2%, 18-24: 4.4%, 65+: 4.4%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🎯 Intereses y Comportamientos
@@ -80,8 +80,8 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C (medio)
 - **Señales que se usaron:**
   - ticket promedio USD 25,788 (gama media)
-  - 92% pide financiación en el formulario (62 respuestas)
-  - 21.3% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 95% pide financiación en el formulario (21 respuestas)
+  - 21.2% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -133,8 +133,8 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Oferta:** la planilla de acciones comerciales cargada es de septiembre y ya venció (último dato: descuento hasta USD 2,500). No usar el descuento en el copy hasta cargar la de este mes.
 > **Formato:** En formularios, el video y la imagen (gráfica) no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto. Detalle: [[🎬 Materiales que funcionan — Renault]].
 > **Públicos hoy:** 94.4% de los adsets activos van a público frío; 6 de 107 adsets usan base propia (5 lookalike).
-> **Presupuesto sugerido:** ~USD 36/mes (hoy ~USD 70/mes según su peso en anuncios) → ~7 leads/mes al CPL actual de la marca (USD 4.55).
-> _Base del cálculo: 1.4% de las ventas de la marca sobre USD 2,577/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
+> **Presupuesto sugerido:** ~USD 35/mes (hoy ~USD 65/mes según su peso en anuncios) → ~9 leads/mes al CPL actual de la marca (USD 3.75).
+> _Base del cálculo: 1.4% de las ventas de la marca sobre USD 2,503/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -142,18 +142,18 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Renault (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 1,698
-> **Pidieron este modelo:** 54 de esos leads (3.2 %)
-> **Modelos más pedidos (toda la marca):** Pago 1 (264), Koleos (169), Pago 2 (54)
-> **Método de pago preferido:** financiación_propia (45), financiación_bancaria (12), pago_contado (5)
-> **Ciudad:** Asunción (308), Ciudad del Este (107), San Lorenzo (54)
-> **Interés de compra:** en_los_próximos_3_meses (453), este_mes (335), 3_meses (36)
+> **Total de leads de la marca en la ventana:** 2,002
+> **Pidieron este modelo:** 39 de esos leads (1.9 %)
+> **Modelos más pedidos (toda la marca):** Pago 1 (397), Koleos (212), Filante (94)
+> **Método de pago preferido:** financiación_propia (19), pago_contado (1), financiación_bancaria (1)
+> **Ciudad:** Asunción (324), Ciudad del Este (118), San Lorenzo (66)
+> **Interés de compra:** en_los_próximos_3_meses (528), este_mes (351), 3_meses (13)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Renault (90 días)
 
-> **Leads:** 2,462 → **convertidos:** 10 (0.4%)
-> **Por canal:** Meta madre 1,850, Meta asesores 599, Otros canales 13
+> **Leads:** 3,035 → **convertidos:** 12 (0.4%)
+> **Por canal:** Meta madre 2,133, Meta asesores 887, Otros canales 15
 > **Deals:** 0 — ganados 0, perdidos 0, en proceso 0 (win rate 0.0%)
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
@@ -161,15 +161,15 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!danger] ⚔️ Precio de mercado y competencia directa — uso interno (Datacar)
 
-> **Precio de lista:** USD 27,990 – 30,990 · segmento C-SUV · tercio más barato
+> **Precio de lista:** USD 27,990 – 31,990 · segmento C-SUV · tercio medio
 > **Competencia directa (±25% de precio):**
-> - JAECOO J7 PHEV Premium — USD 29,500 (+0%) · Toyotoshi
-> - TOYOTA COROLLA CROSS XLI (2027) — USD 29,800 (+1%) · Toyotoshi
-> - MAXUS D60 1.5 Turbo 7 DCT — USD 29,900 (+1%) · Condor
-> - NISSAN QASHQAI Sense AT — USD 29,990 (+2%) · Grupo Garden
-> - JEEP COMPASS Sport (Con techo) — USD 29,990 (+2%) · Grupo Garden
-> - ICAUR 03T REEV Comfort — USD 28,990 (-2%) · Grupo Garden
-> **Solapa con modelos propios:** GWM NEW HAVAL H6 (+5%), JETOUR T1 (-5%), MITSUBISHI ECLIPSE CROSS (+5%), SOUEAST S06 (-7%)
+> - GAC EMKOO GL — USD 29,990 (+0%) · De la Sobera
+> - NISSAN QASHQAI Sense AT — USD 29,990 (+0%) · Grupo Garden
+> - JEEP COMPASS Sport (Con techo) — USD 29,990 (+0%) · Grupo Garden
+> - CHERY T7 PRO CSH Premium — USD 29,990 (+0%) · Grupo Garden
+> - MAXUS D60 1.5 Turbo 7 DCT — USD 29,900 (-0%) · Condor
+> - TOYOTA COROLLA CROSS XLI (2027) — USD 29,800 (-1%) · Toyotoshi
+> **Solapa con modelos propios:** GWM NEW HAVAL H6 (+3%), SOUEAST S06 (-3%), MITSUBISHI ECLIPSE CROSS (+3%), JETOUR T1 (-7%)
 > Detalle completo: [[💰 Precios Mercado 0km (Datacar)]]. _No usar en copies públicos._
 
 
@@ -193,7 +193,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-01 06:40*
+*Generado el 2026-11-26 06:48*
 
 ## 🔗 Contenido Relacionado
 

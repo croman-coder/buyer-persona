@@ -1,11 +1,10 @@
 ---
 estado: activo
-firma: 081cd49856f9d7374b782bfc643da20cab28c4e51be7622aa1e5fb61977b3eff
+firma: a2a4d49111e6b776bae3059acf804363bb1de0d55c72e249fc67427929688232
 git_rama: main
 git_remoto: https://github.com/croman-coder/controlador-de-tv.git
 git_sin_subir: 0
-git_ultimo_commit: 2026-10-19 a04ea55 Horarios con varias franjas, perfil con foto
-  y barra lateral nueva
+git_ultimo_commit: '2026-11-10 8ba94ce Documentación: ADMIN_PASSWORD quitada de producción'
 hijos: []
 nombre: CONTROLADOR DE TV
 resumen: null
@@ -17,7 +16,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-10-19'
+ultima_actividad: '2026-11-10'
 ---
 
 <!-- hermes:inicio -->
@@ -26,10 +25,10 @@ ultima_actividad: '2026-10-19'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-19 |
+| Última actividad | 2026-11-10 |
 | Stack | docker, git, node |
 | Rama | main |
-| Último commit | 2026-10-19 a04ea55 Horarios con varias franjas, perfil con foto y barra lateral nueva |
+| Último commit | 2026-11-10 8ba94ce Documentación: ADMIN_PASSWORD quitada de producción |
 | Sin subir | 0 |
 | Ruta | `/home/croman/Escritorio/CONTROLADOR DE TV` |
 <!-- hermes:fin -->

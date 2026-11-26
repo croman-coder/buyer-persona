@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: c5e958cd84b5b1d5abfc4920404a2eba6405d0c66fb5403a919f31b9fa53bf7c
+firma: 66ed0c68bacdc5268eb90747bb12fb48c93f1e9e9c9f258d4ca299bb91a06de7
 git_rama: master
 git_remoto: https://github.com/croman-coder/carbid-ios.git
 git_sin_subir: 0

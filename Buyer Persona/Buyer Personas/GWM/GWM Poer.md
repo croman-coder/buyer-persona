@@ -7,7 +7,7 @@ gender: Masculino
 locations:
 - Asunción
 - San Lorenzo
-created: '2026-11-01'
+created: '2026-11-26'
 tags:
 - buyer-persona
 - marketing
@@ -21,7 +21,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-03 → 2026-11-01 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -29,24 +29,24 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (34.3% de los contactos) · perfil propio del modelo
-- **Género predominante:** Masculino (84.2%)
+- **Edad:** 35-44 (23.7% de los contactos) · perfil propio del modelo
+- **Género predominante:** Masculino (82.6%)
 - **Ubicación:** Asunción, San Lorenzo
-- **Período leído:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `GWM Poer`
 - **Marca:** [[Comprador GWM|GWM]]
 - **Tipo de vehículo:** Pickup
 - **Ventas reales (ERP):** 156 unidades desde 2018 · últimos 12 meses: 101 · últimos 90 días: 36
-- **Pauta real (90 días):** 112 anuncios (11 activos)
-- **Brecha pauta/venta:** equilibrado ⚖️ — 11.6% de las ventas de la marca (12 meses) vs 14.3% de sus anuncios (ERP hasta 2026-09-11)
+- **Pauta real (90 días):** 114 anuncios (10 activos)
+- **Brecha pauta/venta:** equilibrado ⚖️ — 11.6% de las ventas de la marca (12 meses) vs 14.2% de sus anuncios (ERP hasta 2026-09-11)
   _Cómo se decide: **sub-pautado** si el modelo pone ≥5 % de las ventas de la marca y tiene menos de la mitad de anuncios que de ventas (escalar); **sobre-pautado** si pone ≥5 % de los anuncios y vende menos de la mitad de eso (revisar); **equilibrado** si no pasa ninguna de las dos._
 - **Ticket promedio (ERP, facturado):** USD 29,405
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 33,5 % de los clics pero, viendo el mismo anuncio, contactan 0,45× lo que ellos (menos en 4 de 4 conjuntos): **ella investiga y él da el paso**.
-- **Lo que más las atrae:** anuncios de *diseño y estatus* (42,3 % de mujeres contra 27,6 % del modelo).
+- **Meta:** ellas son el 34,8 % de los clics; con el mismo anuncio contactan 0,65× lo que ellos, pero con 3 conjuntos todavía es una tendencia.
+- **Lo que más las atrae:** anuncios de *diseño y estatus* (42,2 % de mujeres contra 29,2 % del modelo).
 - **Quién paga (ERP, 12 meses):** el 47,5 % de sus 101 ventas a cliente final las facturó una empresa.
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — GWM]]
@@ -58,21 +58,21 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción, San Lorenzo
-- **Fuente edad/género:** anuncios de Meta que nombran a **GWM Poer** (458 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 84.2%
-- **Distribución de edad (Meta):** 35-44: 34.3%, 25-34: 22.9%, 45-54: 20.7%, 55-64: 12.0%, 65+: 8.3%, 18-24: 1.7%
+- **Fuente edad/género:** anuncios de Meta que nombran a **GWM Poer** (278 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 82.6%
+- **Distribución de edad (Meta):** 35-44: 23.7%, 25-34: 21.9%, 45-54: 20.9%, 65+: 17.3%, 55-64: 14.7%, 18-24: 1.4%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🎯 Intereses y Comportamientos
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (112 anuncios reales leídos):
-- Tecnología y conectividad · 48.6% de los anuncios
-- Seguridad y asistencias a la conducción · 31.5% de los anuncios
-- Diseño y estatus · 28.8% de los anuncios
-- Financiación en cuotas · 22.5% de los anuncios
-- Autos eléctricos y ahorro de combustible · 16.2% de los anuncios
-- Ofertas y promociones · 13.5% de los anuncios
+**Intereses observados** (114 anuncios reales leídos):
+- Tecnología y conectividad · 49.6% de los anuncios
+- Seguridad y asistencias a la conducción · 32.7% de los anuncios
+- Diseño y estatus · 28.3% de los anuncios
+- Financiación en cuotas · 23.0% de los anuncios
+- Autos eléctricos y ahorro de combustible · 17.7% de los anuncios
+- Ofertas y promociones · 13.3% de los anuncios
 
 _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, para no tener el mismo número dos veces._
 
@@ -83,8 +83,8 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C (medio)
 - **Señales que se usaron:**
   - ticket promedio USD 29,405 (gama media-alta)
-  - 76% pide financiación en el formulario (569 respuestas)
-  - 31.0% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 84% pide financiación en el formulario (1140 respuestas)
+  - 30.8% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción, San Lorenzo
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -113,7 +113,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!warning] 🔴 Dolores y Frustraciones
 
-> _De dónde sale: del texto de 111 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
+> _De dónde sale: del texto de 113 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
 >
 > - Compara el valor de la cuota mensual, no solo el precio de lista
 > - Sensible a promociones y precio por tiempo limitado
@@ -125,8 +125,8 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > - Conseguir financiación accesible con cuotas manejables
 > - Usar el vehículo como herramienta confiable de trabajo/negocio
-> - Probar el vehículo antes de decidir (test drive)
 > - Encontrar un vehículo con espacio adecuado para la familia
+> - Probar el vehículo antes de decidir (test drive)
 
 
 > [!info] 💡 Motivaciones de Compra
@@ -144,9 +144,9 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Canales:** Prioriza Showroom.
 > **Oferta:** la planilla de acciones comerciales cargada es de septiembre y ya venció (último dato: descuento hasta USD 2,000). No usar el descuento en el copy hasta cargar la de este mes.
 > **Formato:** En formularios, la imagen (gráfica) y el video no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto. Detalle: [[🎬 Materiales que funcionan — GWM]].
-> **Públicos hoy:** los 118 adsets activos van a público frío (109 con Advantage+). Sumar retargeting (formulario abierto sin enviar, visitantes web) y la base de compradores del ERP.
-> **Presupuesto sugerido:** ~USD 490/mes (hoy ~USD 604/mes según su peso en anuncios) → ~186 leads/mes al CPL actual de la marca (USD 2.63).
-> _Base del cálculo: 11.6% de las ventas de la marca sobre USD 4,221/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
+> **Públicos hoy:** los 100 adsets activos van a público frío (92 con Advantage+). Sumar retargeting (formulario abierto sin enviar, visitantes web) y la base de compradores del ERP.
+> **Presupuesto sugerido:** ~USD 484/mes (hoy ~USD 592/mes según su peso en anuncios) → ~224 leads/mes al CPL actual de la marca (USD 2.15).
+> _Base del cálculo: 11.6% de las ventas de la marca sobre USD 4,170/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -154,41 +154,41 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — GWM (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 4,820
+> **Total de leads de la marca en la ventana:** 5,810
 > **Pidieron este modelo:** 0 de esos leads (0.0 %)
-> **Modelos más pedidos (toda la marca):** Jolion (89), Solo Consulta (65), Usado (45)
-> **Método de pago preferido:** financiado (280), financiacion (152), contado (137)
-> **Ciudad:** Asunción (704), Ciudad del Este (290), Luque (132)
-> **Interés de compra:** en_el_mes (41), inmediata (17)
+> **Modelos más pedidos (toda la marca):** Jolion (178), Quiero Conocer Las Opciones (113), Usado (63)
+> **Método de pago preferido:** financiado (738), financiacion (219), contado (183)
+> **Ciudad:** Asunción (897), Ciudad del Este (414), Luque (174)
+> **Interés de compra:** inmediata (37), en_el_mes (37)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — GWM (90 días)
 
-> **Leads:** 4,864 → **convertidos:** 288 (5.9%)
-> **Por canal:** Meta asesores 2,462, Meta madre 2,039, Otros canales 363
-> **Deals:** 655 — ganados 47, perdidos 75, en proceso 533 (win rate 38.5%)
-> **Monto ganado:** USD 1,186,650 · ticket promedio USD 25,248
+> **Leads:** 6,576 → **convertidos:** 525 (8.0%)
+> **Por canal:** Meta asesores 3,656, Meta madre 2,537, Otros canales 383
+> **Deals:** 1,038 — ganados 59, perdidos 117, en proceso 862 (win rate 33.5%)
+> **Monto ganado:** USD 1,397,580 · ticket promedio USD 23,688
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
 
 
 > [!danger] ⚔️ Precio de mercado y competencia directa — uso interno (Datacar)
 
-> **Precio de lista:** USD 29,990 – 44,990 · segmento D-PICKUP · tercio medio
+> **Precio de lista:** USD 29,990 – 46,990 · segmento D-PICKUP · tercio más barato
 > **Competencia directa (±25% de precio):**
-> - NISSAN FRONTIER CD S Doble Cabina 4x4 MT — USD 35,990 (+0%) · Grupo Garden
-> - MAZDA BT-50 FULL MT — USD 35,990 (+0%) · Grupo Garden
-> - ISUZU D-MAX STD PLUS 1.9 cc | DC | MT — USD 36,000 (+0%) · Automotor
-> - CHANGAN HUNTER REEV 2027 — USD 34,990 (-3%) · Gorostiaga
-> - RIDDARA RD6 PHEV GLX — USD 36,990 (+3%) · Automotor
-> - NISSAN FRONTIER CS S Cabina Simple 4x4 MT — USD 34,990 (-3%) · Grupo Garden
-> **Solapa con modelos propios:** MITSUBISHI L200 (+0%), JAC T9 (-10%)
+> - JMC GRAND AVENUE Grand Avenue 4x4 AT — USD 31,990 (-3%) · Chacomer
+> - CHANGAN HUNTER Elite 4x4 — USD 31,990 (-3%) · Gorostiaga
+> - RIDDARA RD6 PHEV GL — USD 31,990 (-3%) · Automotor
+> - ISUZU D-MAX STD PLUS 1.9 cc | CS | MT — USD 33,990 (+3%) · Automotor
+> - CHEVROLET S10 WT 4X4 MT Simple Cabina — USD 33,990 (+3%) · Grupo Garden
+> - MAXUS T60 T60 D20 Elite AT 4x2 con Cuero — USD 31,900 (-3%) · Condor
+> **Solapa con modelos propios:** JAC T9 (-2%), MITSUBISHI L200 (+9%)
 > Detalle completo: [[💰 Precios Mercado 0km (Datacar)]]. _No usar en copies públicos._
 
 
 > [!info] 📦 Stock, oferta y objetivos — uso interno
 
-> **Stock al 18-09:** 56 unidades (21 disponibles, 30 en viaje, 6 con propuesta) · 58 días promedio en stock.
+> **Stock al 18-09:** 56 unidades (21 disponibles, 30 en viaje, 6 con propuesta) · 83 días promedio en stock.
 > **Precio de lista (2026-09, planilla vencida):** USD 24,990 a 42,990 en 4 versión(es) · descuento hasta USD 2,000 (vencido) · ritmo 11.6 unidades/mes.
 > **Acción comercial:** ultimas unidades version intermedia
 > **Negociaciones abiertas del modelo:** 4 (2026-09 semana 1).
@@ -207,7 +207,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-01 06:40*
+*Generado el 2026-11-26 06:48*
 
 ## 🔗 Contenido Relacionado
 

@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: d3e400e6ddcfe5248eb43a7b2e3613e11f27df55cab0b370611a7897283ece63
+estado: dormido
+firma: 085be9dd9cb1bdece34b0968ab2ff70072abe5a619e066e682efdb49f52d8061
 git_rama: main
 git_remoto: https://github.com/morluto/rea.git
 git_sin_subir: 0
@@ -24,7 +24,7 @@ ultima_actividad: '2026-10-21'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-21 |
 | Stack | git, node |
 | Rama | main |

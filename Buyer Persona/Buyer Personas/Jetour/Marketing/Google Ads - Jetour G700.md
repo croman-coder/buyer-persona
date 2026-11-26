@@ -21,8 +21,8 @@ tags: [marketing, google-ads]
 | 5 | Conocelo en el Salón | 20 |
 | 6 | Respaldo de Posventa Oficial | 28 |
 | 7 | Eficiencia en Cada Kilómetro | 28 |
-| 8 | Financiación a tu Medida | 24 |
-| 9 | Tecnología y Conectividad | 25 |
+| 8 | Tecnología y Conectividad | 25 |
+| 9 | Diseño que se Nota | 18 |
 | 10 | G700 0km | 8 |
 | 11 | Versiones y Equipamiento | 24 |
 | 12 | Hablá con un Asesor | 19 |
@@ -34,7 +34,7 @@ tags: [marketing, google-ads]
 | 1 | Jetour G700: cotizá y conocelo en el concesionario oficial. | 59 |
 | 2 | Service oficial y repuestos originales, con el respaldo de la marca. | 68 |
 | 3 | Consultá consumo, autonomía y costo de mantenimiento con un asesor. | 67 |
-| 4 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
+| 4 | Tecnología y conectividad que usás todos los días. Pedí tu cotización. | 70 |
 
 **URL visible:** `…/G700/Cotizar` (cada tramo, máx. 15 caracteres)
 

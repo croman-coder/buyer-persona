@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: 9891372268d386a7b48df9103545211d76436c57496d3445c8d53f1c8bf77906
+firma: cce5ea9a3656ae353d37508734a9f885478733aead787fe68a9d858c9edc6cd6
 git_rama: main
 git_remoto: git@github-croman:croman-coder/callbots.git
-git_sin_subir: 0
-git_ultimo_commit: '2026-10-31 05cc089 docs(panel): corregir la nota del caché de
-  Cloudflare del fondo'
+git_sin_subir: 11
+git_ultimo_commit: '2026-11-23 72e0a9e docs(voz): relevamiento de Dapta, qué usa para
+  que la llamada suene natural'
 hijos: []
 nombre: CALLBOT
 resumen: Proyecto en /home/croman/Escritorio/CALLBOT. Sin info de lenguaje en README.
@@ -16,7 +16,7 @@ stack:
 - docker
 - git
 tipo: proyecto
-ultima_actividad: '2026-10-31'
+ultima_actividad: '2026-11-23'
 ---
 
 <!-- hermes:inicio -->
@@ -25,10 +25,10 @@ ultima_actividad: '2026-10-31'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-31 |
+| Última actividad | 2026-11-23 |
 | Stack | docker, git |
 | Rama | main |
-| Último commit | 2026-10-31 05cc089 docs(panel): corregir la nota del caché de Cloudflare del fondo |
-| Sin subir | 0 |
+| Último commit | 2026-11-23 72e0a9e docs(voz): relevamiento de Dapta, qué usa para que la llamada suene natural |
+| Sin subir | 11 |
 | Ruta | `/home/croman/Escritorio/CALLBOT` |
 <!-- hermes:fin -->

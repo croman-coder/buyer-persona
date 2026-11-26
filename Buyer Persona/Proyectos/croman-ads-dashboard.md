@@ -1,9 +1,9 @@
 ---
 estado: activo
-firma: 68663cf08f1089dcbdd203dfb6e485734effc424568b83955fe1f96dffb74cb0
+firma: d54790a8219e6ebb811d360556be821241a993260de612f01a0f585ffbe3f333
 git_rama: diseno-ads
 git_remoto: https://github.com/croman-coder/APP-DE-PAUTAS.git
-git_sin_subir: 0
+git_sin_subir: 1
 git_ultimo_commit: '2026-10-23 bd86062 merge: el arreglo urgente de la estrategia
   (18a9de5, en producción) entra a la rama del gerente por WhatsApp'
 hijos: []
@@ -18,7 +18,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-11-01'
+ultima_actividad: '2026-11-19'
 ---
 
 <!-- hermes:inicio -->
@@ -27,10 +27,10 @@ ultima_actividad: '2026-11-01'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-01 |
+| Última actividad | 2026-11-19 |
 | Stack | docker, git, node |
 | Rama | diseno-ads |
 | Último commit | 2026-10-23 bd86062 merge: el arreglo urgente de la estrategia (18a9de5, en producción) entra a la rama del gerente por WhatsApp |
-| Sin subir | 0 |
+| Sin subir | 1 |
 | Ruta | `/home/croman/Escritorio/croman-ads-dashboard` |
 <!-- hermes:fin -->

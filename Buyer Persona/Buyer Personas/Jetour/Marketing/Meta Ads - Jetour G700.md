@@ -15,15 +15,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 65+
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Garantía y respaldo posventa, Autos eléctricos y ahorro de combustible, Probar antes de comprar (test drive), Financiación en cuotas, Tecnología y conectividad
+- **Temas que atraen** (para el creativo, no para segmentar): Garantía y respaldo posventa, Autos eléctricos y ahorro de combustible, Probar antes de comprar (test drive), Tecnología y conectividad, Diseño y estatus
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
-**Opción 1** · 244 caracteres
+**Opción 1** · 256 caracteres
 ```
 🚗 Jetour G700
 ✅ Posventa oficial: service y repuestos originales de la marca.
 ✅ Consumo y autonomía: te pasamos los datos reales de cada versión.
-✅ Financiación: planes y formas de pago a tu medida.
+✅ Tecnología y conectividad para el día a día, según la versión.
 
 Vení a verlo al salón y pedí tu cotización 👇
 ```

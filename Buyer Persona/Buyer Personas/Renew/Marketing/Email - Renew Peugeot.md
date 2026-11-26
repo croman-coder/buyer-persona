@@ -22,8 +22,8 @@ Hola {nombre}:
 Gracias por tu interés en Peugeot usados certificados. Esto es lo que más nos consultan:
 
 • Financiación: planes y formas de pago a tu medida.
-• Test drive sin compromiso, el día y horario que elijas.
 • Usado certificado: revisado y con el respaldo de Renew.
+• Test drive sin compromiso, el día y horario que elijas.
 
 Lo mejor es verlo en persona: coordiná tu visita y probalo antes de decidir.
 

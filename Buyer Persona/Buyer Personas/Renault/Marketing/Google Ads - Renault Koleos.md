@@ -22,11 +22,10 @@ tags: [marketing, google-ads]
 | 6 | Tecnología y Conectividad | 25 |
 | 7 | Diseño que se Nota | 18 |
 | 8 | Financiación a tu Medida | 24 |
-| 9 | Seguridad en Cada Viaje | 23 |
-| 10 | Koleos 0km | 10 |
-| 11 | Versiones y Equipamiento | 24 |
-| 12 | Hablá con un Asesor | 19 |
-| 13 | Pedí tu Cotización Hoy | 22 |
+| 9 | Koleos 0km | 10 |
+| 10 | Versiones y Equipamiento | 24 |
+| 11 | Hablá con un Asesor | 19 |
+| 12 | Pedí tu Cotización Hoy | 22 |
 
 ## Descripciones (hasta 4 · máx. 90 caracteres)
 | # | Descripción | Caract. |

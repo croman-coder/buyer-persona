@@ -14,15 +14,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 25-34
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Probar antes de comprar (test drive), Garantía y respaldo posventa, Familia y espacio, Ofertas y promociones
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Garantía y respaldo posventa, Probar antes de comprar (test drive), Familia y espacio, Ofertas y promociones
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 243 caracteres
 ```
 🚗 Kia usados certificados
 ✅ Financiación: planes y formas de pago a tu medida.
-✅ Test drive sin compromiso, el día y horario que elijas.
 ✅ Usado certificado: revisado y con el respaldo de Renew.
+✅ Test drive sin compromiso, el día y horario que elijas.
 
 Coordiná tu visita y probalo antes de decidir 👇
 ```

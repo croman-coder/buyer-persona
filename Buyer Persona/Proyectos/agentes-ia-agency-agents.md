@@ -1,6 +1,6 @@
 ---
 estado: archivado
-firma: caade3fb14384d73873427bce015251c9a6a63a9446d903f4839f019a436e97c
+firma: 5affab192f9cd2121c492d8836d0e606eab095da553802bcdf3abe7d08632cdc
 git_rama: main
 git_remoto: https://github.com/msitarzewski/agency-agents
 git_sin_subir: 0

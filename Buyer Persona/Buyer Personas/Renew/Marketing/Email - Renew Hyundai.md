@@ -22,8 +22,8 @@ Hola {nombre}:
 Gracias por tu interés en Hyundai usados certificados. Esto es lo que más nos consultan:
 
 • Financiación: planes y formas de pago a tu medida.
-• Espacio y comodidad para viajar en familia.
 • Usado certificado: revisado y con el respaldo de Renew.
+• Espacio y comodidad para viajar en familia.
 
 Lo mejor es verlo en persona: coordiná tu visita y probalo antes de decidir.
 

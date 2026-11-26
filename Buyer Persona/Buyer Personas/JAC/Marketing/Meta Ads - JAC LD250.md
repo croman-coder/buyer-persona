@@ -15,14 +15,14 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Trabajo, negocio y carga, Financiación en cuotas, Garantía y respaldo posventa, Familia y espacio, Probar antes de comprar (test drive)
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Trabajo, negocio y carga, Garantía y respaldo posventa, Familia y espacio, Probar antes de comprar (test drive)
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 222 caracteres
 ```
 🚗 JAC LD250
-✅ Capacidad y respaldo para tu trabajo y tu negocio.
 ✅ Financiación: planes y formas de pago a tu medida.
+✅ Capacidad y respaldo para tu trabajo y tu negocio.
 ✅ Posventa oficial: service y repuestos originales de la marca.
 
 Coordiná tu test drive sin compromiso 👇

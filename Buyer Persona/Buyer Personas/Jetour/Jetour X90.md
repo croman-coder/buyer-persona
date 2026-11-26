@@ -7,7 +7,7 @@ gender: Masculino
 locations:
 - Asunción
 - Ciudad del Este
-created: '2026-11-01'
+created: '2026-11-26'
 tags:
 - buyer-persona
 - marketing
@@ -21,7 +21,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-03 → 2026-11-01 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -29,23 +29,23 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 65+ (41.9% de los contactos) · perfil propio del modelo
-- **Género predominante:** Masculino (68.7%)
+- **Edad:** 65+ (50.0% de los contactos) · perfil propio del modelo
+- **Género predominante:** Masculino (56.5%)
 - **Ubicación:** Asunción, Ciudad del Este
-- **Período leído:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `Jetour X90`
 - **Marca:** [[Comprador Jetour|Jetour]]
 - **Tipo de vehículo:** SUV
 - **Ventas reales (ERP):** 43 unidades desde 2018
 - **Pauta real (90 días):** 43 anuncios (34 activos)
-- **Brecha pauta/venta:** equilibrado ⚖️ — 0.0% de las ventas de la marca (12 meses) vs 4.9% de sus anuncios (ERP hasta 2026-09-11)
+- **Brecha pauta/venta:** equilibrado ⚖️ — 0.0% de las ventas de la marca (12 meses) vs 4.7% de sus anuncios (ERP hasta 2026-09-11)
   _Cómo se decide: **sub-pautado** si el modelo pone ≥5 % de las ventas de la marca y tiene menos de la mitad de anuncios que de ventas (escalar); **sobre-pautado** si pone ≥5 % de los anuncios y vende menos de la mitad de eso (revisar); **equilibrado** si no pasa ninguna de las dos._
 - **Ticket promedio (ERP, facturado):** USD 28,272
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 43,0 % de los clics; con el mismo anuncio contactan 0,60× lo que ellos, pero con 1 conjuntos todavía es una tendencia.
+- Todavía sin datos suficientes de este modelo: ver la nota de la marca.
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — Jetour]]
 
@@ -56,8 +56,8 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 65+
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción, Ciudad del Este
-- **Fuente edad/género:** anuncios de Meta que nombran a **Jetour X90** (198 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 68.7%
-- **Distribución de edad (Meta):** 65+: 41.9%, 55-64: 16.7%, 35-44: 15.7%, 45-54: 15.7%, 25-34: 8.1%, 18-24: 2.0%
+- **Fuente edad/género:** anuncios de Meta que nombran a **Jetour X90** (108 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 56.5%
+- **Distribución de edad (Meta):** 65+: 50.0%, 35-44: 14.8%, 45-54: 13.9%, 55-64: 13.0%, 25-34: 8.3%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🎯 Intereses y Comportamientos
@@ -81,7 +81,7 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C+ (medio-alto)
 - **Señales que se usaron:**
   - ticket promedio USD 28,272 (gama media-alta)
-  - 25.4% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 23.9% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción, Ciudad del Este
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -134,8 +134,8 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > **Mensaje clave:** Enfoca la comunicación en 'Jetour X90'.
 > **Canales:** Prioriza Showroom.
-> **Formato:** Para la próxima pauta de formularios: **imagen (gráfica)**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar el carrusel para seguir comparando. Detalle: [[🎬 Materiales que funcionan — Jetour]].
-> **Públicos hoy:** 99.6% de los adsets activos van a público frío; 1 de 259 adsets usan base propia (1 lookalike).
+> **Formato:** Para la próxima pauta de formularios: **imagen (gráfica)**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar el video para seguir comparando. Detalle: [[🎬 Materiales que funcionan — Jetour]].
+> **Públicos hoy:** 99.6% de los adsets activos van a público frío; 1 de 236 adsets usan base propia (1 lookalike).
 > **Presupuesto:** sin ventas en el ERP para este modelo.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
@@ -144,19 +144,19 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Jetour (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 7,740
+> **Total de leads de la marca en la ventana:** 8,618
 > **Pidieron este modelo:** 0 de esos leads (0.0 %)
-> **Modelos más pedidos (toda la marca):** X50 (119), X70 (93), Dashing (63)
-> **Ciudad:** Asunción (472), Ciudad del Este (176), Luque (83)
-> **Interés de compra:** solo_estoy_averiguando (2), nececito saber como es el plan de 330c ds por mes (1), Colonia Mayor Otaño (1)
+> **Modelos más pedidos (toda la marca):** G700 (154), X50 (144), X70 (108)
+> **Ciudad:** Asunción (554), Ciudad del Este (216), Luque (110)
+> **Interés de compra:** solo_estoy_averiguando (2), nececito saber como es el plan de 330c ds por mes (1), inmediatamente (1)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Jetour (90 días)
 
-> **Leads:** 6,840 → **convertidos:** 181 (2.6%)
-> **Por canal:** Meta madre 3,472, Meta asesores 3,143, Otros canales 225
-> **Deals:** 437 — ganados 28, perdidos 24, en proceso 385 (win rate 53.8%)
-> **Monto ganado:** USD 693,730 · ticket promedio USD 24,776
+> **Leads:** 9,240 → **convertidos:** 333 (3.6%)
+> **Por canal:** Meta madre 4,813, Meta asesores 4,182, Otros canales 245
+> **Deals:** 757 — ganados 58, perdidos 35, en proceso 664 (win rate 62.4%)
+> **Monto ganado:** USD 1,429,479 · ticket promedio USD 24,646
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
 
@@ -178,7 +178,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-01 06:40*
+*Generado el 2026-11-26 06:48*
 
 ## 🔗 Contenido Relacionado
 

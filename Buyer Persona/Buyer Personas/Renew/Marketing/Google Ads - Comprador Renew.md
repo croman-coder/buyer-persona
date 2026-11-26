@@ -19,8 +19,8 @@ tags: [marketing, google-ads]
 | 4 | Probalo Antes de Comprar | 24 |
 | 5 | Usados Usado | 12 |
 | 6 | Financiación a tu Medida | 24 |
-| 7 | Espacio para Toda la Familia | 28 |
-| 8 | Usado con Respaldo | 18 |
+| 7 | Usado con Respaldo | 18 |
+| 8 | Espacio para Toda la Familia | 28 |
 | 9 | Jetour Usado | 12 |
 | 10 | Renault Usado | 13 |
 | 11 | Hablá con un Asesor | 19 |
@@ -31,8 +31,8 @@ tags: [marketing, google-ads]
 |---|---|---|
 | 1 | Usados certificados de varias marcas en Renew. Cotizá y coordiná tu visita. | 75 |
 | 2 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
-| 3 | Probalo antes de decidir: coordiná tu test drive en el día y horario que prefieras. | 83 |
-| 4 | Espacio y comodidad para viajar con toda la familia. Vení a conocerlo. | 70 |
+| 3 | Usados certificados, revisados y con el respaldo de Renew. | 58 |
+| 4 | Probalo antes de decidir: coordiná tu test drive en el día y horario que prefieras. | 83 |
 
 **URL visible:** `…/Renew/Usados` (cada tramo, máx. 15 caracteres)
 

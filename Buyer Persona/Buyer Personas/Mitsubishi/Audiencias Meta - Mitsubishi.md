@@ -5,23 +5,24 @@ tags: [marketing, meta-ads, audiencias, remarketing]
 ---
 # 🎯 Audiencias Meta ya guardadas — Mitsubishi
 
-_51 públicos únicos encontrados en las cuentas de Mitsubishi. Reusalos para remarketing en vez de crear uno nuevo._
+_52 públicos únicos encontrados en las cuentas de Mitsubishi. Reusalos para remarketing en vez de crear uno nuevo._
 
 | Audiencia | Tipo | Tamaño aprox. |
 |---|---|---|
-| RMK IG | General (365) | Interacción Instagram | 16,300 |
+| RMK IG | General (365) | Interacción Instagram | 21,000 |
 | RMK IG | Interactuaron (365) | Interacción Instagram | 10,700 |
-| RMK FB | General (365) | Interacción (IG/FB/anuncios) | 6,600 |
-| RMK WEB | Page View (180) | Visitantes del sitio | 6,500 |
-| RMK WEB | Contact (180) | Visitantes del sitio | 6,200 |
-| RMK WEB | Todos los visitantes del sitio web (180) | Visitantes del sitio | 6,100 |
+| RMK WEB | Page View (180) | Visitantes del sitio | 10,500 |
+| RMK WEB | Contact (180) | Visitantes del sitio | 10,300 |
+| RMK WEB | Todos los visitantes del sitio web (180) | Visitantes del sitio | 10,200 |
+| RMK FB | General (365) | Interacción (IG/FB/anuncios) | 8,800 |
 | RMK FB | Seguidores actuales | Interacción (IG/FB/anuncios) | 3,800 |
-| RMK FORM | Destinator | Abrió y no envió | 90 días | Interacción (IG/FB/anuncios) | 3,700 |
-| RMK WEB | CP Destinator - vio Form / no envio (90) | Interacción (IG/FB/anuncios) | 3,500 |
-| Mitsubishi | Público Instagram | Interacción Instagram | 2,900 |
-| RMK FORM | L200 | Abrió y no envió | 90 días | Interacción (IG/FB/anuncios) | 2,800 |
 | RMK VIDEOS TODOS | 15S (365) | Interacción (IG/FB/anuncios) | 2,500 |
+| RMK FORM | Destinator | Abrió y no envió | 90 días | Interacción (IG/FB/anuncios) | 2,400 |
+| RMK WEB | CP Destinator - vio Form / no envio (90) | Interacción (IG/FB/anuncios) | 2,400 |
 | RMK VIDEOS | 95% (365) | Interacción (IG/FB/anuncios) | 2,400 |
+| Mitsubishi | Público Instagram | Interacción Instagram | 2,200 |
+| Leads-Mitsubishi-2026-10-14-_1_-_1_ (1).csv | Personalizada | 2,100 |
+| RMK FORM | L200 | Abrió y no envió | 90 días | Interacción (IG/FB/anuncios) | 1,900 |
 | MONTERO | FORMULARIOS ABIERTOS NO ENVIADOS | Interacción (IG/FB/anuncios) | 1,000 |
 | Público similar (5%) - LEAD FORM | Outlander | Enviado | 90 días | Público similar (Lookalike) | 1,000 |
 | LEAD FORM | Outlander | Enviado | 90 días | Interacción (IG/FB/anuncios) | 1,000 |

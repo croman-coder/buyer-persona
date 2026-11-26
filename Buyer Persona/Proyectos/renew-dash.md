@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: 8f8d486ff275203a4413a45cc2618b31dea7a800945dca8e658114c886c1d2ed
+firma: 1be959da8b0981edbc523e8ebfc1928e5319cd2d2151fdfa1c87445cb8c81900
 git_rama: main
 git_remoto: git@github-croman:croman-coder/renew-dash.git
 git_sin_subir: 0
-git_ultimo_commit: 2026-10-31 db93637 Aviso por ntfy cuando la app de tasación queda
-  sin autos vendidos figurando como stock
+git_ultimo_commit: '2026-11-12 a842c17 Horas con más visitas: todas las horas del
+  día, no solo las 8 mejores'
 hijos: []
 nombre: RENEW DASH
 resumen: null
@@ -16,7 +16,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-10-31'
+ultima_actividad: '2026-11-12'
 ---
 
 <!-- hermes:inicio -->
@@ -25,10 +25,10 @@ ultima_actividad: '2026-10-31'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-31 |
+| Última actividad | 2026-11-12 |
 | Stack | git, node |
 | Rama | main |
-| Último commit | 2026-10-31 db93637 Aviso por ntfy cuando la app de tasación queda sin autos vendidos figurando como stock |
+| Último commit | 2026-11-12 a842c17 Horas con más visitas: todas las horas del día, no solo las 8 mejores |
 | Sin subir | 0 |
 | Ruta | `/home/croman/Escritorio/RENEW DASH` |
 <!-- hermes:fin -->

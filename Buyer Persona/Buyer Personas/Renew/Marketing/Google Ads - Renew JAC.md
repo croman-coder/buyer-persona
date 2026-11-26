@@ -20,8 +20,9 @@ tags: [marketing, google-ads]
 | 5 | Probalo Antes de Comprar | 24 |
 | 6 | Financiación a tu Medida | 24 |
 | 7 | Usado con Respaldo | 18 |
-| 8 | Hablá con un Asesor | 19 |
-| 9 | Pedí tu Cotización Hoy | 22 |
+| 8 | Eficiencia en Cada Kilómetro | 28 |
+| 9 | Hablá con un Asesor | 19 |
+| 10 | Pedí tu Cotización Hoy | 22 |
 
 ## Descripciones (hasta 4 · máx. 90 caracteres)
 | # | Descripción | Caract. |

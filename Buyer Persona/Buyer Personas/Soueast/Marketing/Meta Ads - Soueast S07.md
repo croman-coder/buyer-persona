@@ -15,14 +15,14 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Garantía y respaldo posventa, Diseño y estatus, Tecnología y conectividad, Ofertas y promociones, Probar antes de comprar (test drive)
+- **Temas que atraen** (para el creativo, no para segmentar): Diseño y estatus, Garantía y respaldo posventa, Tecnología y conectividad, Familia y espacio, Ofertas y promociones
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 224 caracteres
 ```
 🚗 Soueast S07
-✅ Posventa oficial: service y repuestos originales de la marca.
 ✅ Un diseño que se nota en cada detalle.
+✅ Posventa oficial: service y repuestos originales de la marca.
 ✅ Tecnología y conectividad para el día a día, según la versión.
 
 Coordiná tu test drive sin compromiso 👇

@@ -12,18 +12,18 @@ tags: [marketing, meta-ads]
 > Los textos no prometen tasas, plazos, garantías ni urgencias: salen del modelo y de los temas que más se repiten en sus anuncios, no del análisis interno de la ficha. La oferta del mes va aparte, al final. La campaña se crea en pausa. Cómo armarla y cuándo juzgarla: [[📘 Manual Buyer Persona#4.3 Flujo con Meta (hoy)|Manual, 4.3 y 4.4]].
 
 ## Público sugerido (de la ficha)
-- **Edad:** 35-44
+- **Edad:** 45-54
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Garantía y respaldo posventa, Diseño y estatus, Tecnología y conectividad, Familia y espacio, Probar antes de comprar (test drive)
+- **Temas que atraen** (para el creativo, no para segmentar): Diseño y estatus, Tecnología y conectividad, Garantía y respaldo posventa, Familia y espacio, Probar antes de comprar (test drive)
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 224 caracteres
 ```
 🚗 Soueast S09
-✅ Posventa oficial: service y repuestos originales de la marca.
 ✅ Un diseño que se nota en cada detalle.
 ✅ Tecnología y conectividad para el día a día, según la versión.
+✅ Posventa oficial: service y repuestos originales de la marca.
 
 Coordiná tu test drive sin compromiso 👇
 ```

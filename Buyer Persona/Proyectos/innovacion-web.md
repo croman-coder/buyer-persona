@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: 93f93ea2a4bcd483e05e91573582c23cd28ae8cc84ea6a418c3b5354bff339de
+estado: dormido
+firma: 96aaaf2756b364402681b3b66272fbb20f4fd41e8edd67a90c07c251f8f44fe2
 git_rama: main
 git_remoto: https://github.com/croman-coder/innovacion-santarosa.git
 git_sin_subir: 0
@@ -25,7 +25,7 @@ ultima_actividad: '2026-10-20'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-20 |
 | Stack | docker, git, web |
 | Rama | main |

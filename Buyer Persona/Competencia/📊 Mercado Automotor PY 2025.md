@@ -6,7 +6,7 @@ unidades_mercado: 118260
 unidades_santa_rosa: 6540
 share_santa_rosa: 5.5
 marcas_en_el_mercado: 74
-actualizado: 2026-10-26
+actualizado: 2026-11-23
 tags: [mercado, cadam, matriculaciones, share]
 ---
 
@@ -95,6 +95,6 @@ Las marcas propias van marcadas.
 > [!danger] Uso interno
 > Por ley de Paraguay no se puede hacer publicidad comparativa nombrando marcas o modelos de la competencia. Estos datos sirven para decidir pauta, producto y precio — nunca para un copy público.
 
-*Generado el 2026-10-26 desde advisor.santarosa.lat*
+*Generado el 2026-11-23 desde advisor.santarosa.lat*
 
 <!-- hermes:fin -->

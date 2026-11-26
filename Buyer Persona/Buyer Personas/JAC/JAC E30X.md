@@ -7,7 +7,7 @@ gender: Masculino
 locations:
 - Asunción
 - San Lorenzo
-created: '2026-11-01'
+created: '2026-11-26'
 tags:
 - buyer-persona
 - marketing
@@ -21,7 +21,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-03 → 2026-11-01 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -29,15 +29,15 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (38.2% de los contactos) · perfil propio del modelo
-- **Género predominante:** Masculino (88.0%)
+- **Edad:** 35-44 (35.8% de los contactos) · perfil propio del modelo
+- **Género predominante:** Masculino (87.2%)
 - **Ubicación:** Asunción, San Lorenzo
-- **Período leído:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `JAC E30X`
 - **Marca:** [[Comprador JAC|JAC]]
 - **Tipo de vehículo:** Eléctrico
 - **Ventas reales (ERP):** 15 unidades desde 2018 · últimos 12 meses: 12 · últimos 90 días: 1
-- **Pauta real (90 días):** 37 anuncios (12 activos)
+- **Pauta real (90 días):** 33 anuncios (5 activos)
 - **Brecha pauta/venta:** equilibrado ⚖️ — 7.9% de las ventas de la marca (12 meses) vs 8.2% de sus anuncios (ERP hasta 2026-09-11)
   _Cómo se decide: **sub-pautado** si el modelo pone ≥5 % de las ventas de la marca y tiene menos de la mitad de anuncios que de ventas (escalar); **sobre-pautado** si pone ≥5 % de los anuncios y vende menos de la mitad de eso (revisar); **equilibrado** si no pasa ninguna de las dos._
 - **Ticket promedio (ERP, facturado):** USD 22,896
@@ -45,7 +45,8 @@ tags:
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 10,7 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,16×).
+- **Meta:** ellas son el 11,3 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,13×).
+- **Lo que más atrae a los mayores de 55:** *tecnología y conectividad* (21,1 % contra 12,0 % del modelo).
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — JAC]]
 
@@ -56,21 +57,21 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción, San Lorenzo
-- **Fuente edad/género:** anuncios de Meta que nombran a **JAC E30X** (1,279 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 88.0%
-- **Distribución de edad (Meta):** 35-44: 38.2%, 25-34: 24.9%, 45-54: 22.0%, 55-64: 8.0%, 18-24: 3.8%, 65+: 3.1%
+- **Fuente edad/género:** anuncios de Meta que nombran a **JAC E30X** (1,531 contactos en la ventana), ponderado por contactos (formularios y chats) — Masculino 87.2%
+- **Distribución de edad (Meta):** 35-44: 35.8%, 25-34: 26.0%, 45-54: 23.2%, 55-64: 8.4%, 18-24: 3.8%, 65+: 2.9%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🎯 Intereses y Comportamientos
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (37 anuncios reales leídos):
-- Tecnología y conectividad · 86.5% de los anuncios
-- Autos eléctricos y ahorro de combustible · 81.1% de los anuncios
-- Diseño y estatus · 73.0% de los anuncios
-- Garantía y respaldo posventa · 45.9% de los anuncios
-- Financiación en cuotas · 13.5% de los anuncios
-- Ofertas y promociones · 8.1% de los anuncios
+**Intereses observados** (33 anuncios reales leídos):
+- Tecnología y conectividad · 84.8% de los anuncios
+- Autos eléctricos y ahorro de combustible · 81.8% de los anuncios
+- Diseño y estatus · 69.7% de los anuncios
+- Garantía y respaldo posventa · 42.4% de los anuncios
+- Financiación en cuotas · 15.2% de los anuncios
+- Ofertas y promociones · 9.1% de los anuncios
 
 _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, para no tener el mismo número dos veces._
 
@@ -82,7 +83,7 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **Señales que se usaron:**
   - ticket promedio USD 22,896 (gama media)
   - 0% pide financiación en el formulario (1 respuestas)
-  - 16.5% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 14.9% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción, San Lorenzo
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -107,7 +108,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!warning] 🔴 Dolores y Frustraciones
 
-> _De dónde sale: del texto de 37 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
+> _De dónde sale: del texto de 33 anuncios reales de este modelo. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
 >
 > - Ansiedad de autonomía/carga: evalúa km reales y tiempo de carga antes de decidir
 > - Compara el valor de la cuota mensual, no solo el precio de lista
@@ -133,9 +134,9 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Canales:** Prioriza Showroom.
 > **Oferta:** la planilla de acciones comerciales cargada es de septiembre y ya venció (último dato: descuento hasta USD 1,000). No usar el descuento en el copy hasta cargar la de este mes.
 > **Formato:** Para la próxima pauta de formularios: **video**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar la imagen (gráfica) para seguir comparando. Detalle: [[🎬 Materiales que funcionan — JAC]].
-> **Públicos hoy:** 96.8% de los adsets activos van a público frío; 2 de 63 adsets usan base propia.
-> **Presupuesto sugerido:** ~USD 179/mes (hoy ~USD 186/mes según su peso en anuncios) → ~85 leads/mes al CPL actual de la marca (USD 2.1).
-> _Base del cálculo: 7.9% de las ventas de la marca sobre USD 2,268/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
+> **Públicos hoy:** los 44 adsets activos van a público frío (36 con Advantage+). Sumar retargeting (formulario abierto sin enviar, visitantes web) y la base de compradores del ERP.
+> **Presupuesto sugerido:** ~USD 173/mes (hoy ~USD 180/mes según su peso en anuncios) → ~84 leads/mes al CPL actual de la marca (USD 2.06).
+> _Base del cálculo: 7.9% de las ventas de la marca sobre USD 2,195/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -143,20 +144,20 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — JAC (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 3,240
-> **Pidieron este modelo:** 566 de esos leads (17.5 %)
-> **Modelos más pedidos (toda la marca):** E30 X Electrico (566), X200 (1.500 Kg) (225), Js 4 (157)
+> **Total de leads de la marca en la ventana:** 3,195
+> **Pidieron este modelo:** 675 de esos leads (21.1 %)
+> **Modelos más pedidos (toda la marca):** E30 X Electrico (675), X200 (1.500 Kg) (254), Js 4 (185)
 > **Método de pago preferido:** Mabancoriano Roque Alonso (1)
-> **Ciudad:** Asunción (538), Ciudad del Este (236), Luque (152)
-> **Interés de compra:** inmediatamente (224), en_2–3_meses (181), en_1_mes (154)
+> **Ciudad:** Asunción (544), Ciudad del Este (232), San Lorenzo (164)
+> **Interés de compra:** inmediatamente (184), en_2–3_meses (154), en_1_mes (125)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — JAC (90 días)
 
-> **Leads:** 4,268 → **convertidos:** 91 (2.1%)
-> **Por canal:** Meta madre 3,423, Meta asesores 793, Otros canales 52
-> **Deals:** 160 — ganados 11, perdidos 36, en proceso 113 (win rate 23.4%)
-> **Monto ganado:** USD 337,910 · ticket promedio USD 30,719
+> **Leads:** 4,061 → **convertidos:** 161 (4.0%)
+> **Por canal:** Meta madre 3,153, Meta asesores 842, Otros canales 66
+> **Deals:** 253 — ganados 9, perdidos 51, en proceso 193 (win rate 15.0%)
+> **Monto ganado:** USD 265,430 · ticket promedio USD 29,492
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
 
@@ -165,9 +166,9 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > **Precio de lista:** USD 20,990 – 22,990 · segmento B-HATCHBACK · tercio más caro
 > **Competencia directa (±25% de precio):**
+> - GAC AION UT Max PREMIO — USD 22,500 (+2%) · De La Sobera
 > - VOLKSWAGEN POLO HL (Highline) — USD 20,900 (-5%) · Diesa
 > - PEUGEOT 208 GT BIO-HYBRID — USD 23,790 (+8%) · Automaq
-> - GAC AION UT ELITE — USD 19,990 (-9%) · De La Sobera
 > - VOLKSWAGEN POLO TRACK 1.6L — USD 17,500 (-20%) · Diesa
 > - CHEVROLET ONIX 1.0T RS AT — USD 16,990 (-23%) · Grupo Garden
 > Detalle completo: [[💰 Precios Mercado 0km (Datacar)]]. _No usar en copies públicos._
@@ -175,7 +176,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!info] 📦 Stock, oferta y objetivos — uso interno
 
-> **Stock al 18-09:** 4 unidades (2 disponibles, 0 en viaje, 1 con propuesta) · 74 días promedio en stock.
+> **Stock al 18-09:** 4 unidades (2 disponibles, 0 en viaje, 1 con propuesta) · 99 días promedio en stock.
 > **Precio de lista (2026-09, planilla vencida):** USD 20,990 a 22,990 en 2 versión(es) · descuento hasta USD 1,000 (vencido) · ritmo 1.4 unidades/mes.
 > **Objetivo de la marca (según el ERP):** mes 11/2026: 0 de 29 (0.0%) · acumulado 2026: 139 de 222 (62.6%) · anual 250 unidades. Ventas cargadas hasta 2026-09-11: lo vendido después de esa fecha todavía no cuenta acá.
 > **Equipo comercial (planilla semanal de negociación, 2026-09 semana 1):** 11 vendedores · promesa del mes 29 · venta del mes a esa semana (MTD) 6 · leads del mes 570 · negociaciones abiertas 11 (semana actual 40, pasada 19) · perdidas 8.
@@ -192,7 +193,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-01 06:40*
+*Generado el 2026-11-26 06:48*
 
 ## 🔗 Contenido Relacionado
 

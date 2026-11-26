@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: 83cd84041678afc14b1f03d396d560f1c5f2a0900ff0bff0cdefcd80f08712a6
+firma: 47aed45c3f9cf127b9f765617ebf12243e17c0c8ced5f6469185d23d2f412387
 git_rama: main
 git_remoto: https://github.com/croman-coder/tasacion-renew.git
-git_sin_subir: 9
-git_ultimo_commit: '2026-10-31 44ea679 Stock: el test drive, la cortesía, el taller
-  y el no disponible no cuentan como stock para vender'
+git_sin_subir: 10
+git_ultimo_commit: '2026-11-24 d77c950 feat(usuarios): buscar y filtrar cuentas, filas
+  sin cortes y baja confirmada en la fila'
 hijos: []
 nombre: Tasacion RENEW
 resumen: Proyecto en /home/croman/Escritorio/Tasacion RENEW. Sin info de lenguaje
@@ -17,7 +17,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-10-31'
+ultima_actividad: '2026-11-24'
 ---
 
 <!-- hermes:inicio -->
@@ -26,11 +26,11 @@ ultima_actividad: '2026-10-31'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-31 |
+| Última actividad | 2026-11-24 |
 | Stack | git, node |
 | Rama | main |
-| Último commit | 2026-10-31 44ea679 Stock: el test drive, la cortesía, el taller y el no disponible no cuentan como stock para vender |
-| Sin subir | 9 |
+| Último commit | 2026-11-24 d77c950 feat(usuarios): buscar y filtrar cuentas, filas sin cortes y baja confirmada en la fila |
+| Sin subir | 10 |
 | Ruta | `/home/croman/Escritorio/Tasacion RENEW` |
 <!-- hermes:fin -->
 

@@ -14,15 +14,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción, Ciudad del Este
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Probar antes de comprar (test drive), Familia y espacio, Garantía y respaldo posventa, Tecnología y conectividad
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Garantía y respaldo posventa, Probar antes de comprar (test drive), Familia y espacio, Ofertas y promociones
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
-**Opción 1** · 233 caracteres
+**Opción 1** · 245 caracteres
 ```
 🚗 Usados certificados Renew
 ✅ Financiación: planes y formas de pago a tu medida.
+✅ Usado certificado: revisado y con el respaldo de Renew.
 ✅ Test drive sin compromiso, el día y horario que elijas.
-✅ Espacio y comodidad para viajar en familia.
 
 Coordiná tu visita y probalo antes de decidir 👇
 ```
@@ -42,7 +42,7 @@ Planes de financiación y formas de pago a tu medida. Escribinos y te pasamos la
 | 2 | Autos Usados Certificados | 25 |
 | 3 | Probalo Antes de Comprar | 24 |
 | 4 | Financiación a tu Medida | 24 |
-| 5 | Probalo Antes de Decidir | 24 |
+| 5 | Usado con Respaldo | 18 |
 
 **Descripción** (máx. 30): Usados certificados Renew · **Botón:** Enviar mensaje de WhatsApp
 

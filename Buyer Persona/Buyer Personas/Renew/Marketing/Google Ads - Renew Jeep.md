@@ -29,8 +29,8 @@ tags: [marketing, google-ads]
 |---|---|---|
 | 1 | Jeep usados certificados en Renew: cotizá y coordiná tu visita. | 63 |
 | 2 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
-| 3 | Probalo antes de decidir: coordiná tu test drive en el día y horario que prefieras. | 83 |
-| 4 | Usados certificados, revisados y con el respaldo de Renew. | 58 |
+| 3 | Usados certificados, revisados y con el respaldo de Renew. | 58 |
+| 4 | Probalo antes de decidir: coordiná tu test drive en el día y horario que prefieras. | 83 |
 
 **URL visible:** `…/Jeep/Usados` (cada tramo, máx. 15 caracteres)
 

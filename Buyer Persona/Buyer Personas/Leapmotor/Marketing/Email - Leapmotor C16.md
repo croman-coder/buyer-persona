@@ -22,8 +22,8 @@ Hola {nombre}:
 
 Gracias por tu interés en Leapmotor C16. Esto es lo que más nos consultan:
 
-• Espacio y comodidad para viajar en familia.
 • Consumo y autonomía: te pasamos los datos reales de cada versión.
+• Espacio y comodidad para viajar en familia.
 • Un diseño que se nota en cada detalle.
 
 Lo mejor es verlo en persona: coordiná tu visita al salón el día y horario que prefieras.

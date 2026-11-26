@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: 364e5b26ea23287d22abdaf741cf895431f84bd7f4d1d2dba984410d53da2d82
+estado: dormido
+firma: 60dcef146f3bd164e693ad0b723e105127ae99331f0c2f2fbc951820290bf5fc
 git_rama: master
 git_remoto: https://github.com/fercorrea777/Santa-Rosa-Advisor
 git_sin_subir: 2
@@ -25,7 +25,7 @@ ultima_actividad: '2026-10-24'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-24 |
 | Stack | git, node |
 | Rama | master |

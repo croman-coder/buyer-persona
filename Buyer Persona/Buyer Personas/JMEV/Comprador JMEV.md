@@ -6,7 +6,7 @@ age_range: 35-44
 gender: Masculino
 locations:
 - Asunción
-created: '2026-11-01'
+created: '2026-11-26'
 tags:
 - buyer-persona
 - marketing
@@ -18,7 +18,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este público, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-03 → 2026-11-01 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -26,19 +26,19 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (30.9% de los contactos) · perfil de la marca
-- **Género predominante:** Masculino (83.7%)
+- **Edad:** 35-44 (27.8% de los contactos) · perfil de la marca
+- **Género predominante:** Masculino (78.9%)
 - **Ubicación:** Asunción
-- **Período leído:** Meta 2026-08-03 → 2026-11-01 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Marca → `JMEV`
 - **Ticket promedio (ERP, facturado):** USD 13,464
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 14,2 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,24×).
+- **Meta:** ellas son el 22,1 % de los clics y contactan igual que ellos con el mismo anuncio (1,01×).
 - **Quién paga (ERP, 12 meses):** el 3,6 % de las compras a cliente final las factura una empresa.
-- **Para Meta Ads:** Una pieza para quien acompaña la decisión · Una pieza que les hable a ellas, que son las que avanzan.
+- **Para Meta Ads:** Una pieza para quien acompaña la decisión.
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — JMEV]]
 
@@ -49,30 +49,30 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción
-- **Fuente edad/género:** audiencia de Meta de la marca **JMEV** (2,823 contactos), ponderado por contactos (formularios y chats) — Masculino 83.7%
-- **Distribución de edad (Meta):** 35-44: 30.9%, 25-34: 28.4%, 45-54: 19.5%, 55-64: 9.2%, 18-24: 6.7%, 65+: 5.3%
+- **Fuente edad/género:** audiencia de Meta de la marca **JMEV** (3,440 contactos), ponderado por contactos (formularios y chats) — Masculino 78.9%
+- **Distribución de edad (Meta):** 35-44: 27.8%, 25-34: 26.6%, 45-54: 19.5%, 55-64: 9.9%, 65+: 9.1%, 18-24: 7.2%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🧾 Quién compró de verdad (Bitrix: ganados + Facturación)
 
-- **19 negocios** de la marca: 0 ganados y 19 en Facturación (ya son ventas que se van a cerrar).
-- **8 vinieron de un lead de Meta** (cruce seguro por teléfono o mail).
-- **Plataforma del lead:** Facebook 5 · Instagram 3 · **Cuenta:** Cuenta madre 8.
-- **Del lead a la venta:** mediana de 30 días; el 75 % compra antes de los 60.
-- Todavía son pocos para un perfil propio de compra (8 de 15). En todas las marcas, la edad estimada de quien compra es 35-44: 32 % · 25-34: 26 % · 45-54: 21 % · 55-64: 9 % · **Género:** Masculino 78 % · Femenino 22 %.
+- **30 negocios** de la marca: 1 ganados y 29 en Facturación (ya son ventas que se van a cerrar).
+- **12 vinieron de un lead de Meta** (cruce seguro por teléfono o mail).
+- **Plataforma del lead:** Facebook 7 · Instagram 5 · **Cuenta:** Cuenta madre 12.
+- **Del lead a la venta:** mediana de 32 días; el 75 % compra antes de los 60.
+- Todavía son pocos para un perfil propio de compra (12 de 15). En todas las marcas, la edad estimada de quien compra es 35-44: 32 % · 25-34: 26 % · 45-54: 21 % · 65+: 9 % · **Género:** Masculino 76 % · Femenino 24 %.
 - _La edad y el género se estiman con quienes contactaron por el anuncio de cada comprador. Detalle de todas las marcas: [[🧾 Compradores reales (Bitrix)]]._
 
 ## 🎯 Intereses y Comportamientos
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (41 anuncios reales leídos):
-- Autos eléctricos y ahorro de combustible · 78.0% de los anuncios
-- Garantía y respaldo posventa · 29.3% de los anuncios
-- Probar antes de comprar (test drive) · 22.0% de los anuncios
-- Diseño y estatus · 19.5% de los anuncios
-- Financiación en cuotas · 14.6% de los anuncios
-- Tecnología y conectividad · 14.6% de los anuncios
+**Intereses observados** (46 anuncios reales leídos):
+- Autos eléctricos y ahorro de combustible · 78.3% de los anuncios
+- Garantía y respaldo posventa · 32.6% de los anuncios
+- Probar antes de comprar (test drive) · 23.9% de los anuncios
+- Diseño y estatus · 21.7% de los anuncios
+- Financiación en cuotas · 15.2% de los anuncios
+- Tecnología y conectividad · 13.0% de los anuncios
 
 > _Meta ya no expone intereses declarados de la audiencia (Audience Insights cerró en 2021); esto es lo que el público ve y con lo que interactúa._
 
@@ -81,7 +81,7 @@ _Qué es: los temas que aparecen en los anuncios que este público ve y clickea.
 - **NSE estimado:** C- / D (medio-bajo)
 - **Señales que se usaron:**
   - ticket promedio USD 13,464 (entrada)
-  - 17.6% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 15.4% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -114,17 +114,19 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!warning] 🔴 Dolores y Frustraciones
 
-> _De dónde sale: del texto de 41 anuncios reales de esta marca. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
+> _De dónde sale: del texto de 46 anuncios reales de esta marca. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
 >
 > - Ansiedad de autonomía/carga: evalúa km reales y tiempo de carga antes de decidir
 > - Compara el valor de la cuota mensual, no solo el precio de lista
 > - Comprador primerizo en la categoría; necesita orientación básica antes de decidir
+> - Necesita espacio y capacidad suficiente para uso familiar
 
 
 > [!tip] 🎯 Objetivos y Necesidades
 
 > - Probar el vehículo antes de decidir (test drive)
 > - Conseguir financiación accesible con cuotas manejables
+> - Encontrar un vehículo con espacio adecuado para la familia
 
 
 > [!info] 💡 Motivaciones de Compra
@@ -142,7 +144,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Canales:** Prioriza Showroom.
 > **Formato:** Para la próxima pauta de formularios: **imagen (gráfica) con versión vertical (9:16)**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar el video para seguir comparando. Detalle: [[🎬 Materiales que funcionan — JMEV]].
 > **Públicos hoy:** los 5 adsets activos van a público frío (4 con Advantage+). Sumar retargeting (formulario abierto sin enviar, visitantes web) y la base de compradores del ERP.
-> **Inversión actual:** USD 1,204 en la ventana (~USD 401/mes), 1,736 leads → costo por lead USD 0.69.
+> **Inversión actual:** USD 2,237 en la ventana (~USD 746/mes), 2,487 leads → costo por lead USD 0.9.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -155,14 +157,15 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — JMEV (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 1,736
+> **Total de leads de la marca en la ventana:** 2,487
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — JMEV (90 días)
 
-> **Leads:** 1,903 → **convertidos:** 3 (0.2%)
-> **Por canal:** Meta madre 1,894, Otros canales 9
-> **Deals:** 31 — ganados 0, perdidos 1, en proceso 30 (win rate 0.0%)
+> **Leads:** 2,609 → **convertidos:** 4 (0.2%)
+> **Por canal:** Meta madre 2,595, Otros canales 14
+> **Deals:** 43 — ganados 1, perdidos 1, en proceso 41 (win rate 50.0%)
+> **Monto ganado:** USD 14,990 · ticket promedio USD 14,990
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 
 
@@ -182,7 +185,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-01 06:40*
+*Generado el 2026-11-26 06:48*
 
 ## 🔗 Contenido Relacionado
 

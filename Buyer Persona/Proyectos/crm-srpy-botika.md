@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: ce6779c498df5912d6af123edfcb255844f5547ec50e9a8fb67bd65536518665
+firma: f5f4cf1c1321dbbff2ce5259a1295e6f5ef416f6c8801e471b4e428a562c9a7a
 git_rama: main
 git_remoto: https://github.com/croman-coder/crm-santarosa.git
 git_sin_subir: 2
@@ -18,7 +18,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-10-19'
+ultima_actividad: '2026-11-10'
 ---
 
 <!-- hermes:inicio -->
@@ -27,7 +27,7 @@ ultima_actividad: '2026-10-19'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-19 |
+| Última actividad | 2026-11-10 |
 | Stack | docker, git, node |
 | Rama | main |
 | Último commit | 2026-10-05 9ea19d5 docs: pool de PostgREST aplicado el 5/10 (ajuste de Postgres completo) |

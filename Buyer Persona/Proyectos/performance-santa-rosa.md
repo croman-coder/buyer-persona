@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: a5e96a008d78bcbb902f567e482f3c2ad227f845c4075eb564b534ed9b38d657
+estado: dormido
+firma: 9a4f1af8ccc332a9fbff6f6cc0f53d8662c86b033e66a9eadf88d857ff13c286
 git_rama: master
 git_remoto: https://github.com/croman-coder/performance-santa-rosa.git
 git_sin_subir: 0
@@ -26,7 +26,7 @@ ultima_actividad: '2026-10-09'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-09 |
 | Stack | docker, git, node, web |
 | Rama | master |

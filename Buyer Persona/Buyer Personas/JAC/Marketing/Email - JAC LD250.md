@@ -22,8 +22,8 @@ Hola {nombre}:
 
 Gracias por tu interés en JAC LD250. Esto es lo que más nos consultan:
 
-• Capacidad y respaldo para tu trabajo y tu negocio.
 • Financiación: planes y formas de pago a tu medida.
+• Capacidad y respaldo para tu trabajo y tu negocio.
 • Posventa oficial: service y repuestos originales de la marca.
 
 Lo mejor es probarlo: coordiná tu test drive el día y horario que prefieras, sin compromiso.

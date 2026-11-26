@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: c9c37f3f041ea4694d0764b4b1dbf3d53551e7be57c4a4823ed2b6981db13c90
+firma: a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded
 git_rama: null
 git_remoto: null
 git_sin_subir: null
@@ -23,7 +23,7 @@ ruta: /home/croman/Escritorio/ASSET WEB SRPY
 slug: asset-web-srpy
 stack: []
 tipo: cajon
-ultima_actividad: '2026-10-30'
+ultima_actividad: '2026-11-24'
 ---
 
 <!-- hermes:inicio -->
@@ -32,7 +32,7 @@ ultima_actividad: '2026-10-30'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-10-30 |
+| Última actividad | 2026-11-24 |
 | Stack | — |
 | Rama | — |
 | Último commit | — |

@@ -19,8 +19,8 @@ tags: [marketing, google-ads]
 | 4 | Cotizá tu Hyundai Usado | 23 |
 | 5 | Probalo Antes de Comprar | 24 |
 | 6 | Financiación a tu Medida | 24 |
-| 7 | Espacio para Toda la Familia | 28 |
-| 8 | Usado con Respaldo | 18 |
+| 7 | Usado con Respaldo | 18 |
+| 8 | Espacio para Toda la Familia | 28 |
 | 9 | Hablá con un Asesor | 19 |
 | 10 | Pedí tu Cotización Hoy | 22 |
 
@@ -29,8 +29,8 @@ tags: [marketing, google-ads]
 |---|---|---|
 | 1 | Hyundai usados certificados en Renew: cotizá y coordiná tu visita. | 66 |
 | 2 | Consultá planes de financiación y formas de pago con un asesor. | 63 |
-| 3 | Espacio y comodidad para viajar con toda la familia. Vení a conocerlo. | 70 |
-| 4 | Usados certificados, revisados y con el respaldo de Renew. | 58 |
+| 3 | Usados certificados, revisados y con el respaldo de Renew. | 58 |
+| 4 | Espacio y comodidad para viajar con toda la familia. Vení a conocerlo. | 70 |
 
 **URL visible:** `…/Hyundai/Usados` (cada tramo, máx. 15 caracteres)
 

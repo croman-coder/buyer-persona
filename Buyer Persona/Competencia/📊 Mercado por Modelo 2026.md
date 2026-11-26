@@ -6,7 +6,7 @@ hasta_mes: 9
 unidades_mercado: 42328
 unidades_santa_rosa: 2946
 modelos_propios: 118
-actualizado: 2026-10-26
+actualizado: 2026-11-23
 tags: [mercado, cadam, matriculaciones, modelos, segmentos]
 ---
 
@@ -475,6 +475,6 @@ Vehículos livianos importados (aduana) hasta agosto. Se importa meses antes de 
 > [!danger] Uso interno
 > Por ley de Paraguay no se puede hacer publicidad comparativa nombrando marcas o modelos de la competencia. Estos datos sirven para decidir pauta, producto y precio — nunca para un copy público.
 
-*Generado el 2026-10-26 desde advisor.santarosa.lat*
+*Generado el 2026-11-23 desde advisor.santarosa.lat*
 
 <!-- hermes:fin -->
