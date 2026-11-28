@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: e7fb330edfb9eca8d54384516277f0dbb4cfdee5ea56001bcdf9f82e2e5b55ad
+firma: f8ed9cb6316fbe1d97cdc9188586f62ed802a015eda917984d86eec6477115e1
 git_rama: main
 git_remoto: https://github.com/croman-coder/xpeng-paraguay.git
 git_sin_subir: 0

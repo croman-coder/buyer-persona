@@ -8,7 +8,7 @@ locations:
 - Asunción
 - San Lorenzo
 - Ciudad del Este
-created: '2026-11-26'
+created: '2026-11-28'
 tags:
 - buyer-persona
 - marketing
@@ -20,7 +20,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este público, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-30 → 2026-11-28 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -29,16 +29,16 @@ tags:
 
 > [!summary] Perfil Resumido
 - **Edad:** 35-44 (31.2% de los contactos) · perfil de la marca
-- **Género predominante:** Masculino (77.3%)
+- **Género predominante:** Masculino (77.2%)
 - **Ubicación:** Asunción, San Lorenzo, Ciudad del Este
-- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-30 → 2026-11-28 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Marca → `GWM`
 - **Ticket promedio (ERP, facturado):** USD 29,477
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 28,8 % de los clics y contactan igual que ellos con el mismo anuncio (0,99×).
+- **Meta:** ellas son el 28,8 % de los clics y contactan igual que ellos con el mismo anuncio (1,00×).
 - **Quién paga (ERP, 12 meses):** el 35,0 % de las compras a cliente final las factura una empresa.
 - **Para Meta Ads:** Una pieza para quien acompaña la decisión · Una pieza para quien compra a nombre de su empresa.
 
@@ -51,40 +51,40 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción, San Lorenzo, Ciudad del Este
-- **Fuente edad/género:** audiencia de Meta de la marca **GWM** (6,852 contactos), ponderado por contactos (formularios y chats) — Masculino 77.3%
-- **Distribución de edad (Meta):** 35-44: 31.2%, 25-34: 25.0%, 45-54: 20.4%, 65+: 11.4%, 55-64: 8.5%, 18-24: 3.4%
+- **Fuente edad/género:** audiencia de Meta de la marca **GWM** (6,931 contactos), ponderado por contactos (formularios y chats) — Masculino 77.2%
+- **Distribución de edad (Meta):** 35-44: 31.2%, 25-34: 24.7%, 45-54: 20.4%, 65+: 11.7%, 55-64: 8.6%, 18-24: 3.4%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🧾 Quién compró de verdad (Bitrix: ganados + Facturación)
 
-- **260 negocios** de la marca: 59 ganados y 201 en Facturación (ya son ventas que se van a cerrar).
-- **31 vinieron de un lead de Meta** (cruce seguro por teléfono o mail); otros 12 son posibles, sin confirmar.
-- **Plataforma del lead:** Instagram 19 · Facebook 12 · **Cuenta:** Cuentas de asesores 17 · Cuenta madre 14.
+- **270 negocios** de la marca: 59 ganados y 211 en Facturación (ya son ventas que se van a cerrar).
+- **32 vinieron de un lead de Meta** (cruce seguro por teléfono o mail); otros 12 son posibles, sin confirmar.
+- **Plataforma del lead:** Instagram 19 · Facebook 13 · **Cuenta:** Cuentas de asesores 17 · Cuenta madre 15.
 - **Del lead a la venta:** mediana de 23 días; el 75 % compra antes de los 39.
-- **Edad estimada de quien compra:** 35-44: 30 % · 25-34: 28 % · 45-54: 20 % · 65+: 11 % · **Género:** Masculino 83 % · Femenino 17 %.
+- **Edad estimada de quien compra:** 35-44: 31 % · 25-34: 28 % · 45-54: 20 % · 65+: 11 % · **Género:** Masculino 83 % · Femenino 17 %.
 - _La edad y el género se estiman con quienes contactaron por el anuncio de cada comprador. Detalle de todas las marcas: [[🧾 Compradores reales (Bitrix)]]._
 
 ## 🎪 Para eventos y presencia de marca
 
 _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dónde sale: las respuestas de los formularios de Meta y la demografía de quienes contactan por los anuncios._
 
-**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 5,810 leads):
+**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 5,849 leads):
 
-- **Asunción** 897 (15 %)
-- **Ciudad del Este** 414 (7 %)
-- **Luque** 174 (3 %)
-- **San Lorenzo** 155 (3 %)
+- **Asunción** 900 (15 %)
+- **Ciudad del Este** 419 (7 %)
+- **Luque** 173 (3 %)
+- **San Lorenzo** 159 (3 %)
 - **Pedro Juan Caballero** 141 (2 %)
-- **Fernando de la Mora** 103 (2 %)
+- **Encarnación** 105 (2 %)
 
 **Quién es, por modelo** (edad y género de quienes contactan por sus anuncios):
 
 | Modelo | Leads que lo piden | Edad | Género | Perfil |
 |---|---|---|---|---|
-| GWM Haval Jolion | 178 (3 %) | 35-44 | Masculino 80 % | propio |
-| GWM Haval H6 | 0 (0 %) | 35-44 | Masculino 73 % | propio |
-| GWM Poer | 0 (0 %) | 35-44 | Masculino 83 % | propio |
-| GWM Tank 400 | 0 (0 %) | 35-44 | Masculino 83 % | propio |
+| GWM Haval Jolion | 185 (3 %) | 35-44 | Masculino 80 % | propio |
+| GWM Haval H6 | 0 (0 %) | 35-44 | Masculino 74 % | propio |
+| GWM Poer | 0 (0 %) | 35-44 | Masculino 82 % | propio |
+| GWM Tank 400 | 0 (0 %) | 35-44 | Masculino 82 % | propio |
 | GWM Haval H9 | 0 (0 %) | 65+ | Masculino 69 % | propio |
 | GWM Wingle | 0 (0 %) | 35-44 | Masculino 77 % | perfil de la marca |
 | GWM Tank 300 | 0 (0 %) | 35-44 | Masculino 77 % | perfil de la marca |
@@ -92,7 +92,7 @@ _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dó
 | GWM Haval H7 | 0 (0 %) | 65+ | Masculino 69 % | propio |
 | GWM Ora | 0 (0 %) | 35-44 | Masculino 80 % | propio |
 
-**Qué les habla** (los temas de los anuncios que ven y con los que interactúan; son lo que les decimos, no lo que les gusta): tecnología y conectividad (52 %), seguridad y asistencias a la conducción (35 %), diseño y estatus (32 %), autos eléctricos y ahorro de combustible (29 %).
+**Qué les habla** (los temas de los anuncios que ven y con los que interactúan; son lo que les decimos, no lo que les gusta): tecnología y conectividad (51 %), seguridad y asistencias a la conducción (35 %), diseño y estatus (32 %), autos eléctricos y ahorro de combustible (29 %).
 
 **Qué les gusta (deporte, música, comunidad): hoy no se mide.** Meta dejó de entregar los intereses declarados de una audiencia en 2021, el ERP no los registra y los formularios no los preguntan. Para tenerlo hace falta **preguntarlo**: una pregunta de opciones en un formulario nuevo de los anuncios (se coordina con la agencia de la marca y se crea en pausa) o en una encuesta a clientes. Mientras tanto, conviene cruzar la agenda de eventos de la marca con las ciudades de arriba.
 
@@ -100,13 +100,13 @@ _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dó
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (896 anuncios reales leídos):
-- Tecnología y conectividad · 51.6% de los anuncios
-- Seguridad y asistencias a la conducción · 34.9% de los anuncios
+**Intereses observados** (902 anuncios reales leídos):
+- Tecnología y conectividad · 51.4% de los anuncios
+- Seguridad y asistencias a la conducción · 34.7% de los anuncios
 - Diseño y estatus · 32.0% de los anuncios
-- Autos eléctricos y ahorro de combustible · 28.9% de los anuncios
+- Autos eléctricos y ahorro de combustible · 28.8% de los anuncios
 - Probar antes de comprar (test drive) · 22.7% de los anuncios
-- Financiación en cuotas · 20.3% de los anuncios
+- Financiación en cuotas · 20.2% de los anuncios
 
 _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, para no tener el mismo número dos veces._
 
@@ -117,8 +117,8 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C (medio)
 - **Señales que se usaron:**
   - ticket promedio USD 29,477 (gama media-alta)
-  - 84% pide financiación en el formulario (1140 respuestas)
-  - 30.8% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 84% pide financiación en el formulario (1133 respuestas)
+  - 30.6% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción, San Lorenzo, Ciudad del Este
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -158,7 +158,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!warning] 🔴 Dolores y Frustraciones
 
-> _De dónde sale: del texto de 885 anuncios reales de esta marca. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
+> _De dónde sale: del texto de 891 anuncios reales de esta marca. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
 >
 > - Compara el valor de la cuota mensual, no solo el precio de lista
 > - Necesita espacio y capacidad suficiente para uso familiar
@@ -188,8 +188,8 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Mensaje clave:** Enfoca la comunicación en 'GWM'.
 > **Canales:** Prioriza Showroom.
 > **Formato:** En formularios, la imagen (gráfica) y el video no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto. Detalle: [[🎬 Materiales que funcionan — GWM]].
-> **Públicos hoy:** los 100 adsets activos van a público frío (92 con Advantage+). Sumar retargeting (formulario abierto sin enviar, visitantes web) y la base de compradores del ERP.
-> **Inversión actual:** USD 12,509 en la ventana (~USD 4,170/mes), 5,810 leads → costo por lead USD 2.15.
+> **Públicos hoy:** los 101 adsets activos van a público frío (93 con Advantage+). Sumar retargeting (formulario abierto sin enviar, visitantes web) y la base de compradores del ERP.
+> **Inversión actual:** USD 12,631 en la ventana (~USD 4,210/mes), 5,849 leads → costo por lead USD 2.16.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -210,18 +210,18 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — GWM (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 5,810
-> **Modelos más pedidos (toda la marca):** Jolion (178), Quiero Conocer Las Opciones (113), Usado (63)
-> **Método de pago preferido:** financiado (738), financiacion (219), contado (183)
-> **Ciudad:** Asunción (897), Ciudad del Este (414), Luque (174)
+> **Total de leads de la marca en la ventana:** 5,849
+> **Modelos más pedidos (toda la marca):** Jolion (185), Quiero Conocer Las Opciones (113), Usado (64)
+> **Método de pago preferido:** financiado (729), financiacion (222), contado (182)
+> **Ciudad:** Asunción (900), Ciudad del Este (419), Luque (173)
 > **Interés de compra:** inmediata (37), en_el_mes (37)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — GWM (90 días)
 
-> **Leads:** 6,576 → **convertidos:** 525 (8.0%)
-> **Por canal:** Meta asesores 3,656, Meta madre 2,537, Otros canales 383
-> **Deals:** 1,038 — ganados 59, perdidos 117, en proceso 862 (win rate 33.5%)
+> **Leads:** 6,670 → **convertidos:** 542 (8.1%)
+> **Por canal:** Meta asesores 3,690, Meta madre 2,591, Otros canales 389
+> **Deals:** 1,069 — ganados 59, perdidos 119, en proceso 891 (win rate 33.1%)
 > **Monto ganado:** USD 1,397,580 · ticket promedio USD 23,688
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 
@@ -244,7 +244,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-26 06:48*
+*Generado el 2026-11-28 06:41*
 
 ## 🔗 Contenido Relacionado
 

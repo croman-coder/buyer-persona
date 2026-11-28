@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 51a67bfe44250cb9547bafa17f292c925bb48e5ec7e5abb5920c2d37a90d315a
+firma: 114ab754e48418f37d0bcbb0c25c47b60d9b31bcf8be9800e7d9308efe9d6923
 git_rama: main
 git_remoto: https://github.com/nexu-io/open-design.git
 git_sin_subir: 0

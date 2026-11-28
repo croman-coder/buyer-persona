@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: aebbfde793aae552c2c686891936593dbddae03e07805c3f5a4dda5dcc12bdcb
+firma: 0e5a6f5b9fa7955aed4fd34ca10612aa32cd64333348742ff6059a57382b3f2f
 git_rama: main
 git_remoto: https://github.com/croman-coder/gwmweb.git
 git_sin_subir: 1
-git_ultimo_commit: '2026-11-24 78e73ed feat: redirecciones del sitio viejo y HSTS
-  para el traslado de gwm.com.py (#1)'
+git_ultimo_commit: '2026-11-26 8f79d42 feat: publicar el Código de Cumplimiento General
+  Global de Great Wall Motor (#3)'
 hijos: []
 nombre: GWM WEB
 resumen: null
@@ -18,7 +18,7 @@ stack:
 - node
 - web
 tipo: proyecto
-ultima_actividad: '2026-11-24'
+ultima_actividad: '2026-11-26'
 ---
 
 <!-- hermes:inicio -->
@@ -27,10 +27,10 @@ ultima_actividad: '2026-11-24'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-24 |
+| Última actividad | 2026-11-26 |
 | Stack | docker, git, node, web |
 | Rama | main |
-| Último commit | 2026-11-24 78e73ed feat: redirecciones del sitio viejo y HSTS para el traslado de gwm.com.py (#1) |
+| Último commit | 2026-11-26 8f79d42 feat: publicar el Código de Cumplimiento General Global de Great Wall Motor (#3) |
 | Sin subir | 1 |
 | Ruta | `/home/croman/Escritorio/ASSET WEB SRPY/GWM WEB` |
 <!-- hermes:fin -->

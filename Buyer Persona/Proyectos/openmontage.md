@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 28408c63ebf4e00908de2317e7af4ad3882bfb24f7cbb81603861daa8193b621
+firma: 30481fded6ac161f1fe18ece29d326c9c740ae9b33116781f4cea6aa8cc4b92e
 git_rama: main
 git_remoto: https://github.com/OpenMontageInc/OpenMontage.git
 git_sin_subir: 2

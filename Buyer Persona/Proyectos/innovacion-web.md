@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 96aaaf2756b364402681b3b66272fbb20f4fd41e8edd67a90c07c251f8f44fe2
+firma: 04fb4ed54892a0de2724ddc90e19d2d84474c4c21bf77b917620d4535b08572f
 git_rama: main
 git_remoto: https://github.com/croman-coder/innovacion-santarosa.git
 git_sin_subir: 0

@@ -23,7 +23,7 @@ Gracias por tu interés en Mini usados certificados. Esto es lo que más nos con
 
 • Financiación: planes y formas de pago a tu medida.
 • Test drive sin compromiso, el día y horario que elijas.
-• Espacio y comodidad para viajar en familia.
+• Usado certificado: revisado y con el respaldo de Renew.
 
 Lo mejor es verlo en persona: coordiná tu visita y probalo antes de decidir.
 

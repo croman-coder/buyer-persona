@@ -1,8 +1,8 @@
 ---
 tipo: precios-competencia
 fuente: datacarpy.com (Firestore público)
-actualizado: 2026-11-26
-versiones: 660
+actualizado: 2026-11-28
+versiones: 661
 tags:
   - competencia
   - precios
@@ -11,7 +11,7 @@ tags:
 
 # 💰 Precios Mercado 0km — Datacar
 
-> Precios de lista **USD** publicados por cada concesionaria en [datacarpy.com](https://www.datacarpy.com/catalogo). 49 marcas · 310 modelos · 660 versiones con precio. Se actualiza con el pipeline diario.
+> Precios de lista **USD** publicados por cada concesionaria en [datacarpy.com](https://www.datacarpy.com/catalogo). 49 marcas · 310 modelos · 661 versiones con precio. Se actualiza con el pipeline diario.
 
 > [!danger] Solo uso interno
 > Por ley paraguaya no se puede nombrar marcas ni modelos de la competencia en publicidad. Esto sirve para fijar precio, argumentar en el salón y decidir pauta — nunca para un copy público.
@@ -29,14 +29,14 @@ Nuestras versiones: Elite MT 15,990 · HIGH 20,990 · TOP 22,990
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
+| **KIA NEW SONET** | EX AT FULL | 20,990 | +0.0% | NAFTA | Grupo Garden |
 | **NISSAN KAIT** | Advance | 20,990 | +0.0% | FLEX | Grupo Garden |
 | **JEEP AVENGER** | Altitude MHEV | 20,990 | +0.0% | MHEV | Grupo Garden |
 | **GAC GS3 EMZOOM** | GS | 20,990 | +0.0% | NAFTA | De la Sobera |
 | **TOYOTA RAIZE** | SPORT (2027) | 21,300 | +1.5% | NAFTA | Toyotoshi |
-| **KIA NEW SONET** | EX AT FULL | 20,500 | -2.3% | NAFTA | Grupo Garden |
+| **FIAT PULSE** | Audace Híbrido 1.0T AT (2027) | 20,500 | -2.3% | FLEX | Grupo Garden |
 | **SUZUKI JIMNY 5-DOOR** | GL 4WD ALL GRIP | 20,490 | -2.4% | NAFTA | Chacomer |
 | **CITROËN C4 CACTUS** | SHINE | 21,490 | +2.4% | FLEX | Automaq |
-| **SUZUKI XL7** | GL 2WD | 21,490 | +2.4% | MHEV | Chacomer |
 
 Solapamiento interno (mismas casa y banda): RENAULT KARDIAN 20,990 (+0%), JAC JS4 17,990 (-14%), JETOUR X50 17,500 (-17%)
 
@@ -71,7 +71,7 @@ Nuestras versiones: H6 HEV LUXURY (2026) 24,990 · H6 PHEV DELUXE (2026) 30,990 
 | **MG EHS** | HS PHEV LUXURY | 31,500 | +1.6% | PHEV | Condor |
 | **GAC EMKOO** | GL | 29,990 | -3.2% | NAFTA | De la Sobera |
 | **NISSAN QASHQAI** | Sense AT | 29,990 | -3.2% | NAFTA | Grupo Garden |
-| **MAZDA CX-5** | CORE FULL 2WD | 31,990 | +3.2% | NAFTA | Grupo Garden |
+| **JEEP COMPASS** | Sport (Con techo) | 29,990 | -3.2% | FLEX | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): MITSUBISHI ECLIPSE CROSS 30,990 (+0%), RENAULT BOREAL 31,990 (+3%), JETOUR T1 31,990 (+3%), SOUEAST S06 28,990 (-6%), ZEEKR X 33,990 (+10%)
 
@@ -99,11 +99,11 @@ Nuestras versiones: PHEV HIGH 39,990
 | **SSANGYONG KGM TORRES** | HEV Limited Híbrida | 39,990 | +0.0% | HEV | Automotor |
 | **HYUNDAI NEW TUCSON** | GLS Full | 39,990 | +0.0% | DIESEL | Automotor |
 | **PEUGEOT 3008** | GT Line 1.6 THP 165 EAT6 | 39,990 | +0.0% | NAFTA | Automaq |
-| **KIA SPORTAGE HÍBRIDA** | EX Full | 39,990 | +0.0% | HEV | Grupo Garden |
+| **NISSAN QASHQAI** | Exclusive | 39,990 | +0.0% | NAFTA | Grupo Garden |
 | **KIA EV5** | Light | 39,990 | +0.0% | EV | Grupo Garden |
+| **KIA SPORTAGE HÍBRIDA** | EX Full | 40,500 | +1.3% | HEV | Grupo Garden |
 | **VOLKSWAGEN TIGUAN** | Life 250 TSI | 40,900 | +2.3% | NAFTA | Diesa |
 | **HYUNDAI NEW TUCSON HEV** | Limited | 40,990 | +2.5% | HEV | Automotor |
-| **LYNK & CO 08** | HALO | 38,990 | -2.5% | PHEV | Automotor |
 
 Solapamiento interno (mismas casa y banda): ZEEKR X 38,990 (-2%), JETOUR T2 40,990 (+2%), MITSUBISHI OUTLANDER 41,990 (+5%), JETOUR T1 35,990 (-10%), RENAULT BOREAL 31,990 (-20%)
 
@@ -114,7 +114,6 @@ Nuestras versiones: Medium 42,990
 |---|---|--:|--:|---|---|
 | **DEEPAL G318** | Elite | 43,900 | +2.1% | REEV | Gorostiaga |
 | **GAC GS8** | GL 2.0 TB 4WD AT | 44,990 | +4.7% | GASOLINA | De La Sobera |
-| **MAZDA CX-90** | CORE | 49,990 | +16.3% | MHEV | Grupo Garden |
 | **LYNK & CO 09** | PRO | 51,490 | +19.8% | MHEV | Automotor |
 | **BYD ATTO 8** | DM-i | 51,900 | +20.7% | PHEV | Diesa |
 | **BYD TI7** | GS | 51,900 | +20.7% | PHEV | Diesa |
@@ -124,14 +123,13 @@ Nuestras versiones: HEV 49,990
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
-| **MAZDA CX-90** | CORE | 49,990 | +0.0% | MHEV | Grupo Garden |
 | **GAC GS8** | GT 2.0 TB 4WD AT HEV | 48,990 | -2.0% | HÍBRIDO | De La Sobera |
 | **LYNK & CO 09** | PRO | 51,490 | +3.0% | MHEV | Automotor |
 | **BYD ATTO 8** | DM-i | 51,900 | +3.8% | PHEV | Diesa |
 | **BYD TI7** | GS | 51,900 | +3.8% | PHEV | Diesa |
 | **DEEPAL G318** | Elite | 43,900 | -12.2% | REEV | Gorostiaga |
-| **NISSAN PATHFINDER** | Limited 2WD | 56,990 | +14.0% | NAFTA | Grupo Garden |
 | **XPENG G9** | AWD | 57,990 | +16.0% | EV | Santa Rosa |
+| **NISSAN PATHFINDER** | Limited 2WD | 58,990 | +18.0% | NAFTA | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): JETOUR G700 60,990 (+22%)
 
@@ -163,7 +161,7 @@ Nuestras versiones: PHEV 74,990
 | **BYD TANG** | EV600 GS (2024) | 69,900 | -6.8% | EV | Diesa |
 | **HYUNDAI PALISADE** | Calligraphy (7 pasajeros) | 68,990 | -8.0% | HEV | Automotor |
 | **AVATR 11** | AWD 116.79 kWh | 66,990 | -10.7% | EV | Gorostiaga |
-| **HONDA PILOT** | ELITE | 84,900 | +13.2% | NAFTA | Vicar |
+| **NISSAN PATHFINDER** | Platinum 4WD | 65,990 | -12.0% | NAFTA | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): JETOUR G700 70,990 (-5%)
 
@@ -178,7 +176,7 @@ Nuestras versiones: Comfort 1.6MT 15,990 · Luxury 1.5T CVT 17,990
 | **MG ZX** | STD Automática | 15,990 | -5.9% | NAFTERO | Condor |
 | **KAIYI KYX3** | 1.5 CVT | 15,990 | -5.9% | NAFTA | Automaq |
 | **MAHINDRA XUV 3XO** | AX5 Confort | 15,990 | -5.9% | NAFTA | Automotor |
-| **FIAT PULSE** | Drive 1.3 AT (2027) | 17,990 | +5.9% | FLEX | Grupo Garden |
+| **FIAT PULSE** | Drive 1.3 AT | 17,990 | +5.9% | FLEX | Grupo Garden |
 | **CHERY T2 PRO MAX** | Luxury 1.5L CVT18 | 15,990 | -5.9% | NAFTA | Grupo Garden |
 | **CITROËN BASALT** | 1.0 Live Pack | 15,990 | -5.9% | FLEX | Automaq |
 | **SUZUKI FRONX** | GL 2WD MT | 15,990 | -5.9% | MHEV | Chacomer |
@@ -248,8 +246,8 @@ Nuestras versiones: Hatchback Urbano 100% Eléctrico 11,990
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
+| **KIA NEW PICANTO** | LX MT | 11,990 | +0.0% | FLEX | Grupo Garden |
 | **HYUNDAI NEW GRAND I10 HATCHBACK** | Mecánico 1.0 | 11,500 | -4.1% | NAFTA | Automotor |
-| **KIA NEW PICANTO** | LX MT | 11,500 | -4.1% | FLEX | Grupo Garden |
 | **SUZUKI CELERIO** | GL+ | 10,990 | -8.3% | NAFTA | Chacomer |
 | **FIAT MOBI** | Like 1.0 Flex | 10,990 | -8.3% | FLEX | Grupo Garden |
 | **TOYOTA AGYA** | Standard (2027) | 14,100 | +17.6% | NAFTA | Toyotoshi |
@@ -317,14 +315,14 @@ Nuestras versiones: Comfort 27,990 · Luxury 31,990 · PHEV 35,990
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
-| **MAZDA CX-5** | CORE FULL 2WD | 31,990 | +0.0% | NAFTA | Grupo Garden |
 | **MG EHS** | HS PHEV LUXURY | 31,500 | -1.5% | PHEV | Condor |
 | **SSANGYONG KGM TORRES** | Limited | 32,500 | +1.6% | NAFTA | Automotor |
 | **VOLKSWAGEN TAOS** | Comfortline | 32,500 | +1.6% | FLEX | Diesa |
-| **ICAUR 03T REEV** | Luxury | 32,990 | +3.1% | PHEV | Grupo Garden |
+| **MAZDA CX-30** | HIGH | 32,990 | +3.1% | NAFTA | Grupo Garden |
 | **LYNK & CO 01** | PRO | 30,990 | -3.1% | PHEV | Automotor |
 | **HYUNDAI NEW TUCSON** | GL Semifull | 30,990 | -3.1% | NAFTA | Automotor |
 | **PEUGEOT 3008** | Allure 1.6 THP 165 EAT6 | 32,990 | +3.1% | NAFTA | Automaq |
+| **MAZDA CX-5** | CORE SEMI FULL 2WD | 32,990 | +3.1% | NAFTA | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): RENAULT BOREAL 31,990 (+0%), GWM NEW HAVAL H6 30,990 (-3%), MITSUBISHI ECLIPSE CROSS 30,990 (-3%), ZEEKR X 33,990 (+6%), SOUEAST S06 28,990 (-9%)
 
@@ -335,12 +333,12 @@ Nuestras versiones: Luxury 36,990 · T2 PHEV 1.5 TD 4x2 40,990 · T2 PHEV 1.5 TD
 |---|---|--:|--:|---|---|
 | **HYUNDAI NEW TUCSON HEV** | Limited | 40,990 | +0.0% | HEV | Automotor |
 | **VOLKSWAGEN TIGUAN** | Life 250 TSI | 40,900 | -0.2% | NAFTA | Diesa |
+| **KIA SPORTAGE HÍBRIDA** | EX Full | 40,500 | -1.2% | HEV | Grupo Garden |
 | **HYUNDAI NEW TUCSON** | GLS Full | 39,990 | -2.4% | DIESEL | Automotor |
 | **SSANGYONG KGM TORRES** | HEV Limited Híbrida | 39,990 | -2.4% | HEV | Automotor |
 | **PEUGEOT 3008** | GT Line 1.6 THP 165 EAT6 | 39,990 | -2.4% | NAFTA | Automaq |
-| **KIA SPORTAGE HÍBRIDA** | EX Full | 39,990 | -2.4% | HEV | Grupo Garden |
+| **NISSAN QASHQAI** | Exclusive | 39,990 | -2.4% | NAFTA | Grupo Garden |
 | **KIA EV5** | Light | 39,990 | -2.4% | EV | Grupo Garden |
-| **LYNK & CO 08** | HALO | 38,990 | -4.9% | PHEV | Automotor |
 
 Solapamiento interno (mismas casa y banda): MITSUBISHI OUTLANDER 41,990 (+2%), GWM H6 GT 39,990 (-2%), GWM TANK 300 39,990 (-2%), ZEEKR X 38,990 (-5%), RENAULT BOREAL 31,990 (-22%)
 
@@ -349,12 +347,12 @@ Nuestras versiones: Luxury 60,990 · Exclusive 70,990
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
+| **NISSAN PATHFINDER** | Platinum 4WD | 65,990 | +0.0% | NAFTA | Grupo Garden |
 | **LYNK & CO 09** | ULTRA | 64,990 | -1.5% | MHEV | Automotor |
 | **AVATR 11** | AWD 116.79 kWh | 66,990 | +1.5% | EV | Gorostiaga |
 | **HYUNDAI PALISADE** | Calligraphy (8 pasajeros) | 67,990 | +3.0% | HEV | Automotor |
+| **MAZDA CX-90** | CORE | 67,990 | +3.0% | MHEV | Grupo Garden |
 | **BYD TANG** | EV600 GS (2024) | 69,900 | +5.9% | EV | Diesa |
-| **MAZDA CX-90** | HIGH PLUS | 69,990 | +6.1% | MHEV | Grupo Garden |
-| **NISSAN PATHFINDER** | Platinum 4WD | 61,990 | -6.1% | NAFTA | Grupo Garden |
 | **VOLKSWAGEN TERAMONT** | Premium | 72,900 | +10.5% | NAFTA | Diesa |
 | **XPENG G9** | AWD | 57,990 | -12.1% | EV | Santa Rosa |
 
@@ -367,7 +365,7 @@ Nuestras versiones: Lujo 18,990
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
-| **KIA NEW PICANTO** | EX AT | 14,990 | -21.1% | FLEX | Grupo Garden |
+| **KIA NEW PICANTO** | EX AT | 15,500 | -18.4% | FLEX | Grupo Garden |
 
 #### Leapmotor C10 — D-SUV · USD 30,990 · tercio más barato
 Nuestras versiones: BEV Design 30,990 · REEV Design 30,990
@@ -378,10 +376,10 @@ Nuestras versiones: BEV Design 30,990 · REEV Design 30,990
 | **CHERY T8 PRO** | Luxury 1.6T DCT GLX | 28,990 | -6.5% | NAFTA | Grupo Garden |
 | **DEEPAL S07** | EREV | 32,990 | +6.5% | REEV | Gorostiaga |
 | **GAC ALL NEW GS8** | GL 2WD | 34,990 | +12.9% | NAFTA | De la Sobera |
-| **ICAUR V27 REEV** | Comfort | 34,990 | +12.9% | REEV | Grupo Garden |
+| **JEEP COMMANDER** | LONGITUDE 1.3L Turbo Flex FWD | 35,990 | +16.1% | FLEX | Grupo Garden |
 | **CHERY T8 PRO PHEV** | PHEV Híbrido 1.5T G | 35,990 | +16.1% | PHEV | Grupo Garden |
+| **ICAUR V27 REEV** | Comfort | 35,990 | +16.1% | REEV | Grupo Garden |
 | **GAC S7** | MAX 2WD | 36,990 | +19.4% | PHEV | De la Sobera |
-| **CHANGAN UNI-K** | ELITE | 37,900 | +22.3% | NAFTA | Gorostiaga |
 
 Solapamiento interno (mismas casa y banda): SOUEAST S09 32,990 (+6%), SOUEAST S08 32,990 (+6%), JETOUR X70 PLUS 24,990 (-19%), RENAULT KOLEOS 36,990 (+19%)
 
@@ -393,10 +391,10 @@ Nuestras versiones: EV 36,990
 | **GAC ALL NEW GS8** | GT 2WD | 36,990 | +0.0% | NAFTA | De la Sobera |
 | **GAC S7** | MAX 2WD | 36,990 | +0.0% | PHEV | De la Sobera |
 | **CHANGAN UNI-K** | ELITE | 37,900 | +2.5% | NAFTA | Gorostiaga |
+| **JEEP COMMANDER** | LONGITUDE 1.3L Turbo Flex FWD | 35,990 | -2.7% | FLEX | Grupo Garden |
 | **CHERY T8 PRO PHEV** | PHEV Híbrido 1.5T G | 35,990 | -2.7% | PHEV | Grupo Garden |
-| **JEEP COMMANDER** | Limited 1.3L Turbo Flex FWD | 37,990 | +2.7% | FLEX | Grupo Garden |
+| **ICAUR V27 REEV** | Comfort | 35,990 | -2.7% | REEV | Grupo Garden |
 | **MG RX9** | LUX 4x4 | 34,990 | -5.4% | NAFTA | Condor |
-| **ICAUR V27 REEV** | Comfort | 34,990 | -5.4% | REEV | Grupo Garden |
 | **DEEPAL S07** | EREV | 32,990 | -10.8% | REEV | Gorostiaga |
 
 Solapamiento interno (mismas casa y banda): RENAULT KOLEOS 36,990 (+0%), SOUEAST S09 32,990 (-11%), SOUEAST S08 32,990 (-11%), RENAULT FILANTE 44,990 (+22%)
@@ -415,7 +413,7 @@ Nuestras versiones: 4x2 30,990
 | **MG EHS** | HS PHEV LUXURY | 31,500 | +1.6% | PHEV | Condor |
 | **GAC EMKOO** | GL | 29,990 | -3.2% | NAFTA | De la Sobera |
 | **NISSAN QASHQAI** | Sense AT | 29,990 | -3.2% | NAFTA | Grupo Garden |
-| **MAZDA CX-5** | CORE FULL 2WD | 31,990 | +3.2% | NAFTA | Grupo Garden |
+| **JEEP COMPASS** | Sport (Con techo) | 29,990 | -3.2% | FLEX | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): GWM NEW HAVAL H6 30,990 (+0%), RENAULT BOREAL 31,990 (+3%), JETOUR T1 31,990 (+3%), SOUEAST S06 28,990 (-6%), ZEEKR X 33,990 (+10%)
 
@@ -431,13 +429,13 @@ Nuestras versiones: 4X2 GLX 36,990 · 4X4 GLS 41,990
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
-| **NISSAN QASHQAI** | Exclusive | 38,990 | -1.3% | NAFTA | Grupo Garden |
+| **NISSAN QASHQAI** | Exclusive | 39,990 | +1.3% | NAFTA | Grupo Garden |
 | **SSANGYONG KGM TORRES** | HEV Limited Híbrida | 39,990 | +1.3% | HEV | Automotor |
 | **HYUNDAI NEW TUCSON** | GLS Full | 39,990 | +1.3% | DIESEL | Automotor |
 | **PEUGEOT 3008** | GT Line 1.6 THP 165 EAT6 | 39,990 | +1.3% | NAFTA | Automaq |
-| **KIA SPORTAGE HÍBRIDA** | EX Full | 39,990 | +1.3% | HEV | Grupo Garden |
 | **LYNK & CO 08** | HALO | 38,990 | -1.3% | PHEV | Automotor |
 | **KIA EV5** | Light | 39,990 | +1.3% | EV | Grupo Garden |
+| **KIA SPORTAGE HÍBRIDA** | EX Full | 40,500 | +2.6% | HEV | Grupo Garden |
 | **VOLKSWAGEN TIGUAN** | Life 250 TSI | 40,900 | +3.6% | NAFTA | Diesa |
 
 Solapamiento interno (mismas casa y banda): ZEEKR X 38,990 (-1%), GWM H6 GT 39,990 (+1%), GWM TANK 300 39,990 (+1%), JETOUR T2 40,990 (+4%), JETOUR T1 35,990 (-9%)
@@ -454,7 +452,7 @@ Nuestras versiones: GLX MT 4WD 35,990 · GLX MT Semi Full 4WD 39,990 · GLS AT S
 | **RAM DAKOTA** | LARAMIE | 47,990 | +2.1% | DIESEL | Grupo Garden |
 | **KIA TASMAN** | LX Full 2.2 Diésel 4WD | 47,990 | +2.1% | DIESEL | Grupo Garden |
 | **SSANGYONG KGM MUSSO GRAND** | Limited 4WD AT | 47,990 | +2.1% | DIESEL | Automotor |
-| **RIDDARA RD6** | 4X4 Ultra 455KM (86 kWh) | 48,990 | +4.3% | EV | Automotor |
+| **MAZDA BT-50** | LIMITED 3.0 | 48,990 | +4.3% | DIESEL | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): GWM POER P500 46,990 (+0%), GWM POER 35,990 (-23%)
 
@@ -463,10 +461,10 @@ Nuestras versiones: GLS 2WD 47,500 · GLS 4WD 55,990 · GLS 4WD SAM 57,500
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
+| **KIA SORENTO** | EX Limited | 55,990 | +0.0% | HEV | Grupo Garden |
 | **AVATR 07 AWD** | REEV-LV2 AWD | 55,990 | +0.0% | REEV | GOROSTIAGA |
 | **SSANGYONG KGM REXTON** | LIMITED 2WD | 55,200 | -1.4% | DIESEL | Automotor |
 | **NISSAN X-TERRA** | Premium 4WD | 56,990 | +1.8% | DIESEL | Grupo Garden |
-| **KIA SORENTO** | EX Limited | 54,990 | -1.8% | HEV | Grupo Garden |
 | **BYD SEALION 7** | EV Full | 52,900 | -5.5% | EV | Diesa |
 | **TOYOTA FORTUNER** | SR 4X2 AUT (2027) | 52,700 | -5.9% | DIÉSEL | Toyotoshi |
 | **AVATR 07 RWD** | REEV-Lv1 RWD | 51,990 | -7.1% | REEV | Gorostiaga |
@@ -484,7 +482,7 @@ Nuestras versiones: Evolution 10,990
 | **SUZUKI CELERIO** | GL+ | 10,990 | +0.0% | NAFTA | Chacomer |
 | **FIAT MOBI** | Like 1.0 Flex | 10,990 | +0.0% | FLEX | Grupo Garden |
 | **HYUNDAI NEW GRAND I10 HATCHBACK** | Mecánico 1.0 | 11,500 | +4.6% | NAFTA | Automotor |
-| **KIA NEW PICANTO** | LX MT | 11,500 | +4.6% | FLEX | Grupo Garden |
+| **KIA NEW PICANTO** | LX MT | 11,990 | +9.1% | FLEX | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): JMEV EV2 11,990 (+9%)
 
@@ -496,11 +494,11 @@ Nuestras versiones: Evolution EDC 17,990 · Iconic 20,990
 | **SUZUKI FRONX** | GLX 2WD AT | 19,490 | +0.0% | MHEV | Chacomer |
 | **SUZUKI JIMNY** | GL AT ALL GRIP | 19,490 | +0.0% | NAFTA | Chacomer |
 | **VOLKSWAGEN TERA** | 1.0 MPI MT | 19,500 | +0.1% | FLEX | Diesa |
-| **FIAT PULSE** | Audace Híbrido 1.0T AT (2027) | 18,990 | -2.6% | FLEX | Grupo Garden |
 | **CITROËN BASALT** | 1.0 Turbo Feel | 18,990 | -2.6% | FLEX | Automaq |
 | **CITROËN C3 AIRCROSS** | Feel Pack | 18,990 | -2.6% | FLEX | Automaq |
 | **NISSAN KAIT** | Sense | 19,990 | +2.6% | FLEX | Grupo Garden |
 | **CHEVROLET SONIC** | 1.0T Premier AT | 19,990 | +2.6% | FLEX | Grupo Garden |
+| **CHEVROLET SPARK** | Activ EV | 19,990 | +2.6% | EV | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): JAC JS4 17,990 (-8%), JETOUR X50 17,500 (-10%), GWM JOLION 15,990 (-18%)
 
@@ -535,10 +533,10 @@ Nuestras versiones: Full Hybrid E-Tech esprit Alpine 36,990
 | **GAC ALL NEW GS8** | GT 2WD | 36,990 | +0.0% | NAFTA | De la Sobera |
 | **GAC S7** | MAX 2WD | 36,990 | +0.0% | PHEV | De la Sobera |
 | **CHANGAN UNI-K** | ELITE | 37,900 | +2.5% | NAFTA | Gorostiaga |
+| **JEEP COMMANDER** | LONGITUDE 1.3L Turbo Flex FWD | 35,990 | -2.7% | FLEX | Grupo Garden |
 | **CHERY T8 PRO PHEV** | PHEV Híbrido 1.5T G | 35,990 | -2.7% | PHEV | Grupo Garden |
-| **JEEP COMMANDER** | Limited 1.3L Turbo Flex FWD | 37,990 | +2.7% | FLEX | Grupo Garden |
+| **ICAUR V27 REEV** | Comfort | 35,990 | -2.7% | REEV | Grupo Garden |
 | **MG RX9** | LUX 4x4 | 34,990 | -5.4% | NAFTA | Condor |
-| **ICAUR V27 REEV** | Comfort | 34,990 | -5.4% | REEV | Grupo Garden |
 | **DEEPAL S07** | EREV | 32,990 | -10.8% | REEV | Gorostiaga |
 
 Solapamiento interno (mismas casa y banda): LEAPMOTOR C16 36,990 (+0%), SOUEAST S09 32,990 (-11%), SOUEAST S08 32,990 (-11%), LEAPMOTOR C10 30,990 (-16%)
@@ -553,9 +551,9 @@ Nuestras versiones: FULL HYBRID E-TECH esprit Alpine 44,990
 | **SSANGYONG KGM REXTON** | DELUXE 2WD | 45,990 | +2.2% | DIESEL | Automotor |
 | **HYUNDAI SANTA FE HYBRID** | GL | 45,990 | +2.2% | HEV | Automotor |
 | **CHERY T9 PRO CSH** | Luxury | 45,990 | +2.2% | PHEV | Grupo Garden |
-| **GAC S7** | ULTRA AWD | 41,990 | -6.7% | PHEV | De la Sobera |
-| **MAZDA CX-60** | 2.5 Skyactiv AWD | 47,990 | +6.7% | NAFTA | Grupo Garden |
-| **CHEVROLET TRAILBLAZER** | High Country 4X4 AT | 47,990 | +6.7% | DIESEL | Grupo Garden |
+| **ICAUR V27 REEV** | Luxury | 42,990 | -4.4% | REEV | Grupo Garden |
+| **KIA SORENTO** | EX AT Semifull | 42,990 | -4.4% | HEV | Grupo Garden |
+| **JEEP COMMANDER** | Overland 1.3L Turbo Flex FWD | 41,990 | -6.7% | FLEX | Grupo Garden |
 
 Solapamiento interno (mismas casa y banda): MITSUBISHI MONTERO SPORT 47,500 (+6%), ZEEKR 7X 49,990 (+11%), GWM TANK 400 50,990 (+13%), LEAPMOTOR C16 36,990 (-18%)
 
@@ -602,10 +600,10 @@ Nuestras versiones: 1.6T-7DCT 27,990 · 2.0T-8AT 32,990
 | **MG RX9** | COM 4x2 | 31,990 | +4.9% | NAFTA | Condor |
 | **DEEPAL S07** | EREV | 32,990 | +8.2% | REEV | Gorostiaga |
 | **GAC ALL NEW GS8** | GL 2WD | 34,990 | +14.8% | NAFTA | De la Sobera |
-| **ICAUR V27 REEV** | Comfort | 34,990 | +14.8% | REEV | Grupo Garden |
+| **JEEP COMMANDER** | LONGITUDE 1.3L Turbo Flex FWD | 35,990 | +18.0% | FLEX | Grupo Garden |
 | **CHERY T8 PRO PHEV** | PHEV Híbrido 1.5T G | 35,990 | +18.0% | PHEV | Grupo Garden |
+| **ICAUR V27 REEV** | Comfort | 35,990 | +18.0% | REEV | Grupo Garden |
 | **GAC S7** | MAX 2WD | 36,990 | +21.3% | PHEV | De la Sobera |
-| **CHANGAN UNI-K** | ELITE | 37,900 | +24.3% | NAFTA | Gorostiaga |
 
 Solapamiento interno (mismas casa y banda): LEAPMOTOR C10 30,990 (+2%), JETOUR X70 PLUS 24,990 (-18%), LEAPMOTOR C16 36,990 (+21%), RENAULT KOLEOS 36,990 (+21%)
 
@@ -617,11 +615,11 @@ Nuestras versiones: PHEV 1.5T 32,990
 | **DEEPAL S07** | EREV | 32,990 | +0.0% | REEV | Gorostiaga |
 | **MG RX9** | COM 4x2 | 31,990 | -3.0% | NAFTA | Condor |
 | **GAC ALL NEW GS8** | GL 2WD | 34,990 | +6.1% | NAFTA | De la Sobera |
-| **ICAUR V27 REEV** | Comfort | 34,990 | +6.1% | REEV | Grupo Garden |
+| **JEEP COMMANDER** | LONGITUDE 1.3L Turbo Flex FWD | 35,990 | +9.1% | FLEX | Grupo Garden |
 | **CHERY T8 PRO PHEV** | PHEV Híbrido 1.5T G | 35,990 | +9.1% | PHEV | Grupo Garden |
+| **ICAUR V27 REEV** | Comfort | 35,990 | +9.1% | REEV | Grupo Garden |
 | **CHERY T8 PRO** | Luxury 1.6T DCT GLX | 28,990 | -12.1% | NAFTA | Grupo Garden |
 | **GAC S7** | MAX 2WD | 36,990 | +12.1% | PHEV | De la Sobera |
-| **CHANGAN UNI-K** | ELITE | 37,900 | +14.9% | NAFTA | Gorostiaga |
 
 Solapamiento interno (mismas casa y banda): LEAPMOTOR C10 30,990 (-6%), LEAPMOTOR C16 36,990 (+12%), RENAULT KOLEOS 36,990 (+12%), JETOUR X70 PLUS 24,990 (-24%)
 
@@ -634,12 +632,12 @@ Nuestras versiones: Premium 33,990 · Flagship 38,990
 |---|---|--:|--:|---|---|
 | **KIA SPORTAGE HÍBRIDA** | LX AT c/techo | 36,500 | +0.0% | HEV | Grupo Garden |
 | **TOYOTA COROLLA CROSS** | SEG (2027) | 36,800 | +0.8% | NAFTA | Toyotoshi |
-| **MAZDA CX-5** | HIGH 2WD | 35,990 | -1.4% | NAFTA | Grupo Garden |
-| **NISSAN QASHQAI** | Advance Plus | 35,990 | -1.4% | NAFTA | Grupo Garden |
+| **NISSAN QASHQAI** | Advance Plus | 36,990 | +1.4% | NAFTA | Grupo Garden |
 | **HYUNDAI NEW TUCSON HEV** | GLS | 36,990 | +1.4% | HEV | Automotor |
 | **LYNK & CO 08** | PRO | 35,990 | -1.4% | PHEV | Automotor |
 | **MINI COUNTRYMAN** | C - CLASSIC | 36,990 | +1.4% | NAFTA | Grupo Garden |
 | **HONDA ZR-V** | e:HEV | 35,900 | -1.6% | HEV | VICAR |
+| **BYD SONG PLUS DM-I** | GS | 37,900 | +3.9% | PHEV | Diesa |
 
 Solapamiento interno (mismas casa y banda): JETOUR T1 35,990 (-1%), MITSUBISHI OUTLANDER 36,990 (+1%), JETOUR T2 36,990 (+1%), GWM H6 GT 39,990 (+10%), GWM TANK 300 39,990 (+10%)
 
@@ -648,10 +646,10 @@ Nuestras versiones: Smart 49,990 · Performance 61,990
 
 | Competidor | Versión | Precio | Δ | Combustible | Casa |
 |---|---|--:|--:|---|---|
+| **KIA SORENTO** | EX Limited | 55,990 | +0.0% | HEV | Grupo Garden |
 | **AVATR 07 AWD** | REEV-LV2 AWD | 55,990 | +0.0% | REEV | GOROSTIAGA |
 | **SSANGYONG KGM REXTON** | LIMITED 2WD | 55,200 | -1.4% | DIESEL | Automotor |
 | **NISSAN X-TERRA** | Premium 4WD | 56,990 | +1.8% | DIESEL | Grupo Garden |
-| **KIA SORENTO** | EX Limited | 54,990 | -1.8% | HEV | Grupo Garden |
 | **BYD SEALION 7** | EV Full | 52,900 | -5.5% | EV | Diesa |
 | **TOYOTA FORTUNER** | SR 4X2 AUT (2027) | 52,700 | -5.9% | DIÉSEL | Toyotoshi |
 | **AVATR 07 RWD** | REEV-Lv1 RWD | 51,990 | -7.1% | REEV | Gorostiaga |
@@ -668,7 +666,46 @@ _Sin competidores externos en la banda de precio._
 
 | Marca | Modelo | Versión | Antes | Ahora | Δ | Casa |
 |---|---|---|--:|--:|--:|---|
-| CHANGAN | UNI-T | ELITE | 27,700 | 26,990 | -2.6% | Gorostiaga |
+| RAM | 1500 | RHO | 153,990 | 94,990 | -38.3% | Grupo Garden |
+| MAZDA | CX-90 | CORE | 49,990 | 67,990 | +36.0% | Grupo Garden |
+| MAZDA | CX-5 | HIGH 2WD | 35,990 | 44,990 | +25.0% | Grupo Garden |
+| MAZDA | CX-30 | CORE+ FULL | 34,500 | 27,990 | -18.9% | Grupo Garden |
+| MAZDA | CX-5 | CORE FULL 2WD | 31,990 | 37,990 | +18.8% | Grupo Garden |
+| MAZDA | CX-5 | CORE SEMI FULL 2WD | 28,490 | 32,990 | +15.8% | Grupo Garden |
+| FIAT | PULSE | Audace Híbrido 1.0T AT (2027) | 18,990 | 20,500 | +8.0% | Grupo Garden |
+| NISSAN | PATHFINDER | Platinum 4WD | 61,990 | 65,990 | +6.5% | Grupo Garden |
+| RAM | 1500 | Rebel | 89,990 | 84,990 | -5.6% | Grupo Garden |
+| MAZDA | BT-50 | FULL AT | 36,990 | 38,990 | +5.4% | Grupo Garden |
+| JEEP | COMMANDER | LONGITUDE 1.3L Turbo Flex FWD | 37,990 | 35,990 | -5.3% | Grupo Garden |
+| KIA | SORENTO | EX AT Semifull | 40,990 | 42,990 | +4.9% | Grupo Garden |
+| ICAUR | V27 REEV | Luxury | 40,990 | 42,990 | +4.9% | Grupo Garden |
+| ICAUR | V23 | Comfort 2WD | 21,990 | 22,990 | +4.5% | Grupo Garden |
+| MAZDA | CX-30 | HIGH | 34,500 | 32,990 | -4.4% | Grupo Garden |
+| KIA | NEW PICANTO | LX MT | 11,500 | 11,990 | +4.3% | Grupo Garden |
+| KIA | NEW PICANTO | LX AT | 12,990 | 13,500 | +3.9% | Grupo Garden |
+| KIA | SOLUTO | LX MT | 12,500 | 12,990 | +3.9% | Grupo Garden |
+| KIA | SOLUTO | LX AT | 13,990 | 14,500 | +3.6% | Grupo Garden |
+| ICAUR | V23 | Luxury 4WD | 27,990 | 28,990 | +3.6% | Grupo Garden |
+| NISSAN | PATHFINDER | Limited 2WD | 56,990 | 58,990 | +3.5% | Grupo Garden |
+| KIA | NEW PICANTO | EX AT | 14,990 | 15,500 | +3.4% | Grupo Garden |
+| KIA | SOLUTO | EX AT | 14,990 | 15,500 | +3.4% | Grupo Garden |
+| ICAUR | 03T REEV | Luxury | 32,990 | 33,990 | +3.0% | Grupo Garden |
+| ICAUR | V27 REEV | Comfort | 34,990 | 35,990 | +2.9% | Grupo Garden |
+| NISSAN | QASHQAI | Advance Plus | 35,990 | 36,990 | +2.8% | Grupo Garden |
+| KIA | K3 | LX - AT | 19,990 | 20,500 | +2.6% | Grupo Garden |
+| NISSAN | QASHQAI | Exclusive | 38,990 | 39,990 | +2.6% | Grupo Garden |
+| RAM | RAMPAGE | Rebel | 39,990 | 40,990 | +2.5% | Grupo Garden |
+| KIA | K3 CROSS | EX - AT | 20,990 | 21,500 | +2.4% | Grupo Garden |
+| KIA | NEW SONET | EX AT FULL | 20,500 | 20,990 | +2.4% | Grupo Garden |
+| FIAT | FASTBACK | Audace Híbrido 1.0 T200 Turbo (2027) | 22,490 | 22,990 | +2.2% | Grupo Garden |
+| KIA | K3 CROSS | EX AT FULL | 23,990 | 24,500 | +2.1% | Grupo Garden |
+| KIA | K3 | EX AT | 23,990 | 24,500 | +2.1% | Grupo Garden |
+| KIA | NEW SONET | EX AT LIMITED | 23,990 | 24,500 | +2.1% | Grupo Garden |
+| MAZDA | BT-50 | LIMITED 3.0 | 49,990 | 48,990 | -2.0% | Grupo Garden |
+| KIA | K3 CROSS | GT Line | 26,990 | 27,500 | +1.9% | Grupo Garden |
+| KIA | SORENTO | EX Limited | 54,990 | 55,990 | +1.8% | Grupo Garden |
+| KIA | SPORTAGE HÍBRIDA | EX Full | 39,990 | 40,500 | +1.3% | Grupo Garden |
+| KIA | SPORTAGE HÍBRIDA | X-Line | 45,990 | 46,500 | +1.1% | Grupo Garden |
 
 ## 3. Mercado completo por subsegmento
 
@@ -682,12 +719,12 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | **RENAULT** | KWID | Evolution | 10,990 | NAFTA | Santa Rosa |
 | FIAT | MOBI | Like 1.0 Flex | 10,990 | FLEX | Grupo Garden |
 | HYUNDAI | NEW GRAND I10 HATCHBACK | Mecánico 1.0 | 11,500 | NAFTA | Automotor |
-| KIA | NEW PICANTO | LX MT | 11,500 | FLEX | Grupo Garden |
 | **JMEV** | EV2 | Hatchback Urbano 100% Eléctrico | 11,990 | EV | Santa Rosa |
-| KIA | NEW PICANTO | LX AT | 12,990 | FLEX | Grupo Garden |
+| KIA | NEW PICANTO | LX MT | 11,990 | FLEX | Grupo Garden |
+| KIA | NEW PICANTO | LX AT | 13,500 | FLEX | Grupo Garden |
 | HYUNDAI | NEW GRAND I10 HATCHBACK | Automático 1.2 | 13,600 | NAFTA | Automotor |
 | TOYOTA | AGYA | Standard (2027) | 14,100 | NAFTA | Toyotoshi |
-| KIA | NEW PICANTO | EX AT | 14,990 | FLEX | Grupo Garden |
+| KIA | NEW PICANTO | EX AT | 15,500 | FLEX | Grupo Garden |
 | **LEAPMOTOR** | T03 | Lujo | 18,990 | EV | Santa Rosa |
 
 ### B-CROSSOVER (6 versiones)
@@ -697,9 +734,9 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | CHEVROLET | ONIX ACTIV | Activ | 15,990 | FLEX | Grupo Garden |
 | GEELY | EX2 | PRO | 18,500 | EV | Automotor |
 | GEELY | EX2 | MAX | 20,490 | EV | Automotor |
-| KIA | K3 CROSS | EX - AT | 20,990 | NAFTA | Grupo Garden |
-| KIA | K3 CROSS | EX AT FULL | 23,990 | NAFTA | Grupo Garden |
-| KIA | K3 CROSS | GT Line | 26,990 | NAFTA | Grupo Garden |
+| KIA | K3 CROSS | EX - AT | 21,500 | NAFTA | Grupo Garden |
+| KIA | K3 CROSS | EX AT FULL | 24,500 | NAFTA | Grupo Garden |
+| KIA | K3 CROSS | GT Line | 27,500 | NAFTA | Grupo Garden |
 
 ### B-HATCHBACK (29 versiones)
 
@@ -759,15 +796,15 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | Marca | Modelo | Versión | Precio | Combustible | Casa |
 |---|---|---|--:|---|---|
 | SUZUKI | DZIRE | GL Manual | 12,490 | MHEV | Chacomer |
-| KIA | SOLUTO | LX MT | 12,500 | NAFTA | Grupo Garden |
+| KIA | SOLUTO | LX MT | 12,990 | NAFTA | Grupo Garden |
 | HYUNDAI | HB20S | 1.6 MT | 13,990 | NAFTA | Automotor |
-| KIA | SOLUTO | LX AT | 13,990 | NAFTA | Grupo Garden |
+| KIA | SOLUTO | LX AT | 14,500 | NAFTA | Grupo Garden |
 | SUZUKI | DZIRE | GL Automática CVT | 14,990 | MHEV | Chacomer |
-| KIA | SOLUTO | EX AT | 14,990 | NAFTA | Grupo Garden |
+| KIA | SOLUTO | EX AT | 15,500 | NAFTA | Grupo Garden |
 | HYUNDAI | HB20S | 1.6 AT | 15,990 | NAFTA | Automotor |
-| KIA | K3 | LX - AT | 19,990 | NAFTA | Grupo Garden |
+| KIA | K3 | LX - AT | 20,500 | NAFTA | Grupo Garden |
 | CHEVROLET | ONIX SEDÁN | 1.0T PREMIER AT | 21,990 | FLEX | Grupo Garden |
-| KIA | K3 | EX AT | 23,990 | NAFTA | Grupo Garden |
+| KIA | K3 | EX AT | 24,500 | NAFTA | Grupo Garden |
 
 ### B-SUV (133 versiones)
 
@@ -779,7 +816,7 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | KAIYI | KYX3 | 1.5 MT | 13,990 | NAFTA | Automaq |
 | MAHINDRA | XUV 3XO | MX3 Confort | 13,990 | NAFTA | Automotor |
 | GEELY | GX3 PRO | GC Mecánica | 14,800 | NAFTA | Automotor |
-| FIAT | PULSE | Drive 1.3 MT (2027) | 14,990 | FLEX | Grupo Garden |
+| FIAT | PULSE | Drive 1.3 MT | 14,990 | FLEX | Grupo Garden |
 | CHERY | T2 PRO MAX | Comfort 1.5L CVT18 | 14,990 | NAFTA | Grupo Garden |
 | **JETOUR** | X50 | Confort 1.5L 5MT | 14,990 | NAFTA | Santa Rosa |
 | GEELY | GX3 PRO | GF Automática | 15,490 | NAFTA | Automotor |
@@ -801,7 +838,7 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | **JAC** | JS4 | Luxury 1.5T CVT | 17,990 | NAFTA | Santa Rosa |
 | **RENAULT** | KARDIAN | Evolution EDC | 17,990 | NAFTA | Santa Rosa |
 | KIA | NEW SONET | EX MT | 17,990 | NAFTA | Grupo Garden |
-| FIAT | PULSE | Drive 1.3 AT (2027) | 17,990 | FLEX | Grupo Garden |
+| FIAT | PULSE | Drive 1.3 AT | 17,990 | FLEX | Grupo Garden |
 | HYUNDAI | VENUE | GL | 17,990 | NAFTA | Automotor |
 | KAIYI | KYX3 | 1.5 Turbo CVT PRO | 17,990 | NAFTA | Automaq |
 | SUZUKI | JIMNY | GL MTALL GRIP - Llantas Rhino | 18,350 | NAFTA | Chacomer |
@@ -812,7 +849,6 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | VOLKSWAGEN | TERA | CL 170 TSI MT | 18,900 | FLEX | Diesa |
 | CITROËN | BASALT | 1.0 Turbo Feel | 18,990 | FLEX | Automaq |
 | CITROËN | C3 AIRCROSS | Feel Pack | 18,990 | FLEX | Automaq |
-| FIAT | PULSE | Audace Híbrido 1.0T AT (2027) | 18,990 | FLEX | Grupo Garden |
 | SUZUKI | FRONX | GLX 2WD AT | 19,490 | MHEV | Chacomer |
 | SUZUKI | JIMNY | GL AT ALL GRIP | 19,490 | NAFTA | Chacomer |
 | VOLKSWAGEN | TERA | 1.0 MPI MT | 19,500 | FLEX | Diesa |
@@ -824,12 +860,13 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | CHEVROLET | SPARK | Activ EV | 19,990 | EV | Grupo Garden |
 | CHEVROLET | TRACKER | Lite 1.0T AT | 19,990 | FLEX | Grupo Garden |
 | SUZUKI | JIMNY 5-DOOR | GL 4WD ALL GRIP | 20,490 | NAFTA | Chacomer |
-| KIA | NEW SONET | EX AT FULL | 20,500 | NAFTA | Grupo Garden |
+| FIAT | PULSE | Audace Híbrido 1.0T AT (2027) | 20,500 | FLEX | Grupo Garden |
 | TOYOTA | RAIZE | Standard (2027) | 20,600 | NAFTA | Toyotoshi |
 | JEEP | AVENGER | Altitude MHEV | 20,990 | MHEV | Grupo Garden |
 | GAC | GS3 EMZOOM | GS | 20,990 | NAFTA | De la Sobera |
 | NISSAN | KAIT | Advance | 20,990 | FLEX | Grupo Garden |
 | **RENAULT** | KARDIAN | Iconic | 20,990 | NAFTA | Santa Rosa |
+| KIA | NEW SONET | EX AT FULL | 20,990 | NAFTA | Grupo Garden |
 | TOYOTA | RAIZE | SPORT (2027) | 21,300 | NAFTA | Toyotoshi |
 | CITROËN | C4 CACTUS | SHINE | 21,490 | FLEX | Automaq |
 | SUZUKI | XL7 | GL 2WD | 21,490 | MHEV | Chacomer |
@@ -841,7 +878,6 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | PEUGEOT | NUEVO 2008 | ACTIVE | 21,990 | FLEX | Automaq |
 | CHERY | T4 PRO HEV | Comfort HEV | 21,990 | HEV | Grupo Garden |
 | SSANGYONG KGM | TIVOLI | Limited 1.5 Turbo | 21,990 | NAFTA | Automotor |
-| ICAUR | V23 | Comfort 2WD | 21,990 | EV | Grupo Garden |
 | HYUNDAI | VENUE | GLS | 21,990 | NAFTA | Automotor |
 | MAHINDRA | XUV 3XO | AX7L Luxury | 21,990 | NAFTA | Automotor |
 | CITROËN | C3 AIRCROSS | Shine 5S | 22,490 | FLEX | Automaq |
@@ -850,15 +886,16 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | JEEP | AVENGER | Longitude MHEV | 22,990 | MHEV | Grupo Garden |
 | HYUNDAI | NEW CRETA | Comfort | 22,990 | NAFTA | Automotor |
 | CHERY | T4 PRO HEV | Luxury HEV | 22,990 | HEV | Grupo Garden |
+| ICAUR | V23 | Comfort 2WD | 22,990 | EV | Grupo Garden |
 | SUZUKI | VITARA ACROSS | GL 2WD | 22,990 | MHEV | Chacomer |
 | NISSAN | KAIT | Exclusive | 23,500 | FLEX | Grupo Garden |
 | VOLKSWAGEN | T-CROSS | TL 200TSI | 23,500 | FLEX | Diesa |
 | TOYOTA | RUSH | Standard (2027) | 23,850 | NAFTA | Toyotoshi |
 | VOLKSWAGEN | NIVUS | Comfortline | 23,900 | FLEX | Diesa |
 | GAC | GS3 EMZOOM | GL | 23,990 | NAFTA | De la Sobera |
-| KIA | NEW SONET | EX AT LIMITED | 23,990 | NAFTA | Grupo Garden |
 | FIAT | PULSE | Abarth Turbo Flex (2027) | 23,990 | FLEX | Grupo Garden |
 | SUZUKI | VITARA ACROSS | GLX 2WD | 24,490 | MHEV | Chacomer |
+| KIA | NEW SONET | EX AT LIMITED | 24,500 | NAFTA | Grupo Garden |
 | VOLKSWAGEN | TERA | HL 170 TSI AT | 24,500 | FLEX | Diesa |
 | NISSAN | KICKS | Sense 2027 | 24,990 | FLEX | Grupo Garden |
 | JEEP | AVENGER | Limited MHEV | 24,990 | MHEV | Grupo Garden |
@@ -888,7 +925,6 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | VOLKSWAGEN | T-CROSS | HL 250TSI | 27,500 | FLEX | Diesa |
 | BYD | YUAN PRO | DM-i GS | 27,900 | PHEV | Diesa |
 | MINI | ACEMAN | E | 27,990 | EV | Grupo Garden |
-| ICAUR | V23 | Luxury 4WD | 27,990 | EV | Grupo Garden |
 | SUZUKI | VITARA ACROSS | LIMITED 4WD | 27,990 | MHEV | Chacomer |
 | TOYOTA | YARIS CROSS | HEV (2027) | 28,000 | HEV | Toyotoshi |
 | HONDA | HR-V | EX | 28,500 | FLEX | Vicar |
@@ -896,6 +932,7 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | NISSAN | KICKS | Exclusive | 28,990 | FLEX | Grupo Garden |
 | PEUGEOT | NUEVO 2008 | GT BIO-HYBRID | 28,990 | MHEV | Automaq |
 | JEEP | RENEGADE | Sahara | 28,990 | FLEX | Grupo Garden |
+| ICAUR | V23 | Luxury 4WD | 28,990 | EV | Grupo Garden |
 | BYD | YUAN PRO | EV GS | 29,900 | EV | Diesa |
 | HONDA | HR-V | EXL | 30,500 | FLEX | Vicar |
 | KIA | SELTOS | EX Full | 30,500 | DIESEL | Grupo Garden |
@@ -911,7 +948,7 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 
 | Marca | Modelo | Versión | Precio | Combustible | Casa |
 |---|---|---|--:|---|---|
-| FIAT | FASTBACK | Audace Híbrido 1.0 T200 Turbo (2027) | 22,490 | MHEV | Grupo Garden |
+| FIAT | FASTBACK | Audace Híbrido 1.0 T200 Turbo (2027) | 22,990 | MHEV | Grupo Garden |
 | FIAT | FASTBACK | Impetus Híbrido 1.0 T200 Turbo (2027) | 25,500 | MHEV | Grupo Garden |
 | FIAT | FASTBACK | Abarth Turbo Flex 185 HP (2027) | 28,500 | FLEX | Grupo Garden |
 
@@ -944,7 +981,7 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | FIAT | TORO | Ultra 4x2 (2027) | 32,990 | FLEX | Grupo Garden |
 | FIAT | TORO | Ranch 4x4 (2027) | 35,990 | DIESEL | Grupo Garden |
 | RAM | RAMPAGE | Bighorn | 36,990 | DIESEL | Grupo Garden |
-| RAM | RAMPAGE | Rebel | 39,990 | DIESEL | Grupo Garden |
+| RAM | RAMPAGE | Rebel | 40,990 | DIESEL | Grupo Garden |
 | RAM | RAMPAGE | Laramie | 41,990 | DIESEL | Grupo Garden |
 | RAM | RAMPAGE | R/T | 42,990 | NAFTA | Grupo Garden |
 | FORD | MAVERICK | Lariat | 44,000 | NAFTA | Tape Ruvicha |
@@ -1001,10 +1038,10 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | KAIYI | X7 | PHEV LUX 7S | 26,990 | PHEV | Automaq |
 | GAC | AION I60 | REEV | 27,990 | REEV | De la Sobera |
 | **RENAULT** | BOREAL | Evolution | 27,990 | FLEX | Santa Rosa |
+| MAZDA | CX-30 | CORE+ FULL | 27,990 | NAFTA | Grupo Garden |
 | GAC | EMKOO | GE | 27,990 | NAFTA | De la Sobera |
 | GEELY | STARRAY | 2.0 Exclusive | 27,990 | NAFTA | Automotor |
 | **JETOUR** | T1 | Comfort | 27,990 | NAFTA | Santa Rosa |
-| MAZDA | CX-5 | CORE SEMI FULL 2WD | 28,490 | NAFTA | Grupo Garden |
 | JEEP | COMPASS | Sport | 28,500 | FLEX | Grupo Garden |
 | ICAUR | 03T REEV | Comfort | 28,990 | PHEV | Grupo Garden |
 | CHEVROLET | CAPTIVA | Premier | 28,990 | EV | Grupo Garden |
@@ -1028,13 +1065,14 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | HYUNDAI | NEW TUCSON | GL Semifull | 30,990 | NAFTA | Automotor |
 | MG | EHS | HS PHEV LUXURY | 31,500 | PHEV | Condor |
 | **RENAULT** | BOREAL | Iconic | 31,990 | FLEX | Santa Rosa |
-| MAZDA | CX-5 | CORE FULL 2WD | 31,990 | NAFTA | Grupo Garden |
 | **JETOUR** | T1 | Luxury | 31,990 | NAFTA | Santa Rosa |
 | VOLKSWAGEN | TAOS | Comfortline | 32,500 | FLEX | Diesa |
 | SSANGYONG KGM | TORRES | Limited | 32,500 | NAFTA | Automotor |
-| ICAUR | 03T REEV | Luxury | 32,990 | PHEV | Grupo Garden |
 | PEUGEOT | 3008 | Allure 1.6 THP 165 EAT6 | 32,990 | NAFTA | Automaq |
+| MAZDA | CX-30 | HIGH | 32,990 | NAFTA | Grupo Garden |
+| MAZDA | CX-5 | CORE SEMI FULL 2WD | 32,990 | NAFTA | Grupo Garden |
 | LYNK & CO | 01 | HALO | 33,500 | PHEV | Automotor |
+| ICAUR | 03T REEV | Luxury | 33,990 | PHEV | Grupo Garden |
 | GEELY | EX5 EM-I | Max | 33,990 | PHEV | Automotor |
 | HYUNDAI | NEW TUCSON HEV | GL Full | 33,990 | DIESEL | Automotor |
 | KIA | SPORTAGE HÍBRIDA | LX AT | 33,990 | HEV | Grupo Garden |
@@ -1042,8 +1080,6 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | NISSAN | X-TRAIL | Sense | 33,990 | NAFTA | Grupo Garden |
 | **ZEEKR** | X | Premium | 33,990 | EV | Santa Rosa |
 | CITROËN | C5 AIRCROSS | 1.6 THP Shine Asiento M | 34,490 | NAFTA | Automaq |
-| MAZDA | CX-30 | CORE+ FULL | 34,500 | NAFTA | Grupo Garden |
-| MAZDA | CX-30 | HIGH | 34,500 | NAFTA | Grupo Garden |
 | VOLKSWAGEN | TAOS | Highline | 34,500 | FLEX | Diesa |
 | BYD | SONG PRO | GS (2025) | 34,900 | PHEV | Diesa |
 | BYD | YUAN PLUS | 480KM GS / GLX | 34,900 | EV | Diesa |
@@ -1055,27 +1091,27 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | FORD | TERRITORY | Titanium | 35,000 | NAFTA | Tape Ruvicha |
 | HONDA | ZR-V | e:HEV | 35,900 | HEV | VICAR |
 | LYNK & CO | 08 | PRO | 35,990 | PHEV | Automotor |
-| MAZDA | CX-5 | HIGH 2WD | 35,990 | NAFTA | Grupo Garden |
-| NISSAN | QASHQAI | Advance Plus | 35,990 | NAFTA | Grupo Garden |
 | **JETOUR** | T1 | PHEV | 35,990 | PHEV | Santa Rosa |
 | KIA | SPORTAGE HÍBRIDA | LX AT c/techo | 36,500 | HEV | Grupo Garden |
 | TOYOTA | COROLLA CROSS | SEG (2027) | 36,800 | NAFTA | Toyotoshi |
 | MINI | COUNTRYMAN | C - CLASSIC | 36,990 | NAFTA | Grupo Garden |
 | HYUNDAI | NEW TUCSON HEV | GLS | 36,990 | HEV | Automotor |
 | **MITSUBISHI** | OUTLANDER | 4X2 GLX | 36,990 | DIESEL | Santa Rosa |
+| NISSAN | QASHQAI | Advance Plus | 36,990 | NAFTA | Grupo Garden |
 | **JETOUR** | T2 | Luxury | 36,990 | NAFTA | Santa Rosa |
 | BYD | SONG PLUS DM-I | GS | 37,900 | PHEV | Diesa |
+| MAZDA | CX-5 | CORE FULL 2WD | 37,990 | NAFTA | Grupo Garden |
 | NISSAN | X-TRAIL E-POWER | ADVANCE AWD | 37,990 | REEV | Grupo Garden |
 | LYNK & CO | 08 | HALO | 38,990 | PHEV | Automotor |
-| NISSAN | QASHQAI | Exclusive | 38,990 | NAFTA | Grupo Garden |
 | **ZEEKR** | X | Flagship | 38,990 | EV | Santa Rosa |
 | PEUGEOT | 3008 | GT Line 1.6 THP 165 EAT6 | 39,990 | NAFTA | Automaq |
 | KIA | EV5 | Light | 39,990 | EV | Grupo Garden |
 | **GWM** | H6 GT | PHEV DELUXE | 39,990 | PHEV | Santa Rosa |
 | HYUNDAI | NEW TUCSON | GLS Full | 39,990 | DIESEL | Automotor |
-| KIA | SPORTAGE HÍBRIDA | EX Full | 39,990 | HEV | Grupo Garden |
+| NISSAN | QASHQAI | Exclusive | 39,990 | NAFTA | Grupo Garden |
 | **GWM** | TANK 300 | PHEV HIGH | 39,990 | PHEV | Santa Rosa |
 | SSANGYONG KGM | TORRES | HEV Limited Híbrida | 39,990 | HEV | Automotor |
+| KIA | SPORTAGE HÍBRIDA | EX Full | 40,500 | HEV | Grupo Garden |
 | VOLKSWAGEN | TIGUAN | Life 250 TSI | 40,900 | NAFTA | Diesa |
 | HYUNDAI | NEW TUCSON HEV | Limited | 40,990 | HEV | Automotor |
 | **JETOUR** | T2 | T2 PHEV 1.5 TD 4x2 | 40,990 | PHEV | Santa Rosa |
@@ -1083,9 +1119,10 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | NISSAN | X-TRAIL E-POWER | EXCLUSIVE AWD | 42,990 | REEV | Grupo Garden |
 | VOLVO | EX40 | CORE P6 | 43,990 | EV | Grupo Garden |
 | HYUNDAI | NEW TUCSON | Limited | 43,990 | DIESEL | Automotor |
+| MAZDA | CX-5 | HIGH 2WD | 44,990 | NAFTA | Grupo Garden |
 | MINI | COUNTRYMAN | E - CLASSIC | 45,990 | EV | Grupo Garden |
-| KIA | SPORTAGE HÍBRIDA | X-Line | 45,990 | HEV | Grupo Garden |
 | **JETOUR** | T2 | T2 PHEV 1.5 TD 4x4 | 45,990 | PHEV | Santa Rosa |
+| KIA | SPORTAGE HÍBRIDA | X-Line | 46,500 | HEV | Grupo Garden |
 | VOLKSWAGEN | TIGUAN | R-Line 250 TSI | 46,500 | NAFTA | Diesa |
 | HONDA | CR-V | EX | 47,000 | NAFTA | Vicar |
 | BMW | X1 | sDrive18i Urban (2027) | 47,500 | NAFTA | Perfecta |
@@ -1181,10 +1218,10 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | **MITSUBISHI** | L200 | GLX MT 4WD | 35,990 | DIESEL | Santa Rosa |
 | **GWM** | POER | PLUS 2.4T 4x4 Deluxe | 35,990 | DIESEL | Santa Rosa |
 | ISUZU | D-MAX | STD PLUS 1.9 cc | DC | MT | 36,000 | DIESEL | Automotor |
-| MAZDA | BT-50 | FULL AT | 36,990 | DIESEL | Grupo Garden |
 | RIDDARA | RD6 PHEV | GLX | 36,990 | PHEV | Automotor |
 | NISSAN | FRONTIER CD | S Doble Cabina 4x4 AT | 37,990 | DIÉSEL | Grupo Garden |
 | TOYOTA | HILUX | D/C DX 4X4 MEC (2027) | 38,500 | DIÉSEL | Toyotoshi |
+| MAZDA | BT-50 | FULL AT | 38,990 | DIESEL | Grupo Garden |
 | ISUZU | D-MAX | FULL | 1.9 cc | DC | MT | 38,990 | DIESEL | Automotor |
 | CHEVROLET | S10 | Worktruck 4x4 AT - Doble Cabina | 38,990 | DIESEL | Grupo Garden |
 | RAM | DAKOTA | BIGHORN | 39,990 | DIESEL | Grupo Garden |
@@ -1216,10 +1253,10 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | SSANGYONG KGM | MUSSO GRAND | Limited 4WD AT | 47,990 | DIESEL | Automotor |
 | CHEVROLET | S10 | LTZ 4X4 AT doble cabina | 47,990 | DIESEL | Grupo Garden |
 | KIA | TASMAN | LX Full 2.2 Diésel 4WD | 47,990 | DIESEL | Grupo Garden |
+| MAZDA | BT-50 | LIMITED 3.0 | 48,990 | DIESEL | Grupo Garden |
 | **MITSUBISHI** | L200 | GLS MT HPE 4WD | 48,990 | DIESEL | Santa Rosa |
 | RIDDARA | RD6 | 4X4 Ultra 455KM (86 kWh) | 48,990 | EV | Automotor |
 | RIDDARA | RD6 | 86kWh - Ultra | 48,990 | EV | Automotor |
-| MAZDA | BT-50 | LIMITED 3.0 | 49,990 | DIESEL | Grupo Garden |
 | CHEVROLET | S10 | HIGH COUNTRY 4X4 AT DOBLE CABINA | 50,990 | DIESEL | Grupo Garden |
 | ISUZU | D-MAX | LUJO SPORT | 3.0 cc | DC | AT | 51,500 | DIESEL | Automotor |
 | TOYOTA | HILUX | D/C SRV 4X4 MEC (2027) | 52,000 | DIÉSEL | Toyotoshi |
@@ -1238,9 +1275,9 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | TOYOTA | HILUX | D/C SRX 4X4 AUT (2027) | 61,400 | DIÉSEL | Toyotoshi |
 | FORD | RANGER | Limited+ V6 4x4 | 65,900 | DIESEL | Tape Ruvicha |
 | TOYOTA | HILUX | D/C GR-S 4X4 AUT (2027) | 68,500 | DIÉSEL | Toyotoshi |
+| RAM | 1500 | Rebel | 84,990 | NAFTA | Grupo Garden |
 | FORD | RANGER RAPTOR | Performance | 86,500 | NAFTA | Tape Ruvicha |
-| RAM | 1500 | Rebel | 89,990 | NAFTA | Grupo Garden |
-| RAM | 1500 | RHO | 153,990 | NAFTA | Grupo Garden |
+| RAM | 1500 | RHO | 94,990 | NAFTA | Grupo Garden |
 
 ### D-SEDAN (1 versiones)
 
@@ -1248,7 +1285,7 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 |---|---|---|--:|---|---|
 | BMW | M340I | xDrive (2026) | 88,500 | NAFTA | Perfecta |
 
-### D-SUV (56 versiones)
+### D-SUV (57 versiones)
 
 | Marca | Modelo | Versión | Precio | Combustible | Casa |
 |---|---|---|--:|---|---|
@@ -1263,18 +1300,19 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | **SOUEAST** | S09 | 2.0T-8AT | 32,990 | NAFTA | Santa Rosa |
 | GAC | ALL NEW GS8 | GL 2WD | 34,990 | NAFTA | De la Sobera |
 | MG | RX9 | LUX 4x4 | 34,990 | NAFTA | Condor |
-| ICAUR | V27 REEV | Comfort | 34,990 | REEV | Grupo Garden |
+| JEEP | COMMANDER | LONGITUDE 1.3L Turbo Flex FWD | 35,990 | FLEX | Grupo Garden |
 | CHERY | T8 PRO PHEV | PHEV Híbrido 1.5T G | 35,990 | PHEV | Grupo Garden |
+| ICAUR | V27 REEV | Comfort | 35,990 | REEV | Grupo Garden |
 | GAC | ALL NEW GS8 | GT 2WD | 36,990 | NAFTA | De la Sobera |
 | **LEAPMOTOR** | C16 | EV | 36,990 | EV | Santa Rosa |
 | **RENAULT** | KOLEOS | Full Hybrid E-Tech esprit Alpine | 36,990 | HEV | Santa Rosa |
 | GAC | S7 | MAX 2WD | 36,990 | PHEV | De la Sobera |
 | CHANGAN | UNI-K | ELITE | 37,900 | NAFTA | Gorostiaga |
-| JEEP | COMMANDER | Limited 1.3L Turbo Flex FWD | 37,990 | FLEX | Grupo Garden |
-| KIA | SORENTO | EX AT Semifull | 40,990 | HEV | Grupo Garden |
-| ICAUR | V27 REEV | Luxury | 40,990 | REEV | Grupo Garden |
+| JEEP | COMMANDER | Overland 1.3L Turbo Flex FWD | 41,990 | FLEX | Grupo Garden |
 | GAC | S7 | ULTRA AWD | 41,990 | PHEV | De la Sobera |
 | HYUNDAI | SANTA FE | Naftera 2.5 GDI 4x2 | 41,990 | NAFTA | Automotor |
+| KIA | SORENTO | EX AT Semifull | 42,990 | HEV | Grupo Garden |
+| ICAUR | V27 REEV | Luxury | 42,990 | REEV | Grupo Garden |
 | GAC | ALL NEW GS8 | GT 4WD | 43,990 | NAFTA | De la Sobera |
 | **RENAULT** | FILANTE | FULL HYBRID E-TECH esprit Alpine | 44,990 | HEV | Santa Rosa |
 | HYUNDAI | SANTA FE | Naftera 2.5 GDI 4X4 HTRAC | 44,990 | NAFTA | Automotor |
@@ -1294,10 +1332,10 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | AVATR | 07 RWD | REEV-Lv1 RWD | 51,990 | REEV | Gorostiaga |
 | TOYOTA | FORTUNER | SR 4X2 AUT (2027) | 52,700 | DIÉSEL | Toyotoshi |
 | BYD | SEALION 7 | EV Full | 52,900 | EV | Diesa |
-| KIA | SORENTO | EX Limited | 54,990 | HEV | Grupo Garden |
 | SSANGYONG KGM | REXTON | LIMITED 2WD | 55,200 | DIESEL | Automotor |
 | AVATR | 07 AWD | REEV-LV2 AWD | 55,990 | REEV | GOROSTIAGA |
 | **MITSUBISHI** | MONTERO SPORT | GLS 4WD | 55,990 | DIESEL | Santa Rosa |
+| KIA | SORENTO | EX Limited | 55,990 | HEV | Grupo Garden |
 | SSANGYONG KGM | REXTON | LIMITED 4WD | 56,900 | DIESEL | Automotor |
 | NISSAN | X-TERRA | Premium 4WD | 56,990 | DIESEL | Grupo Garden |
 | **MITSUBISHI** | MONTERO SPORT | GLS 4WD SAM | 57,500 | DIESEL | Santa Rosa |
@@ -1352,19 +1390,19 @@ Ordenado por precio. Nuestras marcas en **negrita**.
 | GAC | GS8 | GT 2.0 TB 4WD AT | 46,990 | GASOLINA | De La Sobera |
 | GAC | GS8 | GT 2.0 TB 4WD AT HEV | 48,990 | HÍBRIDO | De La Sobera |
 | GAC | GS8 | HEV GX 2.0 TM+GMC2.0 | 48,990 | HEV | De la Sobera |
-| MAZDA | CX-90 | CORE | 49,990 | MHEV | Grupo Garden |
 | **GWM** | TANK 500 | HEV | 49,990 | HEV | Santa Rosa |
 | LYNK & CO | 09 | PRO | 51,490 | MHEV | Automotor |
 | BYD | ATTO 8 | DM-i | 51,900 | PHEV | Diesa |
 | BYD | TI7 | GS | 51,900 | PHEV | Diesa |
-| NISSAN | PATHFINDER | Limited 2WD | 56,990 | NAFTA | Grupo Garden |
 | XPENG | G9 | AWD | 57,990 | EV | Santa Rosa |
+| NISSAN | PATHFINDER | Limited 2WD | 58,990 | NAFTA | Grupo Garden |
 | LYNK & CO | 09 | HALO | 59,990 | MHEV | Automotor |
 | **JETOUR** | G700 | Luxury | 60,990 | PHEV | Santa Rosa |
-| NISSAN | PATHFINDER | Platinum 4WD | 61,990 | NAFTA | Grupo Garden |
 | HYUNDAI | PALISADE | Limited (8 pasajeros) | 62,990 | HEV | Automotor |
 | LYNK & CO | 09 | ULTRA | 64,990 | MHEV | Automotor |
+| NISSAN | PATHFINDER | Platinum 4WD | 65,990 | NAFTA | Grupo Garden |
 | AVATR | 11 | AWD 116.79 kWh | 66,990 | EV | Gorostiaga |
+| MAZDA | CX-90 | CORE | 67,990 | MHEV | Grupo Garden |
 | HYUNDAI | PALISADE | Calligraphy (8 pasajeros) | 67,990 | HEV | Automotor |
 | HYUNDAI | PALISADE | Calligraphy (7 pasajeros) | 68,990 | HEV | Automotor |
 | BYD | TANG | EV600 GS (2024) | 69,900 | EV | Diesa |

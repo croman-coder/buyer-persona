@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded
+firma: 059da136dbf487af96e836ebb9e751b446402f1865b6089b797505d77749ae92
 git_rama: null
 git_remoto: null
 git_sin_subir: null
@@ -13,7 +13,7 @@ ruta: /home/croman/Escritorio/MINUTAS
 slug: minutas
 stack: []
 tipo: cajon
-ultima_actividad: '2026-11-24'
+ultima_actividad: '2026-11-25'
 ---
 
 <!-- hermes:inicio -->
@@ -22,7 +22,7 @@ ultima_actividad: '2026-11-24'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-24 |
+| Última actividad | 2026-11-25 |
 | Stack | — |
 | Rama | — |
 | Último commit | — |

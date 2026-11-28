@@ -7,7 +7,7 @@ gender: Masculino
 locations:
 - Asunción
 - San Lorenzo
-created: '2026-11-26'
+created: '2026-11-28'
 tags:
 - buyer-persona
 - marketing
@@ -19,7 +19,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este público, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-30 → 2026-11-28 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -27,17 +27,17 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (23.6% de los contactos) · perfil de la marca
-- **Género predominante:** Masculino (77.8%)
+- **Edad:** 35-44 (23.3% de los contactos) · perfil de la marca
+- **Género predominante:** Masculino (77.7%)
 - **Ubicación:** Asunción, San Lorenzo
-- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-30 → 2026-11-28 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Marca → `Leapmotor`
 - **Ticket promedio (ERP, facturado):** USD 27,067
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 43,1 % de los clics pero, viendo el mismo anuncio, contactan 0,87× lo que ellos (menos en 5 de 6 conjuntos): **ella investiga y él da el paso**.
+- **Meta:** ellas son el 43,7 % de los clics pero, viendo el mismo anuncio, contactan 0,87× lo que ellos (menos en 5 de 6 conjuntos): **ella investiga y él da el paso**.
 - **Para Meta Ads:** Una pieza para quien acompaña la decisión.
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — Leapmotor]]
@@ -49,8 +49,8 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción, San Lorenzo
-- **Fuente edad/género:** audiencia de Meta de la marca **Leapmotor** (3,256 contactos), ponderado por contactos (formularios y chats) — Masculino 77.8%
-- **Distribución de edad (Meta):** 35-44: 23.6%, 45-54: 22.1%, 65+: 20.7%, 55-64: 17.8%, 25-34: 13.7%, 18-24: 2.1%
+- **Fuente edad/género:** audiencia de Meta de la marca **Leapmotor** (3,262 contactos), ponderado por contactos (formularios y chats) — Masculino 77.7%
+- **Distribución de edad (Meta):** 35-44: 23.3%, 45-54: 22.1%, 65+: 21.0%, 55-64: 17.9%, 25-34: 13.5%, 18-24: 2.2%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🧾 Quién compró de verdad (Bitrix: ganados + Facturación)
@@ -66,25 +66,25 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 
 _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dónde sale: las respuestas de los formularios de Meta y la demografía de quienes contactan por los anuncios._
 
-**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 1,421 leads):
+**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 1,432 leads):
 
-- **Asunción** 287 (20 %)
+- **Asunción** 282 (20 %)
 - **San Lorenzo** 66 (5 %)
-- **Luque** 65 (5 %)
-- **Lambaré** 53 (4 %)
-- **Capiatá** 34 (2 %)
+- **Luque** 64 (4 %)
+- **Lambaré** 52 (4 %)
+- **Capiatá** 33 (2 %)
 - **Villa Elisa** 26 (2 %)
 
 **Quién es, por modelo** (edad y género de quienes contactan por sus anuncios):
 
 | Modelo | Leads que lo piden | Edad | Género | Perfil |
 |---|---|---|---|---|
-| Leapmotor C10 | 48 (3 %) | 65+ | Masculino 74 % | propio |
-| Leapmotor T03 | 47 (3 %) | 45-54 | Masculino 88 % | propio |
+| Leapmotor C10 | 47 (3 %) | 65+ | Masculino 74 % | propio |
+| Leapmotor T03 | 45 (3 %) | 45-54 | Masculino 88 % | propio |
 | Leapmotor C16 | 0 (0 %) | 35-44 | Masculino 78 % | perfil de la marca |
 | Leapmotor C11 | 0 (0 %) | 35-44 | Masculino 78 % | perfil de la marca |
 
-**Qué les habla** (los temas de los anuncios que ven y con los que interactúan; son lo que les decimos, no lo que les gusta): autos eléctricos y ahorro de combustible (63 %), tecnología y conectividad (63 %), diseño y estatus (34 %), probar antes de comprar (test drive) (22 %).
+**Qué les habla** (los temas de los anuncios que ven y con los que interactúan; son lo que les decimos, no lo que les gusta): autos eléctricos y ahorro de combustible (64 %), tecnología y conectividad (64 %), diseño y estatus (35 %), probar antes de comprar (test drive) (22 %).
 
 **Qué les gusta (deporte, música, comunidad): hoy no se mide.** Meta dejó de entregar los intereses declarados de una audiencia en 2021, el ERP no los registra y los formularios no los preguntan. Para tenerlo hace falta **preguntarlo**: una pregunta de opciones en un formulario nuevo de los anuncios (se coordina con la agencia de la marca y se crea en pausa) o en una encuesta a clientes. Mientras tanto, conviene cruzar la agenda de eventos de la marca con las ciudades de arriba.
 
@@ -92,13 +92,13 @@ _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dó
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (230 anuncios reales leídos):
-- Autos eléctricos y ahorro de combustible · 63.3% de los anuncios
-- Tecnología y conectividad · 63.3% de los anuncios
-- Diseño y estatus · 34.5% de los anuncios
-- Probar antes de comprar (test drive) · 22.3% de los anuncios
-- Financiación en cuotas · 17.9% de los anuncios
-- Garantía y respaldo posventa · 13.5% de los anuncios
+**Intereses observados** (231 anuncios reales leídos):
+- Autos eléctricos y ahorro de combustible · 63.5% de los anuncios
+- Tecnología y conectividad · 63.5% de los anuncios
+- Diseño y estatus · 34.8% de los anuncios
+- Probar antes de comprar (test drive) · 22.2% de los anuncios
+- Financiación en cuotas · 17.8% de los anuncios
+- Garantía y respaldo posventa · 13.9% de los anuncios
 
 _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, para no tener el mismo número dos veces._
 
@@ -109,7 +109,7 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C (medio)
 - **Señales que se usaron:**
   - ticket promedio USD 27,067 (gama media)
-  - 9.0% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 8.7% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción, San Lorenzo
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -174,8 +174,8 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Mensaje clave:** Enfoca la comunicación en 'Leapmotor'.
 > **Canales:** Prioriza Showroom.
 > **Formato:** En formularios, la imagen (gráfica) y el video no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto. Detalle: [[🎬 Materiales que funcionan — Leapmotor]].
-> **Públicos hoy:** 95.0% de los adsets activos van a público frío; 2 de 40 adsets usan base propia (2 lookalike).
-> **Inversión actual:** USD 2,902 en la ventana (~USD 967/mes), 1,421 leads → costo por lead USD 2.04.
+> **Públicos hoy:** 95.1% de los adsets activos van a público frío; 2 de 41 adsets usan base propia (2 lookalike).
+> **Inversión actual:** USD 2,935 en la ventana (~USD 978/mes), 1,432 leads → costo por lead USD 2.05.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -190,17 +190,17 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Leapmotor (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 1,421
-> **Modelos más pedidos (toda la marca):** C10 Reev (48), T03 (47)
-> **Ciudad:** Asunción (287), San Lorenzo (66), Luque (65)
+> **Total de leads de la marca en la ventana:** 1,432
+> **Modelos más pedidos (toda la marca):** C10 Reev (47), T03 (45)
+> **Ciudad:** Asunción (282), San Lorenzo (66), Luque (64)
 > **Interés de compra:** soy Paraguaya 78año soy sincera (1), Quilmes (1)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Leapmotor (90 días)
 
-> **Leads:** 1,820 → **convertidos:** 19 (1.0%)
-> **Por canal:** Meta madre 1,512, Meta asesores 295, Otros canales 13
-> **Deals:** 39 — ganados 0, perdidos 11, en proceso 28 (win rate 0.0%)
+> **Leads:** 1,840 → **convertidos:** 20 (1.1%)
+> **Por canal:** Meta madre 1,511, Meta asesores 316, Otros canales 13
+> **Deals:** 40 — ganados 0, perdidos 13, en proceso 27 (win rate 0.0%)
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 
 
@@ -222,7 +222,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-26 06:48*
+*Generado el 2026-11-28 06:41*
 
 ## 🔗 Contenido Relacionado
 

@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: a932ba8d0d3c8f9586873d3329d11034848f620db57cd97c5daa813e5aa670fa
+estado: dormido
+firma: d45ef84db1bb2a0ba5d2f7967c9d41a4d06be6f49406d62c21dc80ab032e130f
 git_rama: main
 git_remoto: https://github.com/croman-coder/jmev-paraguay.git
 git_sin_subir: 0
@@ -25,7 +25,7 @@ ultima_actividad: '2026-10-27'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-27 |
 | Stack | git, node |
 | Rama | main |

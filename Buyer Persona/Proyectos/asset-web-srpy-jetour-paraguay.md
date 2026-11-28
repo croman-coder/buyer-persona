@@ -1,6 +1,6 @@
 ---
-estado: activo
-firma: 6de571310121de08632f0688b9c64ca17804ada0dd45ac578ae5bd0e3d1ae13e
+estado: dormido
+firma: 906352f4d93c97eaa3f5ddefd441e9839a9a1011a27e6dbd03bf68a549e88e6b
 git_rama: main
 git_remoto: https://github.com/croman-coder/jetour-paraguay.git
 git_sin_subir: 0
@@ -25,7 +25,7 @@ ultima_actividad: '2026-10-27'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-27 |
 | Stack | git, node |
 | Rama | main |

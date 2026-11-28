@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 47aed45c3f9cf127b9f765617ebf12243e17c0c8ced5f6469185d23d2f412387
+firma: 4e8c34df24c41bea69a5ef9697735c056a7671c6297bf0ad8a4b792066bfbe3f
 git_rama: main
 git_remoto: https://github.com/croman-coder/tasacion-renew.git
 git_sin_subir: 10

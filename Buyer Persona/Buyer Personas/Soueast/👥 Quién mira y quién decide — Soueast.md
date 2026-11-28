@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: Soueast
-periodo_meta: 2026-08-28 a 2026-11-26
-created: 2026-11-26
+periodo_meta: 2026-08-30 a 2026-11-28
+created: 2026-11-28
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,11 +12,11 @@ tags:
 # 👥 Quién mira y quién decide — Soueast
 
 > [!summary] En una línea
-> En Meta, ellas son el 23,3 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,29×). El 18,6 % de las compras a cliente final las factura una empresa. En el 0,1 % de los chats el cliente nombra a otra persona.
+> En Meta, ellas son el 23,4 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,28×). El 18,6 % de las compras a cliente final las factura una empresa. En el 0,1 % de los chats el cliente nombra a otra persona.
 
 > [!tip] 🎯 Qué hacer en Meta Ads
-> 1. **Una pieza para quien acompaña la decisión** — «Espacio para todos». Detalle en la sección 5.
-> 2. **Una pieza que les hable a ellas, que son las que avanzan** — «Espacio para todos». Detalle en la sección 5.
+> 1. **Una pieza para quien acompaña la decisión** — «Respaldo para manejar tranquilos». Detalle en la sección 5.
+> 2. **Una pieza que les hable a ellas, que son las que avanzan** — «Respaldo para manejar tranquilos». Detalle en la sección 5.
 > 3. **Una pieza para quien compra a nombre de su empresa** — «Para tu empresa». Detalle en la sección 5.
 
 > [!question]- Cómo leer esta nota (abrir)
@@ -29,23 +29,23 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-30** al **2026-11-28**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **Soueast** | 23,3 % | 24,4 % | **1,29×** | 29 (ellas menos en 8) | Las que miran, contactan más que ellos |
-| [[Soueast S06|Soueast S06]] | 18,7 % | 20,6 % | 1,24× | 9 (ellas menos en 4) | Las que miran, contactan más que ellos |
-| [[Soueast S07|Soueast S07]] | 23,0 % | 25,1 % | 1,14× | 10 (ellas menos en 3) | Las que miran, contactan más que ellos |
-| [[Soueast S08|Soueast S08]] | 26,1 % | 31,4 % | 1,28× | 7 (ellas menos en 2) | Las que miran, contactan más que ellos |
-| [[Soueast S09|Soueast S09]] | 21,8 % | 25,5 % | 1,23× | 3 (ellas menos en 1) | Las que miran, contactan más que ellos |
+| **Soueast** | 23,4 % | 24,3 % | **1,28×** | 30 (ellas menos en 9) | Las que miran, contactan más que ellos |
+| [[Soueast S06|Soueast S06]] | 18,7 % | 20,5 % | 1,25× | 9 (ellas menos en 4) | Las que miran, contactan más que ellos |
+| [[Soueast S07|Soueast S07]] | 23,0 % | 25,2 % | 1,15× | 10 (ellas menos en 3) | Las que miran, contactan más que ellos |
+| [[Soueast S08|Soueast S08]] | 25,9 % | 30,8 % | 1,26× | 7 (ellas menos en 2) | Las que miran, contactan más que ellos |
+| [[Soueast S09|Soueast S09]] | 22,2 % | 26,0 % | 1,23× | 3 (ellas menos en 1) | Las que miran, contactan más que ellos |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 16,1 % | 14,7 % | 18,4 % | 18,1 % | 18,6 % | 13,0 % |
+| 15,7 % | 14,4 % | 18,1 % | 17,9 % | 18,1 % | 12,5 % |
 
-Los mayores de 55 contactan parecido al resto con el mismo anuncio (1,06×).
+Los mayores de 55 contactan parecido al resto con el mismo anuncio (1,04×).
 
 ## 2. ¿Qué le interesa a cada uno?
 
@@ -55,16 +55,16 @@ Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema su
 
 | Modelo | Tema del anuncio | Mujeres en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Soueast S07 | Familia y espacio | 27,6 % | +5,1 | 2.276 (6) |
-| Soueast S07 | Garantía y respaldo posventa | 27,5 % | +5,0 | 3.246 (15) |
+| Soueast S07 | Garantía y respaldo posventa | 27,4 % | +4,9 | 3.354 (15) |
+| Soueast S07 | Familia y espacio | 27,5 % | +4,9 | 2.367 (6) |
 
 **Lo que más atrae a los mayores de 55:**
 
 | Modelo | Tema del anuncio | 55+ en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Soueast S07 | Tecnología y conectividad | 26,9 % | +9,3 | 3.657 (16) |
+| Soueast S07 | Tecnología y conectividad | 26,9 % | +9,4 | 3.643 (16) |
 
-**Lo que menos las atrae** (evitarlo en la pieza para ellas): Soueast S07: tecnología y conectividad (-5,3).
+**Lo que menos las atrae** (evitarlo en la pieza para ellas): Soueast S07: tecnología y conectividad (-5,2).
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -93,14 +93,14 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ### 5.1 Una pieza para quien acompaña la decisión
 
-**Por qué:** El tema **familia y espacio** es el que más las atrae: en Soueast S07 suma 5 puntos de mujeres sobre el promedio del modelo (hasta 27,6 %).
+**Por qué:** El tema **garantía y respaldo posventa** es el que más las atrae: en Soueast S07 suma 5 puntos de mujeres sobre el promedio del modelo (hasta 27,4 %).
 
 **Modelos donde más pesa:** Soueast S07
 
 **La pieza (texto base, ajustar al tono de la marca):**
 
-> **Espacio para todos**
-> Traé a tu familia a conocerla: espacio, comodidad y lugar para todo lo del día a día.
+> **Respaldo para manejar tranquilos**
+> Garantía y servicio Santa Rosa: la tranquilidad también se prueba.
 
 **Dónde ponerla:** Como un anuncio más dentro del conjunto que ya funciona, con el mismo formulario o WhatsApp. Sin cortar por género ni por edad: con Advantage+ Meta se la muestra a quien responde. No usar la edad sugerida: en Renew dejó sin entrega a las campañas (23-09-2026).
 
@@ -108,14 +108,14 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ### 5.2 Una pieza que les hable a ellas, que son las que avanzan
 
-**Por qué:** Ellas son solo el 23,3 % de los clics, pero las que hacen clic contactan 1,29× lo que ellos con el mismo anuncio: cuando la pieza les llega, avanzan. Más fuerte en Soueast S08 (1,28×), Soueast S06 (1,24×), Soueast S09 (1,23×).
+**Por qué:** Ellas son solo el 23,4 % de los clics, pero las que hacen clic contactan 1,28× lo que ellos con el mismo anuncio: cuando la pieza les llega, avanzan. Más fuerte en Soueast S08 (1,26×), Soueast S06 (1,25×), Soueast S09 (1,23×).
 
 **Modelos donde más pesa:** Soueast S08, Soueast S06, Soueast S09
 
 **La pieza (texto base, ajustar al tono de la marca):**
 
-> **Espacio para todos**
-> Traé a tu familia a conocerla: espacio, comodidad y lugar para todo lo del día a día.
+> **Respaldo para manejar tranquilos**
+> Garantía y servicio Santa Rosa: la tranquilidad también se prueba.
 
 **Dónde ponerla:** Como un anuncio más en el conjunto del modelo, con el mismo formulario o WhatsApp. Sin cortar por género: si la pieza les habla, Meta se la muestra más a ellas solo.
 
@@ -149,9 +149,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-30 a 2026-11-28, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: ventas a cliente final, 2025-09-11 a 2026-09-11.
 - Chats: Messenger e Instagram, lectura semanal (2026-11-23).
-- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Generado el 2026-11-28 06:41 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[Soueast|Volver a Soueast]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

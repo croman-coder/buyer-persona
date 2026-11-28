@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: a2a4d49111e6b776bae3059acf804363bb1de0d55c72e249fc67427929688232
+firma: 7755b6ecba4713a278dc2d71a8ccab97a0b6bad71b1bc00a0bb69121978884ab
 git_rama: main
 git_remoto: https://github.com/croman-coder/controlador-de-tv.git
 git_sin_subir: 0

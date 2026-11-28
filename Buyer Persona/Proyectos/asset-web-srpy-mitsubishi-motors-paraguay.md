@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 39f53f8c6e57e9e6d69e8ffa082831ff6f81e0e499b9ea86dbb762fb5fe81fb7
+firma: ca28e766eab3d564564c2e80d51fff79d560ecb9bd5852038671751ff9fa7a6c
 git_rama: main
 git_remoto: https://github.com/croman-coder/mitsubishiweb.git
 git_sin_subir: 2

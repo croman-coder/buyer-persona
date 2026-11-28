@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 4f142a37fd38591e3ccae733797ea9b8025641bd5dca9fa0528e8f145dd5bcd1
+firma: b0ac82312e21c447847078533ca8d87be2d548e583216598c50edb1d4f7b346e
 git_rama: feat/loop-ofertas-subastas-plan-a
 git_remoto: git@github-croman:croman-coder/RenewSubastas.git
 git_sin_subir: 0

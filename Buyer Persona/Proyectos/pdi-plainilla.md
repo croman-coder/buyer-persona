@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 04bb0279f5cb6715efcf74a72c2a7516303b1e1f285779dd09f6add661c5f35d
+firma: 8796b6fbfd95e9beda7839377122726c9b66b0f5f21ca98f5f8e6dfb0705ddbc
 git_rama: main
 git_remoto: https://github.com/croman-coder/pdi-seguimiento-preentrega.git
 git_sin_subir: 1
@@ -17,7 +17,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-11-25'
+ultima_actividad: '2026-11-27'
 ---
 
 <!-- hermes:inicio -->
@@ -26,7 +26,7 @@ ultima_actividad: '2026-11-25'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-25 |
+| Última actividad | 2026-11-27 |
 | Stack | git, node |
 | Rama | main |
 | Último commit | 2026-11-19 4736250 feat(reportes): Solicitudes muestra marca y modelo en columnas separadas |

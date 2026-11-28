@@ -14,15 +14,15 @@ tags: [marketing, meta-ads]
 - **Edad:** 35-44
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Autos eléctricos y ahorro de combustible, Garantía y respaldo posventa, Probar antes de comprar (test drive), Diseño y estatus, Financiación en cuotas
+- **Temas que atraen** (para el creativo, no para segmentar): Autos eléctricos y ahorro de combustible, Garantía y respaldo posventa, Diseño y estatus, Probar antes de comprar (test drive), Financiación en cuotas
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
-**Opción 1** · 240 caracteres
+**Opción 1** · 223 caracteres
 ```
 🚗 Gama JMEV
 ✅ Consumo y autonomía: te pasamos los datos reales de cada versión.
 ✅ Posventa oficial: service y repuestos originales de la marca.
-✅ Test drive sin compromiso, el día y horario que elijas.
+✅ Un diseño que se nota en cada detalle.
 
 Vení a conocer los modelos al salón 👇
 ```

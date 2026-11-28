@@ -7,7 +7,7 @@ gender: Masculino
 locations:
 - Asunción
 - Ciudad del Este
-created: '2026-11-26'
+created: '2026-11-28'
 tags:
 - buyer-persona
 - marketing
@@ -19,7 +19,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este público, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-30 → 2026-11-28 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -27,17 +27,17 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (31.1% de los contactos) · perfil de la marca
-- **Género predominante:** Masculino (81.9%)
+- **Edad:** 35-44 (31.5% de los contactos) · perfil de la marca
+- **Género predominante:** Masculino (82.0%)
 - **Ubicación:** Asunción, Ciudad del Este
-- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-30 → 2026-11-28 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Marca → `Renew`
 - **Ticket promedio (ERP, facturado):** USD 13,185
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 16,7 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,12×).
+- **Meta:** ellas son el 16,6 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,13×).
 - **Quién paga (ERP, 12 meses):** el 11,1 % de las compras a cliente final las factura una empresa.
 - **Para Meta Ads:** Una pieza que les hable a ellas, que son las que avanzan.
 
@@ -50,30 +50,30 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción, Ciudad del Este
-- **Fuente edad/género:** audiencia de Meta de la marca **Renew** (5,462 contactos), ponderado por contactos (formularios y chats) — Masculino 81.9%
-- **Distribución de edad (Meta):** 35-44: 31.1%, 25-34: 27.1%, 45-54: 20.6%, 55-64: 10.0%, 18-24: 6.8%, 65+: 4.3%
+- **Fuente edad/género:** audiencia de Meta de la marca **Renew** (5,481 contactos), ponderado por contactos (formularios y chats) — Masculino 82.0%
+- **Distribución de edad (Meta):** 35-44: 31.5%, 25-34: 26.9%, 45-54: 20.6%, 55-64: 10.0%, 18-24: 6.7%, 65+: 4.3%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🧾 Quién compró de verdad (Bitrix: ganados + Facturación)
 
-- **71 negocios** de la marca: 57 ganados y 14 en Facturación (ya son ventas que se van a cerrar).
-- **7 vinieron de un lead de Meta** (cruce seguro por teléfono o mail).
-- **Plataforma del lead:** Facebook 4 · Instagram 3 · **Cuenta:** Cuenta madre 7.
-- **Del lead a la venta:** mediana de 41 días; el 75 % compra antes de los 60.
-- Todavía son pocos para un perfil propio de compra (7 de 15). En todas las marcas, la edad estimada de quien compra es 35-44: 32 % · 25-34: 26 % · 45-54: 21 % · 65+: 9 % · **Género:** Masculino 76 % · Femenino 24 %.
+- **72 negocios** de la marca: 57 ganados y 15 en Facturación (ya son ventas que se van a cerrar).
+- **8 vinieron de un lead de Meta** (cruce seguro por teléfono o mail).
+- **Plataforma del lead:** Instagram 4 · Facebook 4 · **Cuenta:** Cuenta madre 7 · Cuentas de asesores 1.
+- **Del lead a la venta:** mediana de 36 días; el 75 % compra antes de los 60.
+- Todavía son pocos para un perfil propio de compra (8 de 15). En todas las marcas, la edad estimada de quien compra es 35-44: 32 % · 25-34: 26 % · 45-54: 21 % · 65+: 9 % · **Género:** Masculino 76 % · Femenino 24 %.
 - _La edad y el género se estiman con quienes contactaron por el anuncio de cada comprador. Detalle de todas las marcas: [[🧾 Compradores reales (Bitrix)]]._
 
 ## 🎯 Intereses y Comportamientos
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (669 anuncios reales leídos):
-- Financiación en cuotas · 78.2% de los anuncios
-- Garantía y respaldo posventa · 21.2% de los anuncios
-- Probar antes de comprar (test drive) · 18.1% de los anuncios
-- Familia y espacio · 14.3% de los anuncios
-- Ofertas y promociones · 10.2% de los anuncios
-- Diseño y estatus · 8.4% de los anuncios
+**Intereses observados** (675 anuncios reales leídos):
+- Financiación en cuotas · 78.4% de los anuncios
+- Garantía y respaldo posventa · 21.9% de los anuncios
+- Probar antes de comprar (test drive) · 17.9% de los anuncios
+- Familia y espacio · 14.2% de los anuncios
+- Ofertas y promociones · 11.0% de los anuncios
+- Diseño y estatus · 8.3% de los anuncios
 
 _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, para no tener el mismo número dos veces._
 
@@ -125,7 +125,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!warning] 🔴 Dolores y Frustraciones
 
-> _De dónde sale: del texto de 669 anuncios reales de esta marca. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
+> _De dónde sale: del texto de 675 anuncios reales de esta marca. Son los temas con los que la pauta ya le habla y a los que responde; no son encuestas._
 >
 > - Compara el valor de la cuota mensual, no solo el precio de lista
 > - Necesita espacio y capacidad suficiente para uso familiar
@@ -153,9 +153,9 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > **Mensaje clave:** Enfoca la comunicación en 'Renew'.
 > **Canales:** Prioriza Showroom.
-> **Formato:** En whatsapp y mensajes casi todo fue imagen (gráfica): para saber si otro formato rinde más, sumar uno distinto en el mismo conjunto. Detalle: [[🎬 Materiales que funcionan — Renew]].
-> **Públicos hoy:** 98.7% de los adsets activos van a público frío; 1 de 75 adsets usan base propia (1 lookalike).
-> **Inversión actual:** USD 3,953 en la ventana (~USD 1,318/mes), 5,106 conversaciones de WhatsApp → costo por conversación USD 0.77.
+> **Formato:** En whatsapp y mensajes, la imagen (gráfica) y el video no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto. Detalle: [[🎬 Materiales que funcionan — Renew]].
+> **Públicos hoy:** 98.7% de los adsets activos van a público frío; 1 de 76 adsets usan base propia (1 lookalike).
+> **Inversión actual:** USD 3,980 en la ventana (~USD 1,327/mes), 5,124 conversaciones de WhatsApp → costo por conversación USD 0.78.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -192,10 +192,10 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Renew (90 días)
 
-> **Leads:** 2,848 → **convertidos:** 4 (0.1%)
-> **Por canal:** Meta madre 2,444, Meta asesores 368, Otros canales 36
-> **Deals:** 123 — ganados 53, perdidos 2, en proceso 68 (win rate 96.4%)
-> **Monto ganado:** USD 919,949 · ticket promedio USD 17,358
+> **Leads:** 2,933 → **convertidos:** 4 (0.1%)
+> **Por canal:** Meta madre 2,525, Meta asesores 368, Otros canales 40
+> **Deals:** 119 — ganados 45, perdidos 2, en proceso 72 (win rate 95.7%)
+> **Monto ganado:** USD 802,949 · ticket promedio USD 17,843
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 
 
@@ -217,7 +217,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-26 06:48*
+*Generado el 2026-11-28 06:41*
 
 ## 🔗 Contenido Relacionado
 

@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: XPeng
-periodo_meta: 2026-08-28 a 2026-11-26
-created: 2026-11-26
+periodo_meta: 2026-08-30 a 2026-11-28
+created: 2026-11-28
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,10 +12,7 @@ tags:
 # 👥 Quién mira y quién decide — XPeng
 
 > [!summary] En una línea
-> En Meta, ellas son el 50,5 % de los clics; con el mismo anuncio contactan 0,90× lo que ellos, pero con 2 conjuntos todavía es una tendencia. En el 0,0 % de los chats el cliente nombra a otra persona.
-
-> [!tip] 🎯 Qué hacer en Meta Ads
-> 1. **Una pieza para quien acompaña la decisión** — «Vengan a probarla juntos». Detalle en la sección 5.
+> En Meta, ellas son el 50,5 % de los clics y contactan igual que ellos con el mismo anuncio (0,94×). En el 0,0 % de los chats el cliente nombra a otra persona.
 
 > [!question]- Cómo leer esta nota (abrir)
 > - **El Buyer Persona describe a quien compra. Esta nota agrega a los otros papeles**: quien investiga o influye, quien da el paso (deja el contacto) y quien paga.
@@ -27,20 +24,20 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-30** al **2026-11-28**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **XPeng** | 50,5 % | 48,4 % | **0,90×** | 2 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
-| [[XPeng G9|XPeng G9]] | 49,3 % | 45,4 % | 0,85× | 2 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| **XPeng** | 50,5 % | 49,3 % | **0,94×** | 2 (ellas menos en 2) | Sin diferencia: ellas y ellos contactan igual |
+| [[XPeng G9|XPeng G9]] | 49,1 % | 46,6 % | 0,90× | 2 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|
-| 8,1 % | 11,3 % | 7,9 % | 9,1 % | 10,3 % |
+| 8,2 % | 11,5 % | 8,1 % | 8,8 % | 10,3 % |
 
-Los mayores de 55 contactan parecido al resto con el mismo anuncio (1,04×).
+Los mayores de 55 contactan parecido al resto con el mismo anuncio (1,05×).
 
 ## 2. ¿Qué le interesa a cada uno?
 
@@ -60,18 +57,7 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## 5. 🎯 Cómo usarlo en Meta Ads
 
-### 5.1 Una pieza para quien acompaña la decisión
-
-**Por qué:** Ellas son el 50,5 % de los clics, pero con el mismo anuncio contactan 0,90× lo que ellos (menos en 2 de 2 conjuntos): ella investiga y él da el paso.
-
-**La pieza (texto base, ajustar al tono de la marca):**
-
-> **Vengan a probarla juntos**
-> Agendá una prueba de manejo para los dos: manejala, sentila en el día a día y decidan juntos.
-
-**Dónde ponerla:** Como un anuncio más dentro del conjunto que ya funciona, con el mismo formulario o WhatsApp. Sin cortar por género ni por edad: con Advantage+ Meta se la muestra a quien responde. No usar la edad sugerida: en Renew dejó sin entrega a las campañas (23-09-2026).
-
-**Cómo medirla:** Ads Manager → Desglose → Por entrega → Edad y Sexo. Tasa de contacto = resultados ÷ clics en el enlace. Éxito: que la tasa de ellas en la pieza nueva se acerque a la de ellos, sin subir el costo por resultado del conjunto. Mirarlo después de 7 días y con al menos 30 resultados.
+_Sin una señal clara que justifique una pieza distinta: seguir con la pauta actual._
 
 > [!warning] Reglas que no cambian
 > - Por ley, **nunca nombrar marcas ni modelos de la competencia** en los anuncios: solo argumentos propios.
@@ -86,9 +72,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-30 a 2026-11-28, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: sin datos suficientes.
 - Chats: Messenger e Instagram, lectura semanal (2026-11-23).
-- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Generado el 2026-11-28 06:41 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[XPeng|Volver a XPeng]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

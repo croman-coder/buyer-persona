@@ -1,5 +1,5 @@
 ---
-estado: activo
+estado: dormido
 firma: f4592482b818ad0d6417f0ef3cb829c6d04d49ae19e9d927b4b9b12681b07ddb
 git_rama: busquedas-visibles
 git_remoto: git@github-croman:croman-coder/santa-rosa-automotive.git
@@ -25,7 +25,7 @@ ultima_actividad: '2026-10-26'
 
 | Campo | Valor |
 | --- | --- |
-| Estado | activo |
+| Estado | dormido |
 | Última actividad | 2026-10-26 |
 | Stack | git, node, web |
 | Rama | busquedas-visibles |

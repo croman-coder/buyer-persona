@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: d82af4bedc2e346838eb9c5bb6e77413f20db35a38a865d57b89647679a0c1f6
+firma: fa8e3ef7cff0085b4a26d14aa2c1ec90b25cf028dba977c7e998536abf6f1fae
 git_rama: main
 git_remoto: git@github-croman:croman-coder/operaciones-srpy.git
 git_sin_subir: 0

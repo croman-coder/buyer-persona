@@ -6,7 +6,7 @@ age_range: 65+
 gender: Masculino
 locations:
 - Asunción
-created: '2026-11-26'
+created: '2026-11-28'
 tags:
 - buyer-persona
 - marketing
@@ -18,7 +18,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este público, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-30 → 2026-11-28 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -26,17 +26,17 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 65+ (42.2% de los contactos) · perfil de la marca
-- **Género predominante:** Masculino (66.0%)
+- **Edad:** 65+ (42.3% de los contactos) · perfil de la marca
+- **Género predominante:** Masculino (65.4%)
 - **Ubicación:** Asunción
-- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-30 → 2026-11-28 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Marca → `Zeekr`
 - **Ticket promedio (ERP, facturado):** USD 42,999
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 37,9 % de los clics pero, viendo el mismo anuncio, contactan 0,86× lo que ellos (menos en 5 de 5 conjuntos): **ella investiga y él da el paso**.
+- **Meta:** ellas son el 37,9 % de los clics pero, viendo el mismo anuncio, contactan 0,87× lo que ellos (menos en 5 de 5 conjuntos): **ella investiga y él da el paso**.
 - **Para Meta Ads:** Una pieza para quien acompaña la decisión.
 
 → Detalle, cómo leerlo y qué hacer en Meta Ads: [[👥 Quién mira y quién decide — Zeekr]]
@@ -48,8 +48,8 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 65+
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción
-- **Fuente edad/género:** audiencia de Meta de la marca **Zeekr** (2,616 contactos), ponderado por contactos (formularios y chats) — Masculino 66.0%
-- **Distribución de edad (Meta):** 65+: 42.2%, 55-64: 18.5%, 35-44: 15.7%, 45-54: 13.9%, 25-34: 7.7%, 18-24: 2.0%
+- **Fuente edad/género:** audiencia de Meta de la marca **Zeekr** (2,659 contactos), ponderado por contactos (formularios y chats) — Masculino 65.4%
+- **Distribución de edad (Meta):** 65+: 42.3%, 55-64: 18.6%, 35-44: 15.7%, 45-54: 14.0%, 25-34: 7.6%, 18-24: 1.9%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🧾 Quién compró de verdad (Bitrix: ganados + Facturación)
@@ -65,14 +65,14 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 
 _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dónde sale: las respuestas de los formularios de Meta y la demografía de quienes contactan por los anuncios._
 
-**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 1,716 leads):
+**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 1,735 leads):
 
-- **Asunción** 20 (1 %)
-- **San Lorenzo** 7 (0 %)
-- **Ciudad del Este** 4 (0 %)
+- **Asunción** 23 (1 %)
+- **San Lorenzo** 8 (0 %)
+- **Ciudad del Este** 5 (0 %)
 - **Pedro Juan Caballero** 3 (0 %)
+- **Fernando de la Mora** 3 (0 %)
 - **Luque** 2 (0 %)
-- **Amenamen. Acaen. Siudadeleteestoy** 2 (0 %)
 
 **Quién es, por modelo** (edad y género de quienes contactan por sus anuncios):
 
@@ -80,7 +80,7 @@ _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dó
 |---|---|---|---|---|
 | Zeekr X | 0 (0 %) | 65+ | Masculino 66 % | propio |
 | Zeekr 001 | 0 (0 %) | 65+ | Masculino 70 % | propio |
-| Zeekr 7X | 0 (0 %) | 65+ | Masculino 63 % | propio |
+| Zeekr 7X | 0 (0 %) | 65+ | Masculino 62 % | propio |
 
 **Qué les habla** (los temas de los anuncios que ven y con los que interactúan; son lo que les decimos, no lo que les gusta): diseño y estatus (59 %), tecnología y conectividad (50 %), autos eléctricos y ahorro de combustible (46 %), probar antes de comprar (test drive) (33 %).
 
@@ -106,7 +106,7 @@ _Qué es: los temas que aparecen en los anuncios que este público ve y clickea.
 - **Señales que se usaron:**
   - ticket promedio USD 42,999 (gama media-alta)
   - 100% pide financiación en el formulario (1 respuestas)
-  - 14.5% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 14.4% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -171,7 +171,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Canales:** Prioriza Showroom.
 > **Formato:** Para la próxima pauta de formularios: **video de 31 a 60 s**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar la imagen (gráfica) para seguir comparando. Detalle: [[🎬 Materiales que funcionan — Zeekr]].
 > **Públicos hoy:** 82.4% de los adsets activos van a público frío; 3 de 17 adsets usan base propia (3 lookalike).
-> **Inversión actual:** USD 2,659 en la ventana (~USD 886/mes), 1,716 leads → costo por lead USD 1.55.
+> **Inversión actual:** USD 2,671 en la ventana (~USD 890/mes), 1,735 leads → costo por lead USD 1.54.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -185,15 +185,15 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Zeekr (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 1,716
+> **Total de leads de la marca en la ventana:** 1,735
 > **Método de pago preferido:** condiciónes de pago financiado (1)
-> **Ciudad:** Asunción (20), San Lorenzo (7), Ciudad del Este (4)
+> **Ciudad:** Asunción (23), San Lorenzo (8), Ciudad del Este (5)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Zeekr (90 días)
 
-> **Leads:** 1,975 → **convertidos:** 0 (0.0%)
-> **Por canal:** Meta madre 1,804, Meta asesores 148, Otros canales 23
+> **Leads:** 2,008 → **convertidos:** 0 (0.0%)
+> **Por canal:** Meta madre 1,831, Meta asesores 154, Otros canales 23
 > **Deals:** 10 — ganados 0, perdidos 1, en proceso 9 (win rate 0.0%)
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 
@@ -216,7 +216,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-26 06:48*
+*Generado el 2026-11-28 06:41*
 
 ## 🔗 Contenido Relacionado
 

@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 00dd40a49e72abeaf7997e625e4d16de89b5ff69c3d74fffd8c6368eb581c99c
+firma: a71e8df0bd1f956fb3010b12f7c89defb25683e4b9e4d4bb2676c9ed2263c855
 git_rama: main
 git_remoto: https://github.com/croman-coder/cerebro-santarosa.git
 git_sin_subir: 0
@@ -15,7 +15,7 @@ slug: ais-os
 stack:
 - git
 tipo: proyecto
-ultima_actividad: '2026-11-24'
+ultima_actividad: '2026-11-26'
 ---
 
 <!-- hermes:inicio -->
@@ -24,7 +24,7 @@ ultima_actividad: '2026-11-24'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-24 |
+| Última actividad | 2026-11-26 |
 | Stack | git |
 | Rama | main |
 | Último commit | 2026-10-16 1191fc0 Cerebro: la configuración del servidor muestra todo el vault (salvo Seguridad) |

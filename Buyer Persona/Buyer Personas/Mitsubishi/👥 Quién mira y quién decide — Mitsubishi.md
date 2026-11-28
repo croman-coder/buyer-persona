@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: Mitsubishi
-periodo_meta: 2026-08-28 a 2026-11-26
-created: 2026-11-26
+periodo_meta: 2026-08-30 a 2026-11-28
+created: 2026-11-28
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,7 +12,7 @@ tags:
 # 👥 Quién mira y quién decide — Mitsubishi
 
 > [!summary] En una línea
-> En Meta, ellas son el 27,2 % de los clics y contactan igual que ellos con el mismo anuncio (1,00×). En el 35,9 % de los chats el cliente nombra a otra persona.
+> En Meta, ellas son el 27,0 % de los clics y contactan igual que ellos con el mismo anuncio (1,00×). En el 35,9 % de los chats el cliente nombra a otra persona.
 
 > [!tip] 🎯 Qué hacer en Meta Ads
 > 1. **Una pieza para quien acompaña la decisión** — «Números claros para decidir en casa». Detalle en la sección 5.
@@ -28,24 +28,24 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-30** al **2026-11-28**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **Mitsubishi** | 27,2 % | 24,7 % | **1,00×** | 24 (ellas menos en 11) | Sin diferencia: ellas y ellos contactan igual |
-| [[Mitsubishi Montero Sport|Mitsubishi Montero Sport]] | 36,9 % | 30,3 % | 0,89× | 8 (ellas menos en 8) | Ellas miran y el contacto lo deja él |
-| [[Mitsubishi L200|Mitsubishi L200]] | 16,4 % | 19,3 % | 1,12× | 10 (ellas menos en 4) | Las que miran, contactan más que ellos |
-| [[Mitsubishi Destinator|Mitsubishi Destinator]] | 8,5 % | 13,3 % | 1,61× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
-| [[Mitsubishi Eclipse Cross|Mitsubishi Eclipse Cross]] | 43,5 % | 43,3 % | 1,10× | 3 (ellas menos en 0) | Las que miran, contactan más que ellos |
-| [[Mitsubishi Outlander|Mitsubishi Outlander]] | 29,2 % | 18,7 % | 0,88× | 3 (ellas menos en 1) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| **Mitsubishi** | 27,0 % | 24,7 % | **1,00×** | 24 (ellas menos en 11) | Sin diferencia: ellas y ellos contactan igual |
+| [[Mitsubishi Montero Sport|Mitsubishi Montero Sport]] | 36,8 % | 30,2 % | 0,89× | 8 (ellas menos en 7) | Ellas miran y el contacto lo deja él |
+| [[Mitsubishi L200|Mitsubishi L200]] | 16,2 % | 19,4 % | 1,12× | 10 (ellas menos en 4) | Las que miran, contactan más que ellos |
+| [[Mitsubishi Destinator|Mitsubishi Destinator]] | 8,5 % | 12,9 % | 1,60× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
+| [[Mitsubishi Eclipse Cross|Mitsubishi Eclipse Cross]] | 44,1 % | 44,0 % | 1,05× | 3 (ellas menos en 1) | Sin diferencia: ellas y ellos contactan igual |
+| [[Mitsubishi Outlander|Mitsubishi Outlander]] | 29,5 % | 18,7 % | 0,88× | 3 (ellas menos en 1) | Misma tendencia, con pocos conjuntos para confirmarlo |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 5,7 % | 7,0 % | 6,8 % | 7,1 % | 5,3 % | 6,1 % |
+| 5,5 % | 6,8 % | 6,6 % | 6,9 % | 5,1 % | 6,0 % |
 
-Los mayores de 55 contactan parecido al resto con el mismo anuncio (1,04×).
+Los mayores de 55 contactan parecido al resto con el mismo anuncio (1,05×).
 
 ## 2. ¿Qué le interesa a cada uno?
 
@@ -55,19 +55,19 @@ Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema su
 
 | Modelo | Tema del anuncio | Mujeres en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Mitsubishi Outlander | Financiación en cuotas | 27,2 % | +10,2 | 2.805 (6) |
-| Mitsubishi Outlander | Familia y espacio | 27,2 % | +10,2 | 2.805 (6) |
-| Mitsubishi L200 | Seguridad y asistencias a la conducción | 21,6 % | +7,2 | 6.600 (13) |
+| Mitsubishi Outlander | Financiación en cuotas | 27,5 % | +10,3 | 2.843 (6) |
+| Mitsubishi Outlander | Familia y espacio | 27,5 % | +10,3 | 2.843 (6) |
+| Mitsubishi L200 | Seguridad y asistencias a la conducción | 22,4 % | +8,0 | 6.457 (13) |
 
 **Lo que más atrae a los mayores de 55:**
 
 | Modelo | Tema del anuncio | 55+ en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Mitsubishi Outlander | Financiación en cuotas | 49,1 % | +19,1 | 2.805 (6) |
-| Mitsubishi Outlander | Familia y espacio | 49,1 % | +19,1 | 2.805 (6) |
-| Mitsubishi L200 | Seguridad y asistencias a la conducción | 34,3 % | +6,1 | 6.600 (13) |
+| Mitsubishi Outlander | Financiación en cuotas | 49,7 % | +19,3 | 2.843 (6) |
+| Mitsubishi Outlander | Familia y espacio | 49,7 % | +19,3 | 2.843 (6) |
+| Mitsubishi L200 | Seguridad y asistencias a la conducción | 35,6 % | +6,5 | 6.457 (13) |
 
-**Lo que menos las atrae** (evitarlo en la pieza para ellas): Mitsubishi Montero Sport: financiación en cuotas (-24,1); Mitsubishi L200: financiación en cuotas (-7,1).
+**Lo que menos las atrae** (evitarlo en la pieza para ellas): Mitsubishi Montero Sport: financiación en cuotas (-24,0); Mitsubishi L200: financiación en cuotas (-7,0).
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -86,7 +86,7 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ### 5.1 Una pieza para quien acompaña la decisión
 
-**Por qué:** Donde más se nota: Mitsubishi Montero Sport (0,89×). El tema **financiación en cuotas** es el que más las atrae: en Mitsubishi Outlander suma 10 puntos de mujeres sobre el promedio del modelo (hasta 27,2 %).
+**Por qué:** Donde más se nota: Mitsubishi Montero Sport (0,89×). El tema **financiación en cuotas** es el que más las atrae: en Mitsubishi Outlander suma 10 puntos de mujeres sobre el promedio del modelo (hasta 27,5 %).
 
 **Modelos donde más pesa:** Mitsubishi Outlander
 
@@ -125,9 +125,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-30 a 2026-11-28, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: sin datos suficientes.
 - Chats: Messenger e Instagram, lectura semanal (2026-11-23).
-- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Generado el 2026-11-28 06:41 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[Mitsubishi|Volver a Mitsubishi]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

@@ -20,7 +20,7 @@ tags: [marketing, google-ads]
 | 5 | Probalo Antes de Comprar | 24 |
 | 6 | Financiación a tu Medida | 24 |
 | 7 | Espacio para Toda la Familia | 28 |
-| 8 | Diseño que se Nota | 18 |
+| 8 | Usado con Respaldo | 18 |
 | 9 | Hablá con un Asesor | 19 |
 | 10 | Pedí tu Cotización Hoy | 22 |
 

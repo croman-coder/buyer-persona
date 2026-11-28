@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: b42a8646ba3b3960a40e9d945d0c32bea67b5d5b071331263682467f1823a47f
+firma: 8f244e193481b6c2fa87edd4dd2e9ed98aceb405de141f2c31b46eb3d7419ef2
 git_rama: main
 git_remoto: git@github-croman:croman-coder/seleccion-srpy.git
 git_sin_subir: 0
-git_ultimo_commit: '2026-11-24 f17b90f fix(permisos): endurecer login, adjuntos y
-  sesiones'
+git_ultimo_commit: '2026-11-26 880d63a feat(nomina): quien cobra el mínimo hoy cobraba
+  el mínimo de cada mes anterior'
 hijos: []
 nombre: SELECCION SRPY
 resumen: null
@@ -16,7 +16,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-11-24'
+ultima_actividad: '2026-11-26'
 ---
 
 <!-- hermes:inicio -->
@@ -25,10 +25,10 @@ ultima_actividad: '2026-11-24'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-24 |
+| Última actividad | 2026-11-26 |
 | Stack | git, node |
 | Rama | main |
-| Último commit | 2026-11-24 f17b90f fix(permisos): endurecer login, adjuntos y sesiones |
+| Último commit | 2026-11-26 880d63a feat(nomina): quien cobra el mínimo hoy cobraba el mínimo de cada mes anterior |
 | Sin subir | 0 |
 | Ruta | `/home/croman/Escritorio/SELECCION SRPY` |
 <!-- hermes:fin -->

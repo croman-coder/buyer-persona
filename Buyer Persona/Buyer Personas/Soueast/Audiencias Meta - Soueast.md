@@ -9,30 +9,30 @@ _51 públicos únicos encontrados en las cuentas de Soueast. Reusalos para remar
 
 | Audiencia | Tipo | Tamaño aprox. |
 |---|---|---|
-| Público similar (5%) - LEAD FORM | S06 1.6T | Enviado | 90 días | Público similar (Lookalike) | 250,100 |
+| Público similar (5%) - LEAD FORM | S06 1.6T | Enviado | 90 días | Público similar (Lookalike) | 250,500 |
 | Público similar (5%) - RMK WEB | Form CP (90) | Público similar (Lookalike) | 248,800 |
-| Público similar (5%) - LEAD FORM | S09 Naftera | Enviado | 90 días | Público similar (Lookalike) | 248,800 |
-| Público similar (5%) - LEAD FORM | S06 GL PHEV | Enviado | 90 días | Público similar (Lookalike) | 245,300 |
-| Público similar (5%) - LEAD FORM | S08 PHEV | Enviado | 90 días | Público similar (Lookalike) | 244,500 |
-| Público similar (2%) - RMK FB | Seguidores actuales | Público similar (Lookalike) | 95,700 |
-| RMK VIDEOS TODOS | 15S (365) | Interacción (IG/FB/anuncios) | 65,700 |
+| Público similar (5%) - LEAD FORM | S06 GL PHEV | Enviado | 90 días | Público similar (Lookalike) | 246,000 |
+| Público similar (5%) - LEAD FORM | S08 PHEV | Enviado | 90 días | Público similar (Lookalike) | 245,200 |
+| Público similar (5%) - LEAD FORM | S09 Naftera | Enviado | 90 días | Público similar (Lookalike) | 244,400 |
+| Público similar (2%) - RMK FB | Seguidores actuales | Público similar (Lookalike) | 95,300 |
 | TEST | Interacción (IG/FB/anuncios) | 65,600 |
-| Público similar (1%) - RMK IG | General (365) | Público similar (Lookalike) | 51,700 |
+| RMK VIDEOS TODOS | 15S (365) | Interacción (IG/FB/anuncios) | 65,500 |
+| Público similar (1%) - RMK IG | General (365) | Público similar (Lookalike) | 51,800 |
 | Público similar (1%) - RMK IG | Interactuaron (365) | Público similar (Lookalike) | 51,700 |
 | Público similar (1%) - RMK FB | General (365) | Público similar (Lookalike) | 50,600 |
-| RMK IG | General (365) | Interacción Instagram | 49,000 |
-| Público similar (1%) - RMK VIDEOS | 95% (365) | Público similar (Lookalike) | 48,300 |
-| Público similar (1%) - RMK VIDEOS TODOS | 15S (365) | Público similar (Lookalike) | 47,800 |
-| RMK IG | Interactuaron (365) | Interacción Instagram | 40,700 |
+| RMK IG | General (365) | Interacción Instagram | 48,600 |
+| Público similar (1%) - RMK VIDEOS | 95% (365) | Público similar (Lookalike) | 48,200 |
+| Público similar (1%) - RMK VIDEOS TODOS | 15S (365) | Público similar (Lookalike) | 47,900 |
+| RMK IG | Interactuaron (365) | Interacción Instagram | 40,200 |
 | RMK VIDEOS | 95% (365) | Interacción (IG/FB/anuncios) | 29,200 |
 | int ig | Interacción Instagram | 9,200 |
-| RMK FB | General (365) | Interacción (IG/FB/anuncios) | 8,900 |
-| video|25%|90dias | Interacción (IG/FB/anuncios) | 6,100 |
-| int 90 fc | Interacción (IG/FB/anuncios) | 3,500 |
-| RMK WEB | Form CP (90) | Interacción (IG/FB/anuncios) | 2,500 |
+| RMK FB | General (365) | Interacción (IG/FB/anuncios) | 8,800 |
+| video|25%|90dias | Interacción (IG/FB/anuncios) | 5,600 |
+| int 90 fc | Interacción (IG/FB/anuncios) | 3,400 |
+| RMK WEB | Form CP (90) | Interacción (IG/FB/anuncios) | 2,300 |
 | RMK | WEB | 30D | Interacción Instagram | 2,000 |
-| RMK | IG | ENGAGEMENT | 30D | Interacción Instagram | 1,700 |
-| PÚBLICO FORMUARIO | Interacción (IG/FB/anuncios) | 1,600 |
+| PÚBLICO FORMUARIO | Interacción (IG/FB/anuncios) | 1,700 |
+| RMK | IG | ENGAGEMENT | 30D | Interacción Instagram | 1,600 |
 | PUBLICO.csv | Personalizada | 1,100 |
 | PUBLICO WEB P/RMK | Visitantes del sitio | 1,000 |
 | RMK FB | Seguidores actuales | Interacción (IG/FB/anuncios) | 1,000 |

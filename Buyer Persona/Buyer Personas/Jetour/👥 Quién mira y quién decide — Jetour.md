@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: Jetour
-periodo_meta: 2026-08-28 a 2026-11-26
-created: 2026-11-26
+periodo_meta: 2026-08-30 a 2026-11-28
+created: 2026-11-28
 tags:
   - centro-de-compra
   - meta-ads
@@ -30,23 +30,23 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-30** al **2026-11-28**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
 | **Jetour** | 37,7 % | 33,4 % | **1,06×** | 55 (ellas menos en 24) | Sin diferencia: ellas y ellos contactan igual |
 | [[Jetour X50|Jetour X50]] | 31,8 % | 32,5 % | 1,11× | 18 (ellas menos en 7) | Las que miran, contactan más que ellos |
-| [[Jetour T2|Jetour T2]] | 46,0 % | 40,1 % | 1,00× | 8 (ellas menos en 5) | Sin diferencia: ellas y ellos contactan igual |
-| [[Jetour Dashing|Jetour Dashing]] | 30,5 % | 31,1 % | 1,16× | 9 (ellas menos en 3) | Las que miran, contactan más que ellos |
-| [[Jetour T1|Jetour T1]] | 40,9 % | 31,9 % | 0,82× | 13 (ellas menos en 10) | Ellas miran y el contacto lo deja él |
-| [[Jetour X70|Jetour X70]] | 39,3 % | 36,3 % | 1,00× | 7 (ellas menos en 4) | Sin diferencia: ellas y ellos contactan igual |
-| [[Jetour G700|Jetour G700]] | 36,5 % | 43,6 % | 1,31× | 3 (ellas menos en 0) | Las que miran, contactan más que ellos |
+| [[Jetour T2|Jetour T2]] | 45,9 % | 39,9 % | 1,00× | 8 (ellas menos en 5) | Sin diferencia: ellas y ellos contactan igual |
+| [[Jetour Dashing|Jetour Dashing]] | 30,6 % | 31,0 % | 1,15× | 9 (ellas menos en 3) | Las que miran, contactan más que ellos |
+| [[Jetour T1|Jetour T1]] | 40,6 % | 31,6 % | 0,82× | 13 (ellas menos en 10) | Ellas miran y el contacto lo deja él |
+| [[Jetour X70|Jetour X70]] | 39,2 % | 36,6 % | 1,01× | 7 (ellas menos en 4) | Sin diferencia: ellas y ellos contactan igual |
+| [[Jetour G700|Jetour G700]] | 36,2 % | 42,9 % | 1,30× | 3 (ellas menos en 0) | Las que miran, contactan más que ellos |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 19,4 % | 20,2 % | 18,9 % | 18,2 % | 10,3 % | 8,6 % |
+| 19,6 % | 20,1 % | 18,9 % | 18,4 % | 10,3 % | 8,6 % |
 
 Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,81×).
 
@@ -58,32 +58,33 @@ Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema su
 
 | Modelo | Tema del anuncio | Mujeres en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Jetour X70 | Garantía y respaldo posventa | 41,7 % | +8,5 | 7.471 (11) |
-| Jetour T1 | Garantía y respaldo posventa | 44,7 % | +8,3 | 6.017 (8) |
-| Jetour T1 | Probar antes de comprar (test drive) | 43,6 % | +7,2 | 10.929 (15) |
-| Jetour T2 | Probar antes de comprar (test drive) | 49,7 % | +7,0 | 15.711 (22) |
-| Jetour X70 | Diseño y estatus | 40,0 % | +6,7 | 6.395 (10) |
-| Jetour X70 | Probar antes de comprar (test drive) | 39,6 % | +6,3 | 5.885 (11) |
-| Jetour T2 | Garantía y respaldo posventa | 48,7 % | +6,1 | 9.843 (17) |
-| Jetour X70 | Tecnología y conectividad | 39,2 % | +5,9 | 4.687 (8) |
-| Jetour T1 | Diseño y estatus | 40,4 % | +4,0 | 10.777 (21) |
+| Jetour T1 | Garantía y respaldo posventa | 44,6 % | +8,5 | 6.056 (8) |
+| Jetour X70 | Garantía y respaldo posventa | 41,7 % | +8,5 | 7.458 (11) |
+| Jetour T1 | Probar antes de comprar (test drive) | 43,3 % | +7,2 | 10.597 (15) |
+| Jetour T2 | Probar antes de comprar (test drive) | 49,6 % | +7,1 | 15.605 (22) |
+| Jetour X70 | Diseño y estatus | 39,9 % | +6,7 | 6.358 (10) |
+| Jetour X70 | Probar antes de comprar (test drive) | 39,5 % | +6,3 | 5.865 (11) |
+| Jetour X70 | Tecnología y conectividad | 39,4 % | +6,2 | 4.788 (8) |
+| Jetour T2 | Garantía y respaldo posventa | 48,5 % | +6,0 | 9.764 (17) |
+| Jetour T1 | Diseño y estatus | 40,5 % | +4,4 | 10.735 (21) |
 
 **Lo que más atrae a los mayores de 55:**
 
 | Modelo | Tema del anuncio | 55+ en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| Jetour T2 | Probar antes de comprar (test drive) | 78,8 % | +17,0 | 15.711 (22) |
-| Jetour X70 | Garantía y respaldo posventa | 53,2 % | +15,0 | 7.471 (11) |
-| Jetour T1 | Garantía y respaldo posventa | 71,5 % | +14,3 | 6.017 (8) |
-| Jetour T1 | Probar antes de comprar (test drive) | 71,5 % | +14,3 | 10.929 (15) |
-| Jetour T2 | Garantía y respaldo posventa | 75,2 % | +13,3 | 9.843 (17) |
-| Jetour X70 | Diseño y estatus | 48,6 % | +10,5 | 6.395 (10) |
-| Jetour T2 | Tecnología y conectividad | 72,2 % | +10,4 | 12.225 (21) |
-| Jetour X70 | Probar antes de comprar (test drive) | 48,3 % | +10,1 | 5.885 (11) |
-| Jetour X70 | Tecnología y conectividad | 47,5 % | +9,3 | 4.687 (8) |
-| Jetour G700 | Garantía y respaldo posventa | 52,5 % | +6,7 | 6.881 (10) |
+| Jetour T2 | Probar antes de comprar (test drive) | 79,0 % | +17,1 | 15.605 (22) |
+| Jetour X70 | Garantía y respaldo posventa | 53,3 % | +15,2 | 7.458 (11) |
+| Jetour T1 | Garantía y respaldo posventa | 71,5 % | +14,6 | 6.056 (8) |
+| Jetour T1 | Probar antes de comprar (test drive) | 71,2 % | +14,3 | 10.597 (15) |
+| Jetour T2 | Garantía y respaldo posventa | 75,1 % | +13,3 | 9.764 (17) |
+| Jetour X70 | Diseño y estatus | 48,7 % | +10,5 | 6.358 (10) |
+| Jetour T2 | Tecnología y conectividad | 72,3 % | +10,4 | 12.115 (21) |
+| Jetour X70 | Probar antes de comprar (test drive) | 48,2 % | +10,0 | 5.865 (11) |
+| Jetour X70 | Tecnología y conectividad | 47,9 % | +9,8 | 4.788 (8) |
+| Jetour G700 | Garantía y respaldo posventa | 52,5 % | +7,1 | 6.793 (10) |
+| Jetour T1 | Diseño y estatus | 63,0 % | +6,1 | 10.735 (21) |
 
-**Lo que menos las atrae** (evitarlo en la pieza para ellas): Jetour Dashing: financiación en cuotas (-4,7).
+**Lo que menos las atrae** (evitarlo en la pieza para ellas): Jetour Dashing: financiación en cuotas (-4,8).
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -130,7 +131,7 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ### 5.2 Una pieza que les hable a ellas, que son las que avanzan
 
-**Por qué:** Ellas son solo el 36,5 % de los clics, pero las que hacen clic contactan 1,31× lo que ellos con el mismo anuncio: cuando la pieza les llega, avanzan. Más fuerte en Jetour G700 (1,31×).
+**Por qué:** Ellas son solo el 36,2 % de los clics, pero las que hacen clic contactan 1,30× lo que ellos con el mismo anuncio: cuando la pieza les llega, avanzan. Más fuerte en Jetour G700 (1,30×).
 
 **Modelos donde más pesa:** Jetour G700
 
@@ -184,9 +185,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-30 a 2026-11-28, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: ventas a cliente final, 2025-09-11 a 2026-09-11.
 - Chats: Messenger e Instagram, lectura semanal (2026-11-23).
-- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Generado el 2026-11-28 06:41 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[Jetour|Volver a Jetour]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

@@ -14,7 +14,7 @@ tags: [marketing, meta-ads]
 - **Edad:** 25-34
 - **Género:** Masculino (con público Advantage+, como sugerencia: no cortar por género)
 - **Zonas:** Asunción
-- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Familia y espacio, Probar antes de comprar (test drive), Diseño y estatus, Garantía y respaldo posventa
+- **Temas que atraen** (para el creativo, no para segmentar): Financiación en cuotas, Familia y espacio, Probar antes de comprar (test drive), Garantía y respaldo posventa, Diseño y estatus
 
 ## Textos principales (Meta muestra ~125 caracteres antes de «Ver más»)
 **Opción 1** · 231 caracteres

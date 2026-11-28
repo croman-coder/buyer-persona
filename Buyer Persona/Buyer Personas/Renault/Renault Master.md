@@ -8,7 +8,7 @@ locations:
 - Asunción
 - Ciudad del Este
 - San Lorenzo
-created: '2026-11-26'
+created: '2026-11-28'
 tags:
 - buyer-persona
 - marketing
@@ -22,7 +22,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-30 → 2026-11-28 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -33,7 +33,7 @@ tags:
 - **Edad:** 35-44 (41.5% de los contactos) · perfil propio del modelo
 - **Género predominante:** Masculino (78.5%)
 - **Ubicación:** Asunción, Ciudad del Este, San Lorenzo
-- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-30 → 2026-11-28 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `Renault Master`
 - **Marca:** [[Comprador Renault|Renault]]
 - **Tipo de vehículo:** Furgoneta
@@ -46,7 +46,7 @@ tags:
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 22,1 % de los clics y contactan igual que ellos con el mismo anuncio (0,94×).
+- **Meta:** ellas son el 22,2 % de los clics y contactan igual que ellos con el mismo anuncio (0,94×).
 - **Lo que más atrae a los mayores de 55:** *seguridad y asistencias a la conducción* (22,1 % contra 15,2 % del modelo).
 - **Quién paga (ERP, 12 meses):** el 68,1 % de sus 72 ventas a cliente final las facturó una empresa.
 
@@ -84,8 +84,8 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C (medio)
 - **Señales que se usaron:**
   - ticket promedio USD 38,450 (gama media-alta)
-  - 95% pide financiación en el formulario (21 respuestas)
-  - 21.2% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 95% pide financiación en el formulario (19 respuestas)
+  - 21.1% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción, Ciudad del Este, San Lorenzo
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -143,9 +143,9 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Canales:** Prioriza Showroom.
 > **Oferta:** la planilla de acciones comerciales cargada es de septiembre y ya venció (último dato: descuento hasta USD 3,000). No usar el descuento en el copy hasta cargar la de este mes.
 > **Formato:** En formularios, el video y la imagen (gráfica) no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto. Detalle: [[🎬 Materiales que funcionan — Renault]].
-> **Públicos hoy:** 94.4% de los adsets activos van a público frío; 6 de 107 adsets usan base propia (5 lookalike).
-> **Presupuesto sugerido:** ~USD 666/mes (hoy ~USD 411/mes según su peso en anuncios) → ~177 leads/mes al CPL actual de la marca (USD 3.75).
-> _Base del cálculo: 26.6% de las ventas de la marca sobre USD 2,503/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
+> **Públicos hoy:** 94.4% de los adsets activos van a público frío; 6 de 108 adsets usan base propia (5 lookalike).
+> **Presupuesto sugerido:** ~USD 670/mes (hoy ~USD 413/mes según su peso en anuncios) → ~178 leads/mes al CPL actual de la marca (USD 3.76).
+> _Base del cálculo: 26.6% de las ventas de la marca sobre USD 2,518/mes que gasta la marca. El CPL es el de **toda la marca** en la ventana (gasto ÷ leads de formulario); si el modelo tiene campaña propia, el CPL real es el de esa campaña y puede ser distinto._
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -153,18 +153,18 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Renault (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 2,002
+> **Total de leads de la marca en la ventana:** 2,010
 > **Pidieron este modelo:** 0 de esos leads (0.0 %)
-> **Modelos más pedidos (toda la marca):** Pago 1 (397), Koleos (212), Filante (94)
-> **Método de pago preferido:** financiación_propia (19), pago_contado (1), financiación_bancaria (1)
-> **Ciudad:** Asunción (324), Ciudad del Este (118), San Lorenzo (66)
-> **Interés de compra:** en_los_próximos_3_meses (528), este_mes (351), 3_meses (13)
+> **Modelos más pedidos (toda la marca):** Pago 1 (404), Koleos (219), Filante (98)
+> **Método de pago preferido:** financiación_propia (17), pago_contado (1), financiación_bancaria (1)
+> **Ciudad:** Asunción (332), Ciudad del Este (117), San Lorenzo (66)
+> **Interés de compra:** en_los_próximos_3_meses (533), este_mes (351), 3_meses (11)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Renault (90 días)
 
-> **Leads:** 3,035 → **convertidos:** 12 (0.4%)
-> **Por canal:** Meta madre 2,133, Meta asesores 887, Otros canales 15
+> **Leads:** 3,037 → **convertidos:** 13 (0.4%)
+> **Por canal:** Meta madre 2,142, Meta asesores 880, Otros canales 15
 > **Deals:** 0 — ganados 0, perdidos 0, en proceso 0 (win rate 0.0%)
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
@@ -190,7 +190,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-26 06:48*
+*Generado el 2026-11-28 06:41*
 
 ## 🔗 Contenido Relacionado
 

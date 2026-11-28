@@ -32,7 +32,7 @@ tags: [marketing, google-ads]
 | 1 | Conocé la gama JMEV en el concesionario oficial. Pedí tu cotización hoy. | 72 |
 | 2 | Consultá consumo, autonomía y costo de mantenimiento con un asesor. | 67 |
 | 3 | Service oficial y repuestos originales, con el respaldo de la marca. | 68 |
-| 4 | Probalo antes de decidir: coordiná tu test drive en el día y horario que prefieras. | 83 |
+| 4 | Un diseño que se nota en cada detalle. Vení a conocerlo en persona. | 67 |
 
 **URL visible:** `…/JMEV/Modelos` (cada tramo, máx. 15 caracteres)
 

@@ -10,10 +10,10 @@ _18 públicos únicos encontrados en las cuentas de JAC. Reusalos para remarketi
 | Audiencia | Tipo | Tamaño aprox. |
 |---|---|---|
 | RMK FB | General (365) | Interacción (IG/FB/anuncios) | 9,900 |
-| RMK IG | General (365) | Interacción Instagram | 8,300 |
-| JAC | Público 2 | Instagram | Interacción Instagram | 6,800 |
+| RMK IG | General (365) | Interacción Instagram | 8,400 |
+| JAC | Público 2 | Instagram | Interacción Instagram | 6,700 |
 | RMK FORM | Abrió no envió Camiones | 90D | Interacción (IG/FB/anuncios) | 4,800 |
-| RMK FORM | Abrió no envió Utilitarios | 90D | Interacción (IG/FB/anuncios) | 2,500 |
+| RMK FORM | Abrió no envió Utilitarios | 90D | Interacción (IG/FB/anuncios) | 2,400 |
 | RMK FORM | Enviaron formulario utilitarios | 90D | Interacción (IG/FB/anuncios) | 1,000 |
 | RMK FORM | Enviaron formulario camiones | 90D | Interacción (IG/FB/anuncios) | 1,000 |
 | RMK WEB | Todos los visitantes del sitio web (180) | Visitantes del sitio | 1,000 |

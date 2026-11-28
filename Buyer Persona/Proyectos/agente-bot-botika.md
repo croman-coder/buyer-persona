@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 6d00f0521177383f0a0a08c42282d63dcece1b1b38db0304c602fa6ba55f3a57
+firma: 67412b0f80fd8d640a06bdb6a154f405c125020cd51fc5278574635dd84efdf3
 git_rama: feat/vitria-bitrix-openline
 git_remoto: https://github.com/ymk5py-commits/botika.git
 git_sin_subir: 0

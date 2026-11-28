@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: d54790a8219e6ebb811d360556be821241a993260de612f01a0f585ffbe3f333
+firma: af76cd86e632f0d2e9da222f1dfcc813bd7481bf5cfd611012901e291bb288f5
 git_rama: diseno-ads
 git_remoto: https://github.com/croman-coder/APP-DE-PAUTAS.git
 git_sin_subir: 1

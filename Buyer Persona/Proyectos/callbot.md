@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: cce5ea9a3656ae353d37508734a9f885478733aead787fe68a9d858c9edc6cd6
+firma: 7de7f4fadb848d74ceba4b1cde357bddba9d31732d8ab7fbb5cc1d76e96e7036
 git_rama: main
 git_remoto: git@github-croman:croman-coder/callbots.git
 git_sin_subir: 11

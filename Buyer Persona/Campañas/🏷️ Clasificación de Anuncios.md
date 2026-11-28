@@ -1,10 +1,10 @@
 ---
 type: clasificacion-anuncios
-generado: '2026-11-26 06:50'
-fuente: data_sources_20261126_060453.json
+generado: '2026-11-28 06:50'
+fuente: data_sources_20261128_060126.json
 modelo: typesafe/jev (Vercel AI Gateway)
-anuncios_activos: 976
-textos_clasificados: 781
+anuncios_activos: 973
+textos_clasificados: 778
 tags:
 - meta-ads
 - clasificacion
@@ -17,7 +17,7 @@ Todos los días una IA lee el texto de **cada anuncio de Meta** de todas las mar
 
 > [!danger] Incompleta: Vercel AI Gateway cortó la corrida (Vercel AI Gateway 403: no_providers_available: Free tier users do not have access to this model. Add AI Gateway credits at https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai%3Fmodal%3Dtop-up to use it (pricing: https://vercel.com/ai-gateway/models/t). La próxima corrida completa lo que falta.
 
-> [!info] Actualizado el **2026-11-26 06:50** · 976 anuncios activos · 781 de 979 textos leídos
+> [!info] Actualizado el **2026-11-28 06:50** · 973 anuncios activos · 778 de 993 textos leídos
 
 > [!info]- Cómo leer esta nota (tocá para abrir)
 > - **Es una ayuda para revisar, no un dictamen.** La IA (Jev, de TypeSafe) lee solo el *texto* del aviso: no ve la imagen ni el video.
@@ -48,7 +48,7 @@ Ningún aviso se compara con otra marca. ✅
 
 </details>
 
-## 🚫 Frenados por Meta (48)
+## 🚫 Frenados por Meta (47)
 
 Meta rechazó estos avisos o les encontró un problema, así que no se están mostrando bien. El motivo exacto está en el Administrador de anuncios de cada cuenta.
 
@@ -69,7 +69,6 @@ Meta rechazó estos avisos o les encontró un problema, así que no se están mo
 | Con problemas en Meta | Jetour | Montse / Jetour / X50 | Financiación o cuotas | Tu próxima SUV está aquí | 1 |
 | Con problemas en Meta | Jetour | Video_Portugues_aprobado | Sin oferta concreta |  | 1 |
 | Con problemas en Meta | Jetour | LOCAL SAN BERNARDINO | Invitación a probar o a un evento | El destino de este verano: Santa Rosa Off Road. 🧭✨ | 1 |
-| Con problemas en Meta | Leapmotor | C10_REEV_Reel_Presentacion_USD_30.990_1… | Sin oferta concreta | Cotizá tu C10 REEV | 1 |
 | Con problemas en Meta | Mitsubishi | Mitsubishi Presentación | Sin oferta concreta |  | 1 |
 | Con problemas en Meta | Mitsubishi | Mitsubishi Eclipse | Lanzamiento o preventa | German Paez Mitsubishi Paraguay | 1 |
 | Con problemas en Meta | Mitsubishi | Montero Sport | Sin oferta concreta |  | 1 |
@@ -108,11 +107,11 @@ Para cada cuenta: la oferta y el argumento que más usa, y qué parte de sus avi
 
 | Cuenta | Activos | Oferta que más usa | Argumento que más usa | Muestra precio | Menciona cuotas | Invita a actuar | Apura |
 |---|---:|---|---|---:|---:|---:|---:|
-| Jetour | 429 | Financiación o cuotas (40 %) | Espacio y familia (20 %) | 62 % | 55 % | 65 % | 35 % |
+| Jetour | 425 | Financiación o cuotas (40 %) | Espacio y familia (20 %) | 62 % | 56 % | 64 % | 36 % |
 | Renew | 119 | Usado puntual (81 %) | Precio y ahorro (63 %) | 86 % | 78 % | 14 % | 17 % |
 | Renault | 115 | Sin oferta concreta (57 %) | Seguridad (28 %) | 10 % | 18 % | 40 % | 43 % |
 | GWM | 110 | Financiación o cuotas (35 %) | Eléctrico o híbrido (36 %) | 53 % | 47 % | 59 % | 54 % |
-| Leapmotor | 88 | Sin oferta concreta (28 %) | Eléctrico o híbrido (78 %) | 35 % | 32 % | 70 % | 59 % |
+| Leapmotor | 89 | Sin oferta concreta (29 %) | Eléctrico o híbrido (78 %) | 35 % | 31 % | 70 % | 58 % |
 | JAC | 55 | Sin oferta concreta (53 %) | Potencia y trabajo (33 %) | 35 % | 36 % | 31 % | 49 % |
 | Zeekr | 29 | Sin oferta concreta (34 %) | Diseño y estatus (31 %) | 24 % | 3 % | 52 % | 38 % |
 | JMEV | 15 | Sin oferta concreta (53 %) | Eléctrico o híbrido (80 %) | 47 % | 0 % | 13 % | 27 % |
@@ -126,10 +125,10 @@ El gancho principal de cada aviso activo.
 
 | | Avisos | % |
 |---|---:|---:|
-| Sin oferta concreta | 271 | 28 % |
+| Sin oferta concreta | 272 | 28 % |
 | Financiación o cuotas | 265 | 27 % |
 | Precio como gancho | 171 | 18 % |
-| Invitación a probar o a un evento | 104 | 11 % |
+| Invitación a probar o a un evento | 100 | 10 % |
 | Usado puntual | 96 | 10 % |
 | Lanzamiento o preventa | 49 | 5 % |
 | Descuento o bono | 19 | 2 % |
@@ -145,8 +144,8 @@ La razón que da el aviso para comprar.
 | Precio y ahorro | 171 | 18 % |
 | Potencia y trabajo | 139 | 14 % |
 | Tecnología | 137 | 14 % |
-| Diseño y estatus | 116 | 12 % |
-| Espacio y familia | 107 | 11 % |
+| Diseño y estatus | 112 | 12 % |
+| Espacio y familia | 108 | 11 % |
 | Respaldo y garantía | 74 | 8 % |
 | Seguridad | 47 | 5 % |
 
@@ -156,14 +155,14 @@ Según lo que dice el texto.
 
 | | Avisos | % |
 |---|---:|---:|
-| SUV | 701 | 72 % |
+| SUV | 698 | 72 % |
 | No se sabe | 103 | 11 % |
 | Sedán o hatchback | 65 | 7 % |
 | Pickup | 44 | 5 % |
 | Utilitario o van | 41 | 4 % |
 | Varios modelos | 22 | 2 % |
 
-En **467** avisos activos el texto no le dice al cliente qué hacer (el botón de Meta está igual). La lista completa está en la vista «El texto no invita a actuar» de la tabla.
+En **468** avisos activos el texto no le dice al cliente qué hacer (el botón de Meta está igual). La lista completa está en la vista «El texto no invita a actuar» de la tabla.
 
 ## 🗂️ Tabla para filtrar (en Obsidian)
 
@@ -178,4 +177,4 @@ Cada aviso tiene su ficha en `Cuentas Meta/Anuncios/`, y la tabla [🏷️ Anunc
 Se puede ordenar tocando el nombre de una columna y filtrar desde el menú de la tabla. Lo que se edite a mano se pisa en la próxima actualización.
 
 ---
-*Generado por `scripts/clasificar_anuncios.py` · fuente data_sources_20261126_060453.json · última corrida US$ 0.0000*
+*Generado por `scripts/clasificar_anuncios.py` · fuente data_sources_20261128_060126.json · última corrida US$ 0.0000*

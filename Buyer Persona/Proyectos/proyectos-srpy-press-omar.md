@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: f86d0c5cb3837fde47827058ccd00bc190f62cc01f97a89371b36fbce67f7921
+firma: a81bfdc06d93e997bfaaf95b30220c448590bc182e6f0fd40233fcaf6e5dcd85
 git_rama: main
 git_remoto: https://github.com/croman-coder/press-omar.git
 git_sin_subir: 1

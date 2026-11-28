@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 1be959da8b0981edbc523e8ebfc1928e5319cd2d2151fdfa1c87445cb8c81900
+firma: ba3f9b87e854871d42421d2db57030f801645fd8fe4c923b3b745d6743ec8f2c
 git_rama: main
 git_remoto: git@github-croman:croman-coder/renew-dash.git
 git_sin_subir: 0

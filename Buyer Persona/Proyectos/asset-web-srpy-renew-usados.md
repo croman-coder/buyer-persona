@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 1f7ac308e082d2a54908c51d12c5d60145fdc66d40eb5cc449d94cc2ea972c5b
+firma: 98546ad11ddb19db48a30e9b23a02f27ec53cddd1fdce133bbc8669bee55aa8b
 git_rama: feat/loop-ofertas-subastas-plan-a
 git_remoto: https://github.com/croman-coder/renewweb.git
 git_sin_subir: 5

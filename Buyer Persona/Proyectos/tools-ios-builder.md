@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 9d0f6a1b7292ff6c7f00159ea372dc42006957369d3c634c72f9b9098ca2e34c
+firma: f78cfc663cbeac90a61cfa62eca79e0b126f002bb38904e16e6184a0565c6c5d
 git_rama: main
 git_remoto: https://github.com/MobAI-App/ios-builder.git
 git_sin_subir: 0

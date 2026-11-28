@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 9616536cb62197e8e16f0d4f4e605e6579f7dfaea58238003e09b989d39ab58d
+firma: ca083320b0c4476d6a60356ac26722edee2fe4f982d61bdb8d06ce41dd268db3
 git_rama: main
 git_remoto: https://github.com/bortiz-source-srpy/CotizacionSR.git
 git_sin_subir: 0

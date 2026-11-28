@@ -6,7 +6,7 @@ age_range: 35-44
 gender: Masculino
 locations:
 - Asunción
-created: '2026-11-26'
+created: '2026-11-28'
 tags:
 - buyer-persona
 - marketing
@@ -18,7 +18,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este público, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-30 → 2026-11-28 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -26,17 +26,17 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (33.1% de los contactos) · perfil de la marca
-- **Género predominante:** Masculino (75.6%)
+- **Edad:** 35-44 (33.0% de los contactos) · perfil de la marca
+- **Género predominante:** Masculino (75.7%)
 - **Ubicación:** Asunción
-- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-30 → 2026-11-28 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Marca → `Soueast`
 - **Ticket promedio (ERP, facturado):** USD 26,239
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 23,3 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,29×).
+- **Meta:** ellas son el 23,4 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,28×).
 - **Quién paga (ERP, 12 meses):** el 18,6 % de las compras a cliente final las factura una empresa.
 - **Para Meta Ads:** Una pieza para quien acompaña la decisión · Una pieza que les hable a ellas, que son las que avanzan · Una pieza para quien compra a nombre de su empresa.
 
@@ -49,40 +49,40 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción
-- **Fuente edad/género:** audiencia de Meta de la marca **Soueast** (4,460 contactos), ponderado por contactos (formularios y chats) — Masculino 75.6%
-- **Distribución de edad (Meta):** 35-44: 33.1%, 45-54: 23.2%, 25-34: 19.7%, 55-64: 11.9%, 65+: 6.4%, 18-24: 5.7%
+- **Fuente edad/género:** audiencia de Meta de la marca **Soueast** (4,400 contactos), ponderado por contactos (formularios y chats) — Masculino 75.7%
+- **Distribución de edad (Meta):** 35-44: 33.0%, 45-54: 23.5%, 25-34: 19.5%, 55-64: 11.9%, 65+: 6.5%, 18-24: 5.7%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🧾 Quién compró de verdad (Bitrix: ganados + Facturación)
 
-- **112 negocios** de la marca: 40 ganados y 72 en Facturación (ya son ventas que se van a cerrar).
+- **113 negocios** de la marca: 40 ganados y 73 en Facturación (ya son ventas que se van a cerrar).
 - **29 vinieron de un lead de Meta** (cruce seguro por teléfono o mail); otros 3 son posibles, sin confirmar.
 - **Plataforma del lead:** Instagram 18 · Facebook 11 · **Cuenta:** Cuenta madre 19 · Cuentas de asesores 10.
 - **Del lead a la venta:** mediana de 29 días; el 75 % compra antes de los 41.
-- **Edad estimada de quien compra:** 35-44: 32 % · 25-34: 25 % · 45-54: 22 % · 55-64: 9 % · **Género:** Masculino 74 % · Femenino 26 %.
+- **Edad estimada de quien compra:** 35-44: 32 % · 25-34: 24 % · 45-54: 23 % · 55-64: 9 % · **Género:** Masculino 74 % · Femenino 26 %.
 - _La edad y el género se estiman con quienes contactaron por el anuncio de cada comprador. Detalle de todas las marcas: [[🧾 Compradores reales (Bitrix)]]._
 
 ## 🎪 Para eventos y presencia de marca
 
 _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dónde sale: las respuestas de los formularios de Meta y la demografía de quienes contactan por los anuncios._
 
-**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 1,500 leads):
+**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 1,496 leads):
 
-- **Asunción** 5 (0 %)
-- **Hohenau** 1 (0 %)
-- **Ciudad del Este** 1 (0 %)
-- **Isabel Ramirez** 1 (0 %)
-- **Itauguá** 1 (0 %)
-- **El Costo de Protesis Vocal de Abajo** 1 (0 %)
+- **Asunción** 6 (0 %)
+- **Itauguá** 2 (0 %)
+- **Caraguatay** 1 (0 %)
+- **Hernandarias (paraguai)** 1 (0 %)
+- **Asunción Paraguay** 1 (0 %)
+- **Barrero Grande.** 1 (0 %)
 
 **Quién es, por modelo** (edad y género de quienes contactan por sus anuncios):
 
 | Modelo | Leads que lo piden | Edad | Género | Perfil |
 |---|---|---|---|---|
-| Soueast S07 | 339 (23 %) | 35-44 | Masculino 75 % | propio |
-| Soueast S08 | 227 (15 %) | 35-44 | Masculino 69 % | propio |
-| Soueast S06 | 118 (8 %) | 35-44 | Masculino 79 % | propio |
-| Soueast S09 | 35 (2 %) | 45-54 | Masculino 74 % | propio |
+| Soueast S07 | 364 (24 %) | 35-44 | Masculino 75 % | propio |
+| Soueast S08 | 238 (16 %) | 35-44 | Masculino 69 % | propio |
+| Soueast S06 | 118 (8 %) | 35-44 | Masculino 80 % | propio |
+| Soueast S09 | 36 (2 %) | 45-54 | Masculino 74 % | propio |
 
 **Qué les habla** (los temas de los anuncios que ven y con los que interactúan; son lo que les decimos, no lo que les gusta): tecnología y conectividad (56 %), garantía y respaldo posventa (50 %), diseño y estatus (50 %), financiación en cuotas (25 %).
 
@@ -109,7 +109,7 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C (medio)
 - **Señales que se usaron:**
   - ticket promedio USD 26,239 (gama media)
-  - 23.4% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 23.3% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -177,7 +177,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Canales:** Prioriza Showroom.
 > **Formato:** Para la próxima pauta de formularios: **video**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar la imagen (gráfica) para seguir comparando. Detalle: [[🎬 Materiales que funcionan — Soueast]].
 > **Públicos hoy:** 85.7% de los adsets activos van a público frío; 2 de 14 adsets usan base propia (2 lookalike).
-> **Inversión actual:** USD 7,447 en la ventana (~USD 2,482/mes), 1,500 leads → costo por lead USD 4.96.
+> **Inversión actual:** USD 7,428 en la ventana (~USD 2,476/mes), 1,496 leads → costo por lead USD 4.97.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -192,18 +192,18 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Soueast (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 1,500
-> **Modelos más pedidos (toda la marca):** Pago 2 (564), S07 Lite (339), S08 Phev (185)
-> **Ciudad:** Asunción (5), Hohenau (1), Ciudad del Este (1)
-> **Interés de compra:** en_1_a_3_meses (437), inmediatamente (279), Quilmes (1)
+> **Total de leads de la marca en la ventana:** 1,496
+> **Modelos más pedidos (toda la marca):** Pago 2 (582), S07 Lite (364), S08 Phev (196)
+> **Ciudad:** Asunción (6), Itauguá (2), Caraguatay (1)
+> **Interés de compra:** en_1_a_3_meses (414), inmediatamente (261), Quilmes (1)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Soueast (90 días)
 
-> **Leads:** 3,152 → **convertidos:** 4 (0.1%)
-> **Por canal:** Meta madre 1,761, Meta asesores 1,359, Otros canales 32
-> **Deals:** 164 — ganados 38, perdidos 6, en proceso 120 (win rate 86.4%)
-> **Monto ganado:** USD 1,003,767 · ticket promedio USD 26,415
+> **Leads:** 3,150 → **convertidos:** 6 (0.2%)
+> **Por canal:** Meta madre 1,751, Meta asesores 1,366, Otros canales 32, Meta otros 1
+> **Deals:** 169 — ganados 37, perdidos 7, en proceso 125 (win rate 84.1%)
+> **Monto ganado:** USD 972,277 · ticket promedio USD 26,278
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 
 
@@ -225,7 +225,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-26 06:48*
+*Generado el 2026-11-28 06:41*
 
 ## 🔗 Contenido Relacionado
 

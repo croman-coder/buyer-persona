@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 46b9c7d725b55cfc7b3c73618666d89fdc1097d1d599386919ddfea9bd034884
+firma: 4c773642d4484681b160958fdfc4195c45518008f0f41b5002aa531c8bf1201a
 git_rama: main
 git_remoto: https://github.com/croman-coder/monitoreo-srpy.git
 git_sin_subir: 0

@@ -1,7 +1,7 @@
 ---
 type: moc-marca
 marca: Renew
-created: 2026-11-26
+created: 2026-11-28
 tags:
   - moc
   - marca/renew
@@ -9,51 +9,51 @@ tags:
 
 # 🚗 Renew
 
-> Generado el **2026-11-26 06:48** · 19 modelos con persona propia.
+> Generado el **2026-11-28 06:41** · 19 modelos con persona propia.
 
 ## 👤 Comprador de la marca
 
 - [[Comprador Renew]]
-- **Inversión Meta:** ~USD 1,318/mes · costo por conversación USD 0.77 · 5,106 conversaciones de WhatsApp en la ventana (formularios: 458)
-- **Públicos:** 98.7% de 75 adsets activos a público frío
+- **Inversión Meta:** ~USD 1,327/mes · costo por conversación USD 0.78 · 5,124 conversaciones de WhatsApp en la ventana (formularios: 458)
+- **Públicos:** 98.7% de 76 adsets activos a público frío
 
 ## 👥 Quién mira y quién decide
 
-- En Meta, ellas son el 16,7 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,12×).
+- En Meta, ellas son el 16,6 % de los clics y las que miran **contactan más** que ellos con el mismo anuncio (1,13×).
 - El 11,1 % de las compras a cliente final las factura una empresa.
 - **Qué hacer en Meta Ads y cómo leerlo:** [[👥 Quién mira y quién decide — Renew]]
 
 ## 🎬 Materiales que mejor funcionan
 
-- En whatsapp y mensajes casi todo fue imagen (gráfica): para saber si otro formato rinde más, sumar uno distinto en el mismo conjunto.
-- **WhatsApp y mensajes — formato:** solo imagen (gráfica) tiene muestra suficiente; se probó poco video, carrusel.
-- **WhatsApp y mensajes — Reels, Stories o Feed:** cuesta parecido en las tres (Stories USD 0,59 · Feed USD 0,61 · Reels USD 0,61).
-- **WhatsApp y mensajes — imágenes con o sin versión vertical:** **Las imágenes con versión vertical (9:16)** traen la conversación más barata: 27 % menos que las imágenes sin versión vertical en campañas comparables (cuenta de la marca: USD 0,51 contra USD 0,69; base: 9.261 conversaciones). Se repite: ganó en 4 de 5 meses.
+- En whatsapp y mensajes, la imagen (gráfica) y el video no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto.
+- **WhatsApp y mensajes — formato:** **La imagen (gráfica)** trae la conversación más barata: 71 % menos que el video en campañas comparables (cuenta de la marca: USD 0,60 contra USD 2,08; base: 9.407 conversaciones). Todavía no hay meses suficientes para ver si se repite.
+- **WhatsApp y mensajes — Reels, Stories o Feed:** cuesta parecido en las tres (Stories USD 0,60 · Feed USD 0,61 · Reels USD 0,61).
+- **WhatsApp y mensajes — imágenes con o sin versión vertical:** **Las imágenes con versión vertical (9:16)** traen la conversación más barata: 26 % menos que las imágenes sin versión vertical en campañas comparables (cuenta de la marca: USD 0,51 contra USD 0,69; base: 9.382 conversaciones). Se repite: ganó en 4 de 5 meses.
 - **Formato, ubicación, duración, mes a mes y mejores anuncios:** [[🎬 Materiales que funcionan — Renew]]
 
 ## 🚘 Modelos
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Renew Jetour]] | 35-44 | Masculino 78.5% | modelo | 31 | 77 | ⚖️ equilibrado | USD 207 |
-| [[Renew Renault]] | 25-34 | Masculino 68.9% | modelo | 23 | 83 | ⚖️ equilibrado | USD 154 |
-| [[Renew GWM]] | 25-34 | Masculino 82.5% | modelo | 21 | 45 | ⚖️ equilibrado | USD 141 |
-| [[Renew Chevrolet]] | 25-34 | Masculino 80.8% | modelo | 16 | 44 | ⚖️ equilibrado | USD 107 |
-| [[Renew Kia]] | 25-34 | Masculino 81.2% | modelo | 14 | 53 | ⚖️ equilibrado | USD 94 |
-| [[Renew Nissan]] | 35-44 | Masculino 81.9% | marca | 13 | 24 | ⚖️ equilibrado | USD 87 |
-| [[Renew Volkswagen]] | 25-34 | Masculino 91.3% | modelo | 13 | 20 | 🟢 sub-pautado | USD 87 |
-| [[Renew SsangYong]] | 35-44 | Masculino 87.9% | modelo | 10 | 25 | ⚖️ equilibrado | USD 67 |
-| [[Renew Jeep]] | 25-34 | Masculino 76.8% | modelo | 7 | 19 | ⚖️ equilibrado | USD 47 |
-| [[Renew Toyota]] | 35-44 | Masculino 81.9% | marca | 7 | 17 | ⚖️ equilibrado | USD 47 |
-| [[Renew Ford]] | 45-54 | Masculino 86.2% | modelo | 7 | 23 | ⚖️ equilibrado | USD 47 |
-| [[Renew Hyundai]] | 35-44 | Masculino 70.2% | modelo | 6 | 36 | ⚖️ equilibrado | USD 40 |
-| [[Renew Honda]] | 45-54 | Masculino 95.6% | modelo | 6 | 15 | ⚖️ equilibrado | USD 40 |
+| [[Renew Jetour]] | 35-44 | Masculino 79.3% | modelo | 31 | 78 | ⚖️ equilibrado | USD 208 |
+| [[Renew Renault]] | 25-34 | Masculino 70.7% | modelo | 23 | 83 | ⚖️ equilibrado | USD 155 |
+| [[Renew GWM]] | 25-34 | Masculino 82.4% | modelo | 21 | 46 | ⚖️ equilibrado | USD 142 |
+| [[Renew Chevrolet]] | 25-34 | Masculino 81.9% | modelo | 16 | 44 | ⚖️ equilibrado | USD 107 |
+| [[Renew Kia]] | 25-34 | Masculino 81.1% | modelo | 14 | 53 | ⚖️ equilibrado | USD 94 |
+| [[Renew Nissan]] | 35-44 | Masculino 82.0% | marca | 13 | 25 | ⚖️ equilibrado | USD 88 |
+| [[Renew Volkswagen]] | 25-34 | Masculino 91.3% | modelo | 13 | 20 | 🟢 sub-pautado | USD 88 |
+| [[Renew SsangYong]] | 35-44 | Masculino 87.9% | modelo | 10 | 25 | ⚖️ equilibrado | USD 68 |
+| [[Renew Jeep]] | 25-34 | Masculino 76.8% | modelo | 7 | 19 | ⚖️ equilibrado | USD 48 |
+| [[Renew Toyota]] | 35-44 | Masculino 82.0% | marca | 7 | 17 | ⚖️ equilibrado | USD 48 |
+| [[Renew Ford]] | 45-54 | Masculino 85.5% | modelo | 7 | 23 | ⚖️ equilibrado | USD 48 |
+| [[Renew Hyundai]] | 35-44 | Masculino 70.3% | modelo | 6 | 36 | ⚖️ equilibrado | USD 40 |
+| [[Renew Honda]] | 35-44 | Masculino 97.4% | modelo | 6 | 15 | ⚖️ equilibrado | USD 40 |
 | [[Renew JAC]] | 35-44 | Masculino 91.7% | modelo | 6 | 12 | ⚖️ equilibrado | USD 40 |
 | [[Renew Fiat]] | 25-34 | Masculino 78.0% | modelo | 6 | 9 | ⚖️ equilibrado | USD 40 |
-| [[Renew Mini]] | 35-44 | Masculino 81.9% | marca | 6 | 16 | ⚖️ equilibrado | USD 40 |
-| [[Renew Peugeot]] | 45-54 | Masculino 84.0% | modelo | 5 | 39 | 🔴 sobre-pautado | USD 33 |
-| [[Renew Usados]] | 35-44 | Masculino 84.1% | modelo | 149 | 126 | 🔴 sobre-pautado | — |
-| [[Renew Mitsubishi]] | 35-44 | Masculino 81.9% | marca | 2 | 8 | ⚖️ equilibrado | — |
+| [[Renew Mini]] | 35-44 | Masculino 82.0% | marca | 6 | 17 | ⚖️ equilibrado | USD 40 |
+| [[Renew Peugeot]] | 45-54 | Masculino 83.8% | modelo | 5 | 39 | 🔴 sobre-pautado | USD 33 |
+| [[Renew Usados]] | 35-44 | Masculino 84.2% | modelo | 149 | 132 | 🔴 sobre-pautado | — |
+| [[Renew Mitsubishi]] | 35-44 | Masculino 82.0% | marca | 2 | 8 | ⚖️ equilibrado | — |
 
 _Demo = de dónde sale edad/género: **modelo** (anuncios propios del modelo) o **marca** (heredado, pocos clics propios). Brecha: 🟢 sub-pautado = vende más de lo que se pauta, 🔴 sobre-pautado, 🆕 lanzamiento sin ventas en el ERP aún._
 

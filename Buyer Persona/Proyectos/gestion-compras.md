@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: c6a0853e952a7f3230664a1be95bd505f89817dae7b8899f3707d1f614220a4d
+firma: 6b4c1e7b3884e88cecacb3bc8aa21017778d50dd0540ae87451ad54e552ce1d0
 git_rama: feat/webapp-rediseno
 git_remoto: https://github.com/croman-coder/gestion-compras.git
 git_sin_subir: 0
@@ -16,7 +16,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-11-24'
+ultima_actividad: '2026-11-26'
 ---
 
 <!-- hermes:inicio -->
@@ -25,7 +25,7 @@ ultima_actividad: '2026-11-24'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-24 |
+| Última actividad | 2026-11-26 |
 | Stack | git, node |
 | Rama | feat/webapp-rediseno |
 | Último commit | 2026-10-09 5fa0302 feat: rediseño de toda la interfaz, app instalable y arreglos de producción |

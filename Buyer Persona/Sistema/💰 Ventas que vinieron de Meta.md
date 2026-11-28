@@ -1,6 +1,6 @@
 ---
 type: ventas-meta
-updated: 2026-11-26
+updated: 2026-11-28
 tags: [meta-ads, ventas, atribucion, interno]
 ---
 # 💰 Ventas que vinieron de Meta
@@ -8,7 +8,7 @@ tags: [meta-ads, ventas, atribucion, interno]
 > [!info] Qué es
 > Cada venta del ERP a un cliente final se busca entre los leads de formulario de Meta de los 120 días anteriores: primero por teléfono o mail, y si no por nombre, solo cuando ese nombre no aparece en otra venta. Se actualiza en cada corrida. **No se guarda ningún nombre, teléfono ni mail: solo totales.** Uso interno.
 
-**Ventas evaluadas:** 0 a clientes finales, del 2026-09-27 al 2026-09-11 (último dato del ERP) · **leads de Meta:** 33.210, del 2026-08-28 al 2026-11-26.
+**Ventas evaluadas:** 0 a clientes finales, del 2026-09-29 al 2026-09-11 (último dato del ERP) · **leads de Meta:** 33.258, del 2026-08-30 al 2026-11-28.
 
 **En total, 0 de 0 ventas (—) tuvieron un lead previo de Meta.** 
 

@@ -23,7 +23,7 @@ Gracias por tu interés en la gama JMEV. Esto es lo que más nos consultan:
 
 • Consumo y autonomía: te pasamos los datos reales de cada versión.
 • Posventa oficial: service y repuestos originales de la marca.
-• Test drive sin compromiso, el día y horario que elijas.
+• Un diseño que se nota en cada detalle.
 
 Lo mejor es verlo en persona: coordiná tu visita al salón el día y horario que prefieras.
 

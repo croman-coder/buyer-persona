@@ -9,12 +9,12 @@ _11 públicos únicos encontrados en las cuentas de XPeng. Reusalos para remarke
 
 | Audiencia | Tipo | Tamaño aprox. |
 |---|---|---|
-| [IG][@xpengparaguay][Seguidores][120D] | Interacción Instagram | 3,800 |
-| [IG][@xpengparaguay][Interactuaron con Publicación o Anuncio][120D] | Interacción Instagram | 2,600 |
-| MetaAds_Xpeng.csv | Personalizada | 2,400 |
+| [IG][@xpengparaguay][Seguidores][120D] | Interacción Instagram | 2,600 |
 | Publico_Xpeng_Meta.csv | Personalizada | 2,300 |
-| [IG][@xpengparaguay][Visitó Perfil][120D] | Interacción Instagram | 2,100 |
-| [FB][Xpeng Paraguay][Todos los que Interactuaron][120D] | Interacción (IG/FB/anuncios) | 1,400 |
+| MetaAds_Xpeng.csv | Personalizada | 2,300 |
+| [IG][@xpengparaguay][Visitó Perfil][120D] | Interacción Instagram | 1,700 |
+| [IG][@xpengparaguay][Interactuaron con Publicación o Anuncio][120D] | Interacción Instagram | 1,400 |
+| [FB][Xpeng Paraguay][Todos los que Interactuaron][120D] | Interacción (IG/FB/anuncios) | 1,100 |
 | [DB][Lista de Clientes] | Personalizada | 1,000 |
 | [IG][@xpengparaguay][Guardaron Publicación][120D] | Interacción Instagram | 1,000 |
 | [IG][@xpengparaguay][Enviaron Mensaje][120D] | Interacción Instagram | 1,000 |

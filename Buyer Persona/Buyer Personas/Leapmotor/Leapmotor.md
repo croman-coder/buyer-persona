@@ -1,7 +1,7 @@
 ---
 type: moc-marca
 marca: Leapmotor
-created: 2026-11-26
+created: 2026-11-28
 tags:
   - moc
   - marca/leapmotor
@@ -9,24 +9,24 @@ tags:
 
 # 🚗 Leapmotor
 
-> Generado el **2026-11-26 06:48** · 4 modelos con persona propia.
+> Generado el **2026-11-28 06:41** · 4 modelos con persona propia.
 
 ## 👤 Comprador de la marca
 
 - [[Comprador Leapmotor]]
-- **Inversión Meta:** ~USD 967/mes · CPL USD 2.04 · 1,421 leads en la ventana
-- **Públicos:** 95.0% de 40 adsets activos a público frío
+- **Inversión Meta:** ~USD 978/mes · CPL USD 2.05 · 1,432 leads en la ventana
+- **Públicos:** 95.1% de 41 adsets activos a público frío
 
 ## 👥 Quién mira y quién decide
 
-- En Meta, ellas son el 43,1 % de los clics pero, viendo el mismo anuncio, contactan 0,87× lo que ellos (menos en 5 de 6 conjuntos): **ella investiga y él da el paso**.
+- En Meta, ellas son el 43,7 % de los clics pero, viendo el mismo anuncio, contactan 0,87× lo que ellos (menos en 5 de 6 conjuntos): **ella investiga y él da el paso**.
 - **Qué hacer en Meta Ads y cómo leerlo:** [[👥 Quién mira y quién decide — Leapmotor]]
 
 ## 🎬 Materiales que mejor funcionan
 
 - En formularios, la imagen (gráfica) y el video no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto.
-- **Formularios — formato:** La imagen (gráfica) y el video cuestan parecido en campañas comparables (marca · volumen: USD 1,91 y USD 2,01 por lead): menos de 15 % de diferencia no alcanza para elegir.
-- **Formularios — Reels, Stories o Feed:** el lead más barato sale en **Feed** (USD 2,00); después Reels USD 2,23 · Stories USD 2,38. Son las mismas piezas en distintas ubicaciones: tener la versión para la que rinde.
+- **Formularios — formato:** La imagen (gráfica) y el video cuestan parecido en campañas comparables (marca · volumen: USD 1,91 y USD 2,00 por lead): menos de 15 % de diferencia no alcanza para elegir.
+- **Formularios — Reels, Stories o Feed:** el lead más barato sale en **Feed** (USD 1,98); después Reels USD 2,22 · Stories USD 2,38. Son las mismas piezas en distintas ubicaciones: tener la versión para la que rinde.
 - **Formularios — duración del video:** Los videos de 16 a 30 s y los videos de 31 a 60 s cuestan parecido en campañas comparables (marca · volumen: USD 2,04 y USD 2,19; asesores · volumen: USD 1,74 y USD 2,18 por lead): menos de 15 % de diferencia no alcanza para elegir.
 - **Formato, ubicación, duración, mes a mes y mejores anuncios:** [[🎬 Materiales que funcionan — Leapmotor]]
 
@@ -34,10 +34,10 @@ tags:
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Leapmotor C10]] | 65+ | Masculino 74.4% | modelo | 9 | 93 | ⚖️ equilibrado | USD 512 |
-| [[Leapmotor T03]] | 45-54 | Masculino 88.3% | modelo | 4 | 63 | ⚖️ equilibrado | USD 227 |
-| [[Leapmotor C16]] | 35-44 | Masculino 77.8% | marca | 4 | 17 | 🟢 sub-pautado | USD 227 |
-| [[Leapmotor C11]] | 35-44 | Masculino 77.8% | marca | 8 | 43 | 🔴 sobre-pautado | — |
+| [[Leapmotor C10]] | 65+ | Masculino 74.2% | modelo | 9 | 93 | ⚖️ equilibrado | USD 518 |
+| [[Leapmotor T03]] | 45-54 | Masculino 88.4% | modelo | 4 | 63 | ⚖️ equilibrado | USD 230 |
+| [[Leapmotor C16]] | 35-44 | Masculino 77.7% | marca | 4 | 17 | 🟢 sub-pautado | USD 230 |
+| [[Leapmotor C11]] | 35-44 | Masculino 77.7% | marca | 8 | 43 | 🔴 sobre-pautado | — |
 
 _Demo = de dónde sale edad/género: **modelo** (anuncios propios del modelo) o **marca** (heredado, pocos clics propios). Brecha: 🟢 sub-pautado = vende más de lo que se pauta, 🔴 sobre-pautado, 🆕 lanzamiento sin ventas en el ERP aún._
 

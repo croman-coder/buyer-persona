@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: f5f4cf1c1321dbbff2ce5259a1295e6f5ef416f6c8801e471b4e428a562c9a7a
+firma: 3f7df6669824a393c53f70a80c8a497464523fbfca35db29e460440bcb164a77
 git_rama: main
 git_remoto: https://github.com/croman-coder/crm-santarosa.git
 git_sin_subir: 2
-git_ultimo_commit: '2026-10-05 9ea19d5 docs: pool de PostgREST aplicado el 5/10 (ajuste
-  de Postgres completo)'
+git_ultimo_commit: '2026-11-26 e7d60de perf(frontend): pasar de pantalla ya no vuelve
+  a pedir los catálogos'
 hijos: []
 nombre: botika
 resumen: Proyecto en /home/croman/Escritorio/CRM SRPY/botika. Sin info de lenguaje
@@ -18,7 +18,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-11-10'
+ultima_actividad: '2026-11-26'
 ---
 
 <!-- hermes:inicio -->
@@ -27,10 +27,10 @@ ultima_actividad: '2026-11-10'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-10 |
+| Última actividad | 2026-11-26 |
 | Stack | docker, git, node |
 | Rama | main |
-| Último commit | 2026-10-05 9ea19d5 docs: pool de PostgREST aplicado el 5/10 (ajuste de Postgres completo) |
+| Último commit | 2026-11-26 e7d60de perf(frontend): pasar de pantalla ya no vuelve a pedir los catálogos |
 | Sin subir | 2 |
 | Ruta | `/home/croman/Escritorio/CRM SRPY/botika` |
 <!-- hermes:fin -->

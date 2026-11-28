@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 4f4355a8a992827f258556f3f4c37e574add09053f04729c0e8f12b26d3a64bd
+firma: fc25c7d7dc20ab4c0a3f72991ee9daedf66110edccc5e2ae4ba154873d343ef4
 git_rama: main
 git_remoto: https://github.com/debpalash/VoiceStudio.git
 git_sin_subir: 0

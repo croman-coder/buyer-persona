@@ -1,8 +1,8 @@
 ---
 estado: activo
-firma: b7d29ea4ced7b20acb0eb16b40c21747c629c6acee51b0c69a9195832a47826c
+firma: 0d3544f292e8b461b61d1e8d3579e222679e6d5b490f5c9c284c5c43b887169e
 git_rama: main
-git_remoto: null
+git_remoto: https://github.com/croman-coder/dgx-spark-srpy.git
 git_sin_subir: 0
 git_ultimo_commit: '2026-11-19 a117223 licencias: la LoRA Lightning de Wan 2.2 es
   Apache 2.0 (verificado el 19/11/2026)'

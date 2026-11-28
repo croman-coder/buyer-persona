@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 02e6378a4f61cb0ef03486af000c4eb3c9d35657f92c077e6315e3d3fefc4adc
+firma: 9989781034e3e39262f528a6019d48c1767fe320774e5e2ecf0f0abdc1b20b64
 git_rama: tecnom-jetour-gwm
 git_remoto: https://github.com/croman-coder/landing-expo-mra.git
 git_sin_subir: 3

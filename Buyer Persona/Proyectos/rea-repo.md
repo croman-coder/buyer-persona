@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 085be9dd9cb1bdece34b0968ab2ff70072abe5a619e066e682efdb49f52d8061
+firma: 1cb54269f15ba647055242ca0da0bc98195ecf594954f79f30f95d4d8f407448
 git_rama: main
 git_remoto: https://github.com/morluto/rea.git
 git_sin_subir: 0

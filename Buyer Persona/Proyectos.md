@@ -2,18 +2,21 @@
 
 | Proyecto | Estado | Última actividad | Stack | Resumen |
 | --- | --- | --- | --- | --- |
+| [[agencia-ia]] | activo | 2026-11-27 | docker, git, node | Espacio para producción y aprobación de material de marketing mediante IA bajo criterio humano para Santa Rosa Automotores. El proyecto está en fase activa con el panel de trabajo en desarrollo, pero aún requiere la implementación de los diseños finales y la entrada pública. |
+| [[pdi-plainilla]] | activo | 2026-11-27 | git, node | Proyecto en /home/croman/Escritorio/PDI PLAINILLA. Sin info de lenguaje en README. |
+| [[ais-os]] | activo | 2026-11-26 | git | Proyecto en /home/croman/Escritorio/AIS-OS. Sin info de lenguaje en README. |
+| [[asset-web-srpy]] | activo | 2026-11-26 | — | — |
+| [[asset-web-srpy-gwm-web]] | activo | 2026-11-26 | docker, git, node, web | — |
+| [[crm-srpy]] | activo | 2026-11-26 | — | — |
+| [[crm-srpy-botika]] | activo | 2026-11-26 | docker, git, node | Proyecto en /home/croman/Escritorio/CRM SRPY/botika. Sin info de lenguaje en README. |
+| [[gestion-compras]] | activo | 2026-11-26 | git, node | Proyecto en /home/croman/Escritorio/GESTION COMPRAS. Sin README. |
+| [[presupuesto-srpy]] | activo | 2026-11-26 | git, node | — |
+| [[seguridad-srpy]] | activo | 2026-11-26 | git | — |
+| [[seleccion-srpy]] | activo | 2026-11-26 | git, node | — |
+| [[gestion-proyectos]] | activo | 2026-11-25 | git, node | — |
+| [[minutas]] | activo | 2026-11-25 | — | — |
 | [[operativa]] | activo | 2026-11-25 | — | — |
-| [[pdi-plainilla]] | activo | 2026-11-25 | git, node | Proyecto en /home/croman/Escritorio/PDI PLAINILLA. Sin info de lenguaje en README. |
-| [[agencia-ia]] | activo | 2026-11-24 | docker, git, node | Espacio para producción y aprobación de material de marketing mediante IA bajo criterio humano para Santa Rosa Automotores. El proyecto está en fase activa con el panel de trabajo en desarrollo, pero aún requiere la implementación de los diseños finales y la entrada pública. |
-| [[ais-os]] | activo | 2026-11-24 | git | Proyecto en /home/croman/Escritorio/AIS-OS. Sin info de lenguaje en README. |
-| [[asset-web-srpy]] | activo | 2026-11-24 | — | — |
-| [[asset-web-srpy-gwm-web]] | activo | 2026-11-24 | docker, git, node, web | — |
-| [[gestion-compras]] | activo | 2026-11-24 | git, node | Proyecto en /home/croman/Escritorio/GESTION COMPRAS. Sin README. |
-| [[minutas]] | activo | 2026-11-24 | — | — |
 | [[operaciones]] | activo | 2026-11-24 | git, node | — |
-| [[presupuesto-srpy]] | activo | 2026-11-24 | git, node | — |
-| [[seguridad-srpy]] | activo | 2026-11-24 | git | — |
-| [[seleccion-srpy]] | activo | 2026-11-24 | git, node | — |
 | [[tasacion-renew]] | activo | 2026-11-24 | git, node | Proyecto en /home/croman/Escritorio/Tasacion RENEW. Sin info de lenguaje en README. |
 | [[callbot]] | activo | 2026-11-23 | docker, git | Proyecto en /home/croman/Escritorio/CALLBOT. Sin info de lenguaje en README. |
 | [[agente-bot]] | activo | 2026-11-20 | — | — |
@@ -34,13 +37,11 @@
 | [[renew-dash]] | activo | 2026-11-12 | git, node | — |
 | [[carbid]] | activo | 2026-11-10 | git, node | Proyecto en /home/croman/Escritorio/CARBID. Sin info de lenguaje en README. |
 | [[controlador-de-tv]] | activo | 2026-11-10 | docker, git, node | — |
-| [[crm-srpy]] | activo | 2026-11-10 | — | — |
-| [[crm-srpy-botika]] | activo | 2026-11-10 | docker, git, node | Proyecto en /home/croman/Escritorio/CRM SRPY/botika. Sin info de lenguaje en README. |
 | [[leapmotor-paraguay]] | activo | 2026-11-03 | git, node, web | Proyecto en /home/croman/Escritorio/leapmotor-paraguay. Basado en JavaScript/Node. |
 | [[asset-web-srpy-santa-rosa-web]] | activo | 2026-11-02 | git, node, web | Proyecto en /home/croman/Escritorio/ASSET WEB SRPY/SANTA ROSA WEB. Basado en JavaScript/Node. |
-| [[asset-web-srpy-jetour-paraguay]] | activo | 2026-10-27 | git, node | Proyecto en /home/croman/Escritorio/ASSET WEB SRPY/jetour-paraguay. Sin info de lenguaje en README. |
-| [[asset-web-srpy-jmev-web]] | activo | 2026-10-27 | git, node | Proyecto en /home/croman/Escritorio/ASSET WEB SRPY/JMEV WEB. Sin info de lenguaje en README. |
-| [[asset-web-srpy-wt-trabaja-busquedas]] | activo | 2026-10-26 | git, node, web | — |
+| [[asset-web-srpy-jetour-paraguay]] | dormido | 2026-10-27 | git, node | Proyecto en /home/croman/Escritorio/ASSET WEB SRPY/jetour-paraguay. Sin info de lenguaje en README. |
+| [[asset-web-srpy-jmev-web]] | dormido | 2026-10-27 | git, node | Proyecto en /home/croman/Escritorio/ASSET WEB SRPY/JMEV WEB. Sin info de lenguaje en README. |
+| [[asset-web-srpy-wt-trabaja-busquedas]] | dormido | 2026-10-26 | git, node, web | — |
 | [[dashboard-fernando]] | dormido | 2026-10-24 | — | — |
 | [[dashboard-fernando-santa-rosa-advisor]] | dormido | 2026-10-24 | git, node | Proyecto en /home/croman/Escritorio/DASHBOARD FERNANDO/Santa-Rosa-Advisor. Basado en Python. |
 | [[prospeccion-playas]] | dormido | 2026-10-23 | — | — |

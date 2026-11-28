@@ -1,11 +1,11 @@
 ---
 estado: activo
-firma: 7c573bf861dbc641c220f8bc664be190051c9ba7d95b18f17476b5d2e52f2daa
+firma: 64fc1012aa1d606ecadb14a2687d276207adfd696876002538bc91e98c393adb
 git_rama: main
 git_remoto: git@github-croman:croman-coder/presupuesto-srpy.git
 git_sin_subir: 0
-git_ultimo_commit: 2026-11-24 e87bd88 Globitos de explicación en todas las tarjetas
-  de cifras (exportar, control, Cars, cotizaciones, presupuesto)
+git_ultimo_commit: '2026-11-26 df3f69d BP 2027: primero las cifras del año y después
+  las tortas, el cuadro de pesos y la distribución anual'
 hijos: []
 nombre: PRESUPUESTO SRPY
 resumen: null
@@ -16,7 +16,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-11-24'
+ultima_actividad: '2026-11-26'
 ---
 
 <!-- hermes:inicio -->
@@ -25,10 +25,10 @@ ultima_actividad: '2026-11-24'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-24 |
+| Última actividad | 2026-11-26 |
 | Stack | git, node |
 | Rama | main |
-| Último commit | 2026-11-24 e87bd88 Globitos de explicación en todas las tarjetas de cifras (exportar, control, Cars, cotizaciones, presupuesto) |
+| Último commit | 2026-11-26 df3f69d BP 2027: primero las cifras del año y después las tortas, el cuadro de pesos y la distribución anual |
 | Sin subir | 0 |
 | Ruta | `/home/croman/Escritorio/PRESUPUESTO SRPY` |
 <!-- hermes:fin -->

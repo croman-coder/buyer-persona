@@ -9,14 +9,14 @@ _13 públicos únicos encontrados en las cuentas de Jetour. Reusalos para remark
 
 | Audiencia | Tipo | Tamaño aprox. |
 |---|---|---|
-| Similar 3 % PY · Compradores Jetour · Buyer Persona | Público similar (Lookalike) | 131,900 |
-| JETOUR · Instagram interacción 365 d | Interacción Instagram | 107,400 |
-| Similar 1 % PY · Compradores Jetour · Buyer Persona | Público similar (Lookalike) | 45,300 |
-| JETOUR · Facebook interacción 365 d | Interacción (IG/FB/anuncios) | 42,300 |
-| JETOUR · Formulario abierto sin enviar 90 d | Interacción (IG/FB/anuncios) | 21,900 |
+| Similar 3 % PY · Compradores Jetour · Buyer Persona | Público similar (Lookalike) | 134,200 |
+| JETOUR · Instagram interacción 365 d | Interacción Instagram | 106,400 |
+| Similar 1 % PY · Compradores Jetour · Buyer Persona | Público similar (Lookalike) | 46,200 |
+| JETOUR · Facebook interacción 365 d | Interacción (IG/FB/anuncios) | 41,800 |
+| JETOUR · Formulario abierto sin enviar 90 d | Interacción (IG/FB/anuncios) | 21,800 |
 | AUDIENCIA INSTAGRAM | Interacción Instagram | 2,500 |
 | AUDIENCIA FACEBOOK | Interacción (IG/FB/anuncios) | 1,800 |
-| JETOUR · Formulario enviado 30 d (todos) | Interacción (IG/FB/anuncios) | 1,200 |
+| JETOUR · Formulario enviado 30 d (todos) | Interacción (IG/FB/anuncios) | 1,100 |
 | JETOUR T1 y T2 | Interacción Instagram | 1,000 |
 | DIEGO AUDIENCIA FACEBOOK | Interacción (IG/FB/anuncios) | 1,000 |
 | AUDIENCIA DIEGO IG | Interacción Instagram | 1,000 |

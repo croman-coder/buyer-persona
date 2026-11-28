@@ -1,8 +1,8 @@
 ---
 estado: dormido
-firma: 0327396913c64aa4cc7ecb6c1e33f7b6e1e8f0872b10191c5b4756feeae5f9af
+firma: a487375ae591c332f7af2bed27f9e9eb93159da240b72d5ad3e0ef6977ea6796
 git_rama: master
-git_remoto: null
+git_remoto: https://github.com/croman-coder/rrhh-licencias.git
 git_sin_subir: 0
 git_ultimo_commit: 2026-07-22 e72cbeb Agregar PRD, formulario físico y spec de diseño
   inicial

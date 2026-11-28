@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: da8e1b274265f6cc3cf067daa8f2f4f0e77a955dc1d2ce46a37064faa9a9de5e
+firma: f1c896e8e7df401bb2da2d593cae04160be34eac24e3fc52ed8ae072a9e3ad33
 git_rama: plan2-integraciones
 git_remoto: git@github-croman:croman-coder/taller-srpy.git
 git_sin_subir: 0
@@ -446,3 +446,25 @@ Pedido de la reunión con Posventa del 12/11/2026: «el mensaje del cliente le l
 - **23/11/2026 · Aviso al cliente, Historial de cambios y Órdenes «Mostrador»** (`5c6bf9d`, migración `0037_avisos_cliente`, respaldo `pre-0037.dump`): «Avisame cuando me contesten» en el link del cliente (Web Push sin el texto); «Bitácora» → «Historial de cambios» en el menú de la cuenta; Órdenes con la propuesta A del boceto (pestañas de etapa, avance, presupuesto, «qué sigue»). 2680 pruebas, 48 recorridos, humo 99/99, seguridad en verde.
 
 - **25/11/2026 · Centro de Ayuda y asistente flotante** (`2293e01`, sin migración): `/ayuda` con buscador, 5 videos tutoriales, 19 guías, manuales por rol y el asistente (Ollama del servidor, solo con las guías). 2693 pruebas, 48 recorridos, humo 99/99, seguridad en verde. Detalle: `docs/ayuda-y-asistente.md`.
+
+## Rendimiento con la base llena (27/11/2026)
+
+`baa60b9` y `70e55ac`, en producción. Con 3 años de datos (30.000 órdenes) todas las pantallas responden en 8–135 ms; Reportes del año pasó de 4,3 s a 0,47 s (formateadores de fecha creados por llamada). 50 usuarios a la vez sin errores. Guía: `docs/rendimiento-con-volumen.md` del repo.
+
+## Demo borrada (27/11/2026)
+
+Producción quedó solo con los datos reales: la orden #63 de Cynthia (con su cita y 2 citas agendadas) y la #64 de Fátima Salinas (Luis Paredes). Se borraron 43 órdenes de demostración y de prueba, 116 citas, 41 vehículos, 5 técnicos demo y sus clientes; se apagó el cron que rearmaba el día en vivo. Respaldo previo: `~/backup-taller/pre-borrar-demo.dump` en el servidor. Configuración intacta (precios, paquetes, baremo, feriados, puestos, plantillas).
+
+## Clientes de Cars y borrador con IA (27/11/2026)
+
+- **Clientes de Cars**: 4.491 clientes y 7.557 vehículos traídos de las facturas de Cars (desde 08/2022) para buscar por nombre o VIN; cron diario 05:15 (`~/bin/taller-cars.sh`). Solo agrega, no toca lo cargado por el taller. Guía `docs/cars.md`.
+- **«Sugerir respuesta»**: borrador de respuesta al cliente con la IA del servidor (Ollama, los mensajes no salen del edificio); nunca se manda solo.
+
+## Verificación en dos pasos (27/11/2026)
+
+En producción (`deae6b7`, migración `0038_dos_pasos` aplicada a mano, respaldo `~/backup-taller/pre-0038.dump`). Código de 6 cifras de una app de autenticación (Google/Microsoft Authenticator, 1Password, Bitwarden) además de la contraseña, para cualquier rol: Mi cuenta → «Verificación en dos pasos» (pide la contraseña, QR, 10 códigos de respaldo de un uso). Al activarla se cierran las otras sesiones. Un administrador con la suya puede quitársela a otro con su propio código.
+
+- **Decisión de Croman pendiente:** Usuarios → «Exigirla a los administradores» está **apagada**. Prenderla obliga a cada admin sin la verificación a activarla al entrar (activar la propia primero).
+- Si se rota `SESSION_SECRET`, los secretos quedan ilegibles y hay que volver a activarla.
+- Quedan: el contador de intentos `cambio-password:<id>` comparte tipo con el login (previo), el tope de intentos es fijo, y resetear la clave o generar el link de otro admin todavía no pide código.
+- Dos revisiones independientes (todo corregido), 2726 pruebas, 50 recorridos (dos-pasos 34/34), seguridad en verde y registrada. Detalle: `docs/dos-pasos.md`.

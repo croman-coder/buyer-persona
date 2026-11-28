@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: JMEV
-periodo_meta: 2026-08-28 a 2026-11-26
-created: 2026-11-26
+periodo_meta: 2026-08-30 a 2026-11-28
+created: 2026-11-28
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,7 +12,7 @@ tags:
 # 👥 Quién mira y quién decide — JMEV
 
 > [!summary] En una línea
-> En Meta, ellas son el 22,1 % de los clics y contactan igual que ellos con el mismo anuncio (1,01×). El 3,6 % de las compras a cliente final las factura una empresa. En el 0,0 % de los chats el cliente nombra a otra persona.
+> En Meta, ellas son el 22,7 % de los clics y contactan igual que ellos con el mismo anuncio (1,01×). El 3,6 % de las compras a cliente final las factura una empresa. En el 0,0 % de los chats el cliente nombra a otra persona.
 
 > [!tip] 🎯 Qué hacer en Meta Ads
 > 1. **Una pieza para quien acompaña la decisión** — «Vengan a probarla juntos». Detalle en la sección 5.
@@ -27,21 +27,21 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-30** al **2026-11-28**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **JMEV** | 22,1 % | 21,1 % | **1,01×** | 4 (ellas menos en 2) | Sin diferencia: ellas y ellos contactan igual |
-| [[JMEV EV2|JMEV EV2]] | 20,7 % | 21,5 % | 1,11× | 2 (ellas menos en 1) | Las que miran, contactan más que ellos |
-| [[JMEV EV3|JMEV EV3]] | 23,7 % | 20,5 % | 0,88× | 2 (ellas menos en 1) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| **JMEV** | 22,7 % | 21,6 % | **1,01×** | 4 (ellas menos en 2) | Sin diferencia: ellas y ellos contactan igual |
+| [[JMEV EV2|JMEV EV2]] | 21,5 % | 22,1 % | 1,09× | 2 (ellas menos en 1) | Las que miran, contactan más que ellos |
+| [[JMEV EV3|JMEV EV3]] | 23,9 % | 20,9 % | 0,89× | 2 (ellas menos en 1) | Misma tendencia, con pocos conjuntos para confirmarlo |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 24,8 % | 24,0 % | 20,4 % | 20,9 % | 15,0 % | 10,2 % |
+| 23,7 % | 23,6 % | 20,2 % | 20,5 % | 14,7 % | 9,8 % |
 
-Los **mayores de 55** hacen clic pero, con el mismo anuncio, contactan 0,64× lo que los menores de 55: miran mucho y el contacto suele dejarlo alguien más joven (o no lo deja). Pieza sugerida: invitarlos a probarla con quien los acompaña.
+Los **mayores de 55** hacen clic pero, con el mismo anuncio, contactan 0,63× lo que los menores de 55: miran mucho y el contacto suele dejarlo alguien más joven (o no lo deja). Pieza sugerida: invitarlos a probarla con quien los acompaña.
 
 ## 2. ¿Qué le interesa a cada uno?
 
@@ -51,15 +51,15 @@ Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema su
 
 | Modelo | Tema del anuncio | Mujeres en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| JMEV EV3 | Probar antes de comprar (test drive) | 25,4 % | +6,4 | 8.471 (6) |
+| JMEV EV3 | Probar antes de comprar (test drive) | 25,4 % | +6,2 | 8.471 (6) |
 
 **Lo que más atrae a los mayores de 55:**
 
 | Modelo | Tema del anuncio | 55+ en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| JMEV EV3 | Probar antes de comprar (test drive) | 39,2 % | +12,0 | 8.471 (6) |
+| JMEV EV3 | Probar antes de comprar (test drive) | 39,2 % | +11,9 | 8.471 (6) |
 
-**Lo que menos las atrae** (evitarlo en la pieza para ellas): JMEV EV2: autos eléctricos y ahorro de combustible (-4,1).
+**Lo que menos las atrae** (evitarlo en la pieza para ellas): JMEV EV2: autos eléctricos y ahorro de combustible (-4,3).
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -111,9 +111,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-30 a 2026-11-28, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: ventas a cliente final, 2025-09-11 a 2026-09-11.
 - Chats: Messenger e Instagram, lectura semanal (2026-11-23).
-- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Generado el 2026-11-28 06:41 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[JMEV|Volver a JMEV]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 92a6bbe1f9e17dcd7d03d8c7912435171f6850345f45d01794f8fdd209ccf60b
+firma: 5ff074b6c93b98394f21108576bd8971a98b6736241c71784504f2de42734b94
 git_rama: main
 git_remoto: https://github.com/croman-coder/leapmotor.git
 git_sin_subir: 0

@@ -7,7 +7,7 @@ gender: Masculino
 locations:
 - Asunción
 - San Lorenzo
-created: '2026-11-26'
+created: '2026-11-28'
 tags:
 - buyer-persona
 - marketing
@@ -19,7 +19,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este público, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-30 → 2026-11-28 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -27,17 +27,17 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (34.1% de los contactos) · perfil de la marca
-- **Género predominante:** Masculino (84.6%)
+- **Edad:** 35-44 (33.9% de los contactos) · perfil de la marca
+- **Género predominante:** Masculino (84.5%)
 - **Ubicación:** Asunción, San Lorenzo
-- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-30 → 2026-11-28 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Marca → `JAC`
 - **Ticket promedio (ERP, facturado):** USD 22,751
 
 
 ## 👥 Quién mira y quién decide
 
-- **Meta:** ellas son el 20,6 % de los clics; con el mismo anuncio contactan 0,91× lo que ellos, pero con 38 conjuntos todavía es una tendencia.
+- **Meta:** ellas son el 20,7 % de los clics; con el mismo anuncio contactan 0,91× lo que ellos, pero con 37 conjuntos todavía es una tendencia.
 - **Quién paga (ERP, 12 meses):** el 46,6 % de las compras a cliente final las factura una empresa.
 - **Para Meta Ads:** Una pieza para quien acompaña la decisión · Una pieza para quien compra a nombre de su empresa · Darle al cliente algo para mostrarle a quien decide con él.
 
@@ -50,8 +50,8 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción, San Lorenzo
-- **Fuente edad/género:** audiencia de Meta de la marca **JAC** (6,850 contactos), ponderado por contactos (formularios y chats) — Masculino 84.6%
-- **Distribución de edad (Meta):** 35-44: 34.1%, 25-34: 23.2%, 45-54: 22.9%, 55-64: 9.2%, 65+: 6.8%, 18-24: 3.8%
+- **Fuente edad/género:** audiencia de Meta de la marca **JAC** (6,837 contactos), ponderado por contactos (formularios y chats) — Masculino 84.5%
+- **Distribución de edad (Meta):** 35-44: 33.9%, 25-34: 23.0%, 45-54: 22.9%, 55-64: 9.4%, 65+: 6.7%, 18-24: 4.0%
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
 ## 🧾 Quién compró de verdad (Bitrix: ganados + Facturación)
@@ -67,31 +67,31 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 
 _Qué es: lo que sirve para decidir dónde y para quién hacer un evento. De dónde sale: las respuestas de los formularios de Meta y la demografía de quienes contactan por los anuncios._
 
-**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 3,195 leads):
+**Dónde están los leads** (ciudad que dijeron en el formulario; sobre 3,159 leads):
 
-- **Asunción** 544 (17 %)
-- **Ciudad del Este** 232 (7 %)
-- **San Lorenzo** 164 (5 %)
+- **Asunción** 540 (17 %)
+- **Ciudad del Este** 227 (7 %)
+- **San Lorenzo** 162 (5 %)
 - **Luque** 156 (5 %)
-- **Capiatá** 113 (4 %)
-- **Fernando de la Mora** 80 (3 %)
+- **Capiatá** 112 (4 %)
+- **Lambaré** 80 (3 %)
 
 **Quién es, por modelo** (edad y género de quienes contactan por sus anuncios):
 
 | Modelo | Leads que lo piden | Edad | Género | Perfil |
 |---|---|---|---|---|
-| JAC E30X | 675 (21 %) | 35-44 | Masculino 87 % | propio |
-| JAC X200 | 299 (9 %) | 35-44 | Masculino 88 % | propio |
-| JAC JS4 | 185 (6 %) | 35-44 | Masculino 67 % | propio |
+| JAC E30X | 662 (21 %) | 35-44 | Masculino 87 % | propio |
+| JAC X200 | 286 (9 %) | 35-44 | Masculino 87 % | propio |
+| JAC JS4 | 183 (6 %) | 35-44 | Masculino 66 % | propio |
 | JAC RF8 | 156 (5 %) | 35-44 | Masculino 86 % | propio |
-| JAC LD250 | 65 (2 %) | 35-44 | Masculino 80 % | propio |
-| JAC E-JS1 | 60 (2 %) | 35-44 | Masculino 85 % | perfil de la marca |
-| JAC T9 | 24 (1 %) | 35-44 | Masculino 89 % | propio |
+| JAC LD250 | 65 (2 %) | 35-44 | Masculino 81 % | propio |
+| JAC E-JS1 | 60 (2 %) | 35-44 | Masculino 84 % | perfil de la marca |
+| JAC T9 | 22 (1 %) | 35-44 | Masculino 90 % | propio |
+| JAC LD123 | 19 (1 %) | 25-34 | Masculino 86 % | propio |
 | JAC Sunray | 0 (0 %) | 35-44 | Masculino 88 % | propio |
 | JAC T8 | 0 (0 %) | 35-44 | Masculino 95 % | propio |
-| JAC LD123 | 0 (0 %) | 25-34 | Masculino 86 % | propio |
-| JAC D8Bs0 | 0 (0 %) | 35-44 | Masculino 85 % | perfil de la marca |
-| JAC LE420 | 0 (0 %) | 35-44 | Masculino 85 % | perfil de la marca |
+| JAC D8Bs0 | 0 (0 %) | 35-44 | Masculino 84 % | perfil de la marca |
+| JAC LE420 | 0 (0 %) | 35-44 | Masculino 84 % | perfil de la marca |
 
 **Qué les habla** (los temas de los anuncios que ven y con los que interactúan; son lo que les decimos, no lo que les gusta): garantía y respaldo posventa (44 %), tecnología y conectividad (35 %), trabajo, negocio y carga (23 %), financiación en cuotas (22 %).
 
@@ -190,7 +190,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Canales:** Prioriza Showroom.
 > **Formato:** Para la próxima pauta de formularios: **video**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar la imagen (gráfica) para seguir comparando. Detalle: [[🎬 Materiales que funcionan — JAC]].
 > **Públicos hoy:** los 44 adsets activos van a público frío (36 con Advantage+). Sumar retargeting (formulario abierto sin enviar, visitantes web) y la base de compradores del ERP.
-> **Inversión actual:** USD 6,586 en la ventana (~USD 2,195/mes), 3,195 leads → costo por lead USD 2.06.
+> **Inversión actual:** USD 6,540 en la ventana (~USD 2,180/mes), 3,159 leads → costo por lead USD 2.07.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
 
@@ -213,18 +213,18 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — JAC (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 3,195
-> **Modelos más pedidos (toda la marca):** E30 X Electrico (675), X200 (1.500 Kg) (254), Js 4 (185)
+> **Total de leads de la marca en la ventana:** 3,159
+> **Modelos más pedidos (toda la marca):** E30 X Electrico (662), X200 (1.500 Kg) (262), Js 4 (183)
 > **Método de pago preferido:** Mabancoriano Roque Alonso (1)
-> **Ciudad:** Asunción (544), Ciudad del Este (232), San Lorenzo (164)
-> **Interés de compra:** inmediatamente (184), en_2–3_meses (154), en_1_mes (125)
+> **Ciudad:** Asunción (540), Ciudad del Este (227), San Lorenzo (162)
+> **Interés de compra:** inmediatamente (183), en_2–3_meses (159), en_1_mes (126)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — JAC (90 días)
 
-> **Leads:** 4,061 → **convertidos:** 161 (4.0%)
-> **Por canal:** Meta madre 3,153, Meta asesores 842, Otros canales 66
-> **Deals:** 253 — ganados 9, perdidos 51, en proceso 193 (win rate 15.0%)
+> **Leads:** 4,043 → **convertidos:** 167 (4.1%)
+> **Por canal:** Meta madre 3,125, Meta asesores 851, Otros canales 67
+> **Deals:** 261 — ganados 9, perdidos 54, en proceso 198 (win rate 14.3%)
 > **Monto ganado:** USD 265,430 · ticket promedio USD 29,492
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 
@@ -247,7 +247,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-26 06:48*
+*Generado el 2026-11-28 06:41*
 
 ## 🔗 Contenido Relacionado
 

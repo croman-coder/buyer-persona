@@ -17,6 +17,18 @@ Relacionado: [[⚔️ Benchmark Competitivo]] · [[⚔️ Battle Cards Modelo vs
 
 ## 2026-11
 
+- **27/11 16:45** · Hyundai Paraguay (competencia) — modelo nuevo en la web: Hyundai Ioniq
+
+- **26/11 16:30** · GWM Paraguay (propio) — modelo nuevo en la web: GWM Ora
+- **26/11 16:30** · GWM Paraguay (propio) — GWM Haval H6: USD 30.990 → USD 19.780 (-36.2%)
+- **26/11 16:30** · GWM Paraguay (propio) — GWM Haval H7: USD 35.990 → USD 19.780 (-45.0%)
+- **26/11 16:30** · GWM Paraguay (propio) — precio publicado GWM Haval H9: USD 19.780
+- **26/11 16:30** · GWM Paraguay (propio) — precio publicado GWM Ora: USD 19.780
+- **26/11 16:30** · GWM Paraguay (propio) — GWM Poer: USD 29.990 → USD 19.780 (-34.0%)
+- **26/11 16:30** · GWM Paraguay (propio) — GWM Tank 300: USD 39.990 → USD 19.780 (-50.5%)
+- **26/11 16:30** · GWM Paraguay (propio) — GWM Tank 500: USD 49.990 → USD 19.780 (-60.4%)
+- **26/11 16:30** · GWM Paraguay (propio) — GWM Haval Jolion: USD 20.990 → USD 19.780 (-5.8%)
+
 - **23/11 21:53** · Leapmotor Paraguay (propio) — modelo nuevo en la web: Leapmotor C10, Leapmotor C16, Leapmotor T03
 
 - **23/11 15:50** · Leapmotor Paraguay (propio) — ya no lista: Leapmotor C10, Leapmotor C16, Leapmotor T03

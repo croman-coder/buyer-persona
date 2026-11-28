@@ -1,7 +1,7 @@
 ---
 type: moc-marca
 marca: Mitsubishi
-created: 2026-11-26
+created: 2026-11-28
 tags:
   - moc
   - marca/mitsubishi
@@ -9,36 +9,36 @@ tags:
 
 # 🚗 Mitsubishi
 
-> Generado el **2026-11-26 06:48** · 7 modelos con persona propia.
+> Generado el **2026-11-28 06:41** · 7 modelos con persona propia.
 
 ## 👤 Comprador de la marca
 
 - [[Comprador Mitsubishi]]
-- **Inversión Meta:** ~USD 3,096/mes · CPL USD 2.9 · 3,204 leads en la ventana
+- **Inversión Meta:** ~USD 3,103/mes · CPL USD 2.91 · 3,204 leads en la ventana
 - **Públicos:** 95.5% de 22 adsets activos a público frío
 
 ## 👥 Quién mira y quién decide
 
-- En Meta, ellas son el 27,2 % de los clics y contactan igual que ellos con el mismo anuncio (1,00×).
+- En Meta, ellas son el 27,0 % de los clics y contactan igual que ellos con el mismo anuncio (1,00×).
 - **Qué hacer en Meta Ads y cómo leerlo:** [[👥 Quién mira y quién decide — Mitsubishi]]
 
 ## 🎬 Materiales que mejor funcionan
 
 - Para la próxima pauta de formularios: **imagen (gráfica)**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar el video para seguir comparando.
-- **Formularios — formato:** **La imagen (gráfica)** trae el lead más barato: 16 % menos que el video en campañas comparables (marca · volumen: USD 2,61 contra USD 3,09; asesores · volumen: USD 1,59 contra USD 2,15; base: 5.101 leads). Se repite: ganó en 5 de 5 meses.
-- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Stories USD 2,68 · Feed USD 2,70 · Reels USD 2,98).
-- **Formularios — duración del video:** Los videos de 16 a 30 s y los videos de hasta 15 s cuestan parecido en campañas comparables (marca · volumen: USD 2,85 y USD 3,23 por lead): menos de 15 % de diferencia no alcanza para elegir.
+- **Formularios — formato:** **La imagen (gráfica)** trae el lead más barato: 17 % menos que el video en campañas comparables (marca · volumen: USD 2,60 contra USD 3,10; asesores · volumen: USD 1,53 contra USD 2,12; base: 5.162 leads). Se repite: ganó en 5 de 5 meses.
+- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Feed USD 2,68 · Stories USD 2,69 · Reels USD 2,97).
+- **Formularios — duración del video:** Los videos de 16 a 30 s y los videos de hasta 15 s cuestan parecido en campañas comparables (marca · volumen: USD 2,87 y USD 3,24 por lead): menos de 15 % de diferencia no alcanza para elegir.
 - **Formato, ubicación, duración, mes a mes y mejores anuncios:** [[🎬 Materiales que funcionan — Mitsubishi]]
 
 ## 🚘 Modelos
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[Mitsubishi L200]] | 25-34 | Masculino 80.7% | modelo | 190 | 125 | ⚖️ equilibrado | USD 2,087 |
-| [[Mitsubishi Montero Sport]] | 65+ | Masculino 69.7% | modelo | 66 | 86 | ⚖️ equilibrado | USD 725 |
-| [[Mitsubishi Eclipse Cross]] | 65+ | Masculino 56.7% | modelo | 17 | 48 | 🔴 sobre-pautado | USD 186 |
+| [[Mitsubishi L200]] | 25-34 | Masculino 80.6% | modelo | 190 | 125 | ⚖️ equilibrado | USD 2,091 |
+| [[Mitsubishi Montero Sport]] | 65+ | Masculino 69.8% | modelo | 66 | 86 | ⚖️ equilibrado | USD 726 |
+| [[Mitsubishi Eclipse Cross]] | 65+ | Masculino 56.0% | modelo | 17 | 48 | 🔴 sobre-pautado | USD 186 |
 | [[Mitsubishi Outlander]] | 45-54 | Masculino 81.3% | modelo | 6 | 26 | 🔴 sobre-pautado | USD 65 |
-| [[Mitsubishi Destinator]] | 35-44 | Masculino 86.7% | modelo | 3 | 20 | 🔴 sobre-pautado | USD 34 |
+| [[Mitsubishi Destinator]] | 35-44 | Masculino 87.1% | modelo | 3 | 20 | 🔴 sobre-pautado | USD 34 |
 | [[Mitsubishi Asx]] | 65+ | Masculino 75.3% | marca | 74 | 0 | ⚖️ equilibrado | — |
 | [[Mitsubishi Mirage]] | 65+ | Masculino 75.3% | marca | 50 | 14 | ⚖️ equilibrado | — |
 

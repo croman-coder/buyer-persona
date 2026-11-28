@@ -1,7 +1,7 @@
 ---
 type: moc-marca
 marca: GWM
-created: 2026-11-26
+created: 2026-11-28
 tags:
   - moc
   - marca/gwm
@@ -9,42 +9,42 @@ tags:
 
 # 🚗 GWM
 
-> Generado el **2026-11-26 06:48** · 10 modelos con persona propia.
+> Generado el **2026-11-28 06:41** · 10 modelos con persona propia.
 
 ## 👤 Comprador de la marca
 
 - [[Comprador GWM]]
-- **Inversión Meta:** ~USD 4,170/mes · CPL USD 2.15 · 5,810 leads en la ventana
-- **Públicos:** 100.0% de 100 adsets activos a público frío
+- **Inversión Meta:** ~USD 4,210/mes · CPL USD 2.16 · 5,849 leads en la ventana
+- **Públicos:** 100.0% de 101 adsets activos a público frío
 
 ## 👥 Quién mira y quién decide
 
-- En Meta, ellas son el 28,8 % de los clics y contactan igual que ellos con el mismo anuncio (0,99×).
+- En Meta, ellas son el 28,8 % de los clics y contactan igual que ellos con el mismo anuncio (1,00×).
 - El 35,0 % de las compras a cliente final las factura una empresa.
 - **Qué hacer en Meta Ads y cómo leerlo:** [[👥 Quién mira y quién decide — GWM]]
 
 ## 🎬 Materiales que mejor funcionan
 
 - En formularios, la imagen (gráfica) y el video no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto.
-- **Formularios — formato:** La imagen (gráfica) y el video cuestan parecido en campañas comparables (asesores · volumen: USD 1,54 y USD 1,57; marca · calidad: USD 2,89 y USD 3,32; asesores · calidad: USD 2,32 y USD 3,09 por lead): menos de 15 % de diferencia no alcanza para elegir.
-- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Stories USD 2,15 · Feed USD 2,24 · Reels USD 2,26).
-- **Formularios — duración del video:** Los videos de 31 a 60 s y los videos de 16 a 30 s cuestan parecido en campañas comparables (asesores · volumen: USD 1,53 y USD 1,57; marca · calidad: USD 2,90 y USD 3,06 por lead): menos de 15 % de diferencia no alcanza para elegir.
+- **Formularios — formato:** La imagen (gráfica) y el video cuestan parecido en campañas comparables (asesores · volumen: USD 1,55 y USD 1,57; marca · calidad: USD 2,90 y USD 3,32; asesores · calidad: USD 2,32 y USD 3,10 por lead): menos de 15 % de diferencia no alcanza para elegir.
+- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Stories USD 2,15 · Feed USD 2,25 · Reels USD 2,27).
+- **Formularios — duración del video:** Los videos de 31 a 60 s y los videos de 16 a 30 s cuestan parecido en campañas comparables (asesores · volumen: USD 1,53 y USD 1,58; marca · calidad: USD 2,90 y USD 3,07 por lead): menos de 15 % de diferencia no alcanza para elegir.
 - **Formato, ubicación, duración, mes a mes y mejores anuncios:** [[🎬 Materiales que funcionan — GWM]]
 
 ## 🚘 Modelos
 
 | Nota | Edad | Género | Demo | Ventas 12m | Anuncios | Brecha | Presup. sugerido/mes |
 |---|---|---|---|---|---|---|---|
-| [[GWM Haval H6]] | 35-44 | Masculino 73.1% | modelo | 295 | 196 | ⚖️ equilibrado | USD 1,414 |
-| [[GWM Haval Jolion]] | 35-44 | Masculino 80.4% | modelo | 193 | 171 | ⚖️ equilibrado | USD 926 |
-| [[GWM Poer]] | 35-44 | Masculino 82.6% | modelo | 101 | 114 | ⚖️ equilibrado | USD 484 |
-| [[GWM Tank 400]] | 35-44 | Masculino 82.7% | modelo | 95 | 100 | ⚖️ equilibrado | USD 455 |
-| [[GWM Haval H9]] | 65+ | Masculino 68.8% | modelo | 70 | 49 | ⚖️ equilibrado | USD 334 |
-| [[GWM Wingle]] | 35-44 | Masculino 77.3% | marca | 44 | 12 | 🟢 sub-pautado | USD 213 |
-| [[GWM Tank 300]] | 35-44 | Masculino 77.3% | marca | 34 | 38 | ⚖️ equilibrado | USD 163 |
-| [[GWM Tank 500]] | 35-44 | Masculino 77.3% | marca | 19 | 10 | ⚖️ equilibrado | USD 92 |
-| [[GWM Haval H7]] | 65+ | Masculino 69.3% | modelo | 13 | 57 | 🔴 sobre-pautado | USD 63 |
-| [[GWM Ora]] | 35-44 | Masculino 79.9% | modelo | 6 | 53 | 🔴 sobre-pautado | USD 29 |
+| [[GWM Haval H6]] | 35-44 | Masculino 73.5% | modelo | 295 | 196 | ⚖️ equilibrado | USD 1,427 |
+| [[GWM Haval Jolion]] | 35-44 | Masculino 80.2% | modelo | 193 | 171 | ⚖️ equilibrado | USD 935 |
+| [[GWM Poer]] | 35-44 | Masculino 82.4% | modelo | 101 | 116 | ⚖️ equilibrado | USD 488 |
+| [[GWM Tank 400]] | 35-44 | Masculino 82.3% | modelo | 95 | 100 | ⚖️ equilibrado | USD 459 |
+| [[GWM Haval H9]] | 65+ | Masculino 68.6% | modelo | 70 | 49 | ⚖️ equilibrado | USD 337 |
+| [[GWM Wingle]] | 35-44 | Masculino 77.2% | marca | 44 | 12 | 🟢 sub-pautado | USD 215 |
+| [[GWM Tank 300]] | 35-44 | Masculino 77.2% | marca | 34 | 38 | ⚖️ equilibrado | USD 164 |
+| [[GWM Tank 500]] | 35-44 | Masculino 77.2% | marca | 19 | 10 | ⚖️ equilibrado | USD 93 |
+| [[GWM Haval H7]] | 65+ | Masculino 69.0% | modelo | 13 | 61 | 🔴 sobre-pautado | USD 63 |
+| [[GWM Ora]] | 35-44 | Masculino 79.7% | modelo | 6 | 53 | 🔴 sobre-pautado | USD 29 |
 
 _Demo = de dónde sale edad/género: **modelo** (anuncios propios del modelo) o **marca** (heredado, pocos clics propios). Brecha: 🟢 sub-pautado = vende más de lo que se pauta, 🔴 sobre-pautado, 🆕 lanzamiento sin ventas en el ERP aún._
 

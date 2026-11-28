@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: Renault
-periodo_meta: 2026-08-28 a 2026-11-26
-created: 2026-11-26
+periodo_meta: 2026-08-30 a 2026-11-28
+created: 2026-11-28
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,7 +12,7 @@ tags:
 # 👥 Quién mira y quién decide — Renault
 
 > [!summary] En una línea
-> En Meta, ellas son el 24,5 % de los clics y contactan igual que ellos con el mismo anuncio (1,07×). El 39,6 % de las compras a cliente final las factura una empresa. En el 1,5 % de los chats el cliente nombra a otra persona.
+> En Meta, ellas son el 23,9 % de los clics y contactan igual que ellos con el mismo anuncio (1,06×). El 39,6 % de las compras a cliente final las factura una empresa. En el 1,5 % de los chats el cliente nombra a otra persona.
 
 > [!tip] 🎯 Qué hacer en Meta Ads
 > 1. **Una pieza para quien compra a nombre de su empresa** — «Para tu empresa». Detalle en la sección 5.
@@ -27,23 +27,23 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-30** al **2026-11-28**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **Renault** | 24,5 % | 25,4 % | **1,07×** | 25 (ellas menos en 9) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renault Koleos|Renault Koleos]] | 29,1 % | 30,4 % | 1,15× | 9 (ellas menos en 5) | Las que miran, contactan más que ellos |
-| [[Renault Master|Renault Master]] | 22,1 % | 20,3 % | 0,94× | 5 (ellas menos en 2) | Sin diferencia: ellas y ellos contactan igual |
-| [[Renault Oroch|Renault Oroch]] | 15,3 % | 18,2 % | 1,14× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
+| **Renault** | 23,9 % | 24,5 % | **1,06×** | 24 (ellas menos en 10) | Sin diferencia: ellas y ellos contactan igual |
+| [[Renault Koleos|Renault Koleos]] | 27,8 % | 29,2 % | 1,15× | 8 (ellas menos en 4) | Las que miran, contactan más que ellos |
+| [[Renault Master|Renault Master]] | 22,2 % | 20,3 % | 0,94× | 5 (ellas menos en 2) | Sin diferencia: ellas y ellos contactan igual |
+| [[Renault Oroch|Renault Oroch]] | 15,0 % | 15,7 % | 0,94× | 2 (ellas menos en 1) | Sin diferencia: ellas y ellos contactan igual |
 | [[Renault Boreal|Renault Boreal]] | 18,6 % | 22,4 % | 1,16× | 2 (ellas menos en 0) | Las que miran, contactan más que ellos |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 22,1 % | 15,1 % | 19,5 % | 20,7 % | 17,8 % | 11,8 % |
+| 22,1 % | 15,0 % | 19,4 % | 20,5 % | 17,6 % | 11,8 % |
 
-Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,91×).
+Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,92×).
 
 ## 2. ¿Qué le interesa a cada uno?
 
@@ -55,7 +55,7 @@ Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema su
 |---|---|---|---|---|
 | Renault Master | Seguridad y asistencias a la conducción | 22,1 % | +6,9 | 2.170 (12) |
 
-**Lo que menos las atrae** (evitarlo en la pieza para ellas): Renault Master: seguridad y asistencias a la conducción (-7,0); Renault Koleos: financiación en cuotas (-6,4).
+**Lo que menos las atrae** (evitarlo en la pieza para ellas): Renault Master: seguridad y asistencias a la conducción (-7,0); Renault Koleos: financiación en cuotas (-5,9).
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -111,9 +111,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-30 a 2026-11-28, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: ventas a cliente final, 2025-09-11 a 2026-09-11.
 - Chats: Messenger e Instagram, lectura semanal (2026-11-23).
-- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Generado el 2026-11-28 06:41 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[Renault|Volver a Renault]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

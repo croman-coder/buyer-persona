@@ -1,12 +1,12 @@
 ---
 estado: activo
-firma: 09a0a4db2406c09d8c12e563ea0c580369d80bab2c1278d4d46d5af2647c19ed
+firma: 1770c300ef9a90d20f867be7ca676c40e77c2b9c9859a76a132ea05064529d62
 git_rama: feat/panel-carpetas
 git_remoto: git@github.com:croman-coder/agencia-ia.git
 git_sin_subir: 3
-git_ultimo_commit: '2026-11-24 69d1f41 feat(ia): respaldo con el LLM local de la DGX
-  cuando Claude no tiene saldo (tareas cortas de solo texto) y el pedido muestra lo
-  que se pidió, también si no se pudo armar'
+git_ultimo_commit: '2026-11-26 f4a33b2 feat(brand-center): «Subir fotos»: diseño y
+  el líder suben PNG o JPG de a varias a cualquier modelo activo (entran pendientes,
+  sin ubicación ni datos de la cámara)'
 hijos: []
 nombre: AGENCIA IA
 resumen: Espacio para producción y aprobación de material de marketing mediante IA
@@ -21,7 +21,7 @@ stack:
 - git
 - node
 tipo: proyecto
-ultima_actividad: '2026-11-24'
+ultima_actividad: '2026-11-27'
 ---
 
 <!-- hermes:inicio -->
@@ -30,10 +30,10 @@ ultima_actividad: '2026-11-24'
 | Campo | Valor |
 | --- | --- |
 | Estado | activo |
-| Última actividad | 2026-11-24 |
+| Última actividad | 2026-11-27 |
 | Stack | docker, git, node |
 | Rama | feat/panel-carpetas |
-| Último commit | 2026-11-24 69d1f41 feat(ia): respaldo con el LLM local de la DGX cuando Claude no tiene saldo (tareas cortas de solo texto) y el pedido muestra lo que se pidió, también si no se pudo armar |
+| Último commit | 2026-11-26 f4a33b2 feat(brand-center): «Subir fotos»: diseño y el líder suben PNG o JPG de a varias a cualquier modelo activo (entran pendientes, sin ubicación ni datos de la cámara) |
 | Sin subir | 3 |
 | Ruta | `/home/croman/Escritorio/AGENCIA IA` |
 <!-- hermes:fin -->

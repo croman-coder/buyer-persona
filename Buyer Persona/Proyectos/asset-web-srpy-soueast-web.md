@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 639cc37648b4d4f2887344594a23fa4815ff058d41a41b2de4ea22cb1f10e7bb
+firma: 232f1e64b9ac44f0a9f1c729e72366d2f0c12477afc6a697c77e3f4d15f7c6af
 git_rama: main
 git_remoto: https://github.com/croman-coder/soueastweb.git
 git_sin_subir: 0

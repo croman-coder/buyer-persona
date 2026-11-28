@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 60dcef146f3bd164e693ad0b723e105127ae99331f0c2f2fbc951820290bf5fc
+firma: f59e15d63ed78518290cfdd95b56530845803827a4b2f8c464fc6f116b3e4215
 git_rama: master
 git_remoto: https://github.com/fercorrea777/Santa-Rosa-Advisor
 git_sin_subir: 2

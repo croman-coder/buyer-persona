@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: Zeekr
-periodo_meta: 2026-08-28 a 2026-11-26
-created: 2026-11-26
+periodo_meta: 2026-08-30 a 2026-11-28
+created: 2026-11-28
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,10 +12,10 @@ tags:
 # 👥 Quién mira y quién decide — Zeekr
 
 > [!summary] En una línea
-> En Meta, ellas son el 37,9 % de los clics pero, viendo el mismo anuncio, contactan 0,86× lo que ellos (menos en 5 de 5 conjuntos): **ella investiga y él da el paso**. En el 0,0 % de los chats el cliente nombra a otra persona.
+> En Meta, ellas son el 37,9 % de los clics pero, viendo el mismo anuncio, contactan 0,87× lo que ellos (menos en 5 de 5 conjuntos): **ella investiga y él da el paso**. En el 0,0 % de los chats el cliente nombra a otra persona.
 
 > [!tip] 🎯 Qué hacer en Meta Ads
-> 1. **Una pieza para quien acompaña la decisión** — «Menos gasto todos los meses». Detalle en la sección 5.
+> 1. **Una pieza para quien acompaña la decisión** — «Vengan a probarla juntos». Detalle en la sección 5.
 
 > [!question]- Cómo leer esta nota (abrir)
 > - **El Buyer Persona describe a quien compra. Esta nota agrega a los otros papeles**: quien investiga o influye, quien da el paso (deja el contacto) y quien paga.
@@ -27,37 +27,25 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-30** al **2026-11-28**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **Zeekr** | 37,9 % | 34,0 % | **0,86×** | 5 (ellas menos en 5) | Ellas miran y el contacto lo deja él |
-| [[Zeekr 7X|Zeekr 7X]] | 39,9 % | 36,6 % | 0,85× | 2 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
-| [[Zeekr 001|Zeekr 001]] | 33,4 % | 30,5 % | 0,85× | 3 (ellas menos en 3) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| **Zeekr** | 37,9 % | 34,6 % | **0,87×** | 5 (ellas menos en 5) | Ellas miran y el contacto lo deja él |
+| [[Zeekr 7X|Zeekr 7X]] | 40,2 % | 37,7 % | 0,88× | 2 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| [[Zeekr 001|Zeekr 001]] | 33,1 % | 30,2 % | 0,86× | 3 (ellas menos en 3) | Misma tendencia, con pocos conjuntos para confirmarlo |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 12,3 % | 13,3 % | 15,6 % | 15,8 % | 14,1 % | 13,1 % |
+| 12,2 % | 13,2 % | 15,6 % | 15,8 % | 14,1 % | 13,2 % |
 
-Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,86×).
+Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,87×).
 
 ## 2. ¿Qué le interesa a cada uno?
 
-Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema suma 10 puntos de mujeres (o de mayores de 55) sobre lo normal del modelo. Clics y cantidad de anuncios entre paréntesis.
-
-**Lo que más atrae a las mujeres** → el tema para la pieza de quien acompaña:
-
-| Modelo | Tema del anuncio | Mujeres en los clics | Sobre el modelo | Clics (anuncios) |
-|---|---|---|---|---|
-| Zeekr 7X | Autos eléctricos y ahorro de combustible | 44,2 % | +9,5 | 6.260 (11) |
-
-**Lo que más atrae a los mayores de 55:**
-
-| Modelo | Tema del anuncio | 55+ en los clics | Sobre el modelo | Clics (anuncios) |
-|---|---|---|---|---|
-| Zeekr 7X | Autos eléctricos y ahorro de combustible | 65,1 % | +7,6 | 6.260 (11) |
+_Ningún tema se aparta lo suficiente del promedio con anuncios variados._
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -75,14 +63,12 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ### 5.1 Una pieza para quien acompaña la decisión
 
-**Por qué:** Ellas son el 37,9 % de los clics, pero con el mismo anuncio contactan 0,86× lo que ellos (menos en 5 de 5 conjuntos): ella investiga y él da el paso. El tema **autos eléctricos y ahorro de combustible** es el que más las atrae: en Zeekr 7X suma 10 puntos de mujeres sobre el promedio del modelo (hasta 44,2 %).
-
-**Modelos donde más pesa:** Zeekr 7X
+**Por qué:** Ellas son el 37,9 % de los clics, pero con el mismo anuncio contactan 0,87× lo que ellos (menos en 5 de 5 conjuntos): ella investiga y él da el paso.
 
 **La pieza (texto base, ajustar al tono de la marca):**
 
-> **Menos gasto todos los meses**
-> El ahorro en combustible se nota en el presupuesto de la casa.
+> **Vengan a probarla juntos**
+> Agendá una prueba de manejo para los dos: manejala, sentila en el día a día y decidan juntos.
 
 **Dónde ponerla:** Como un anuncio más dentro del conjunto que ya funciona, con el mismo formulario o WhatsApp. Sin cortar por género ni por edad: con Advantage+ Meta se la muestra a quien responde. No usar la edad sugerida: en Renew dejó sin entrega a las campañas (23-09-2026).
 
@@ -101,9 +87,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-30 a 2026-11-28, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: sin datos suficientes.
 - Chats: Messenger e Instagram, lectura semanal (2026-11-23).
-- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Generado el 2026-11-28 06:41 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[Zeekr|Volver a Zeekr]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

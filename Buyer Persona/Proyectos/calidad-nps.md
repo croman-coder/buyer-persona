@@ -1,8 +1,8 @@
 ---
 estado: dormido
-firma: 37806bb6005d63c5df3d382aa6414cdffe14069714e4d9ded7e10a1e0ba7b302
+firma: 40c7842060721ca12116530a72ff0ab533ad9f7a5f95feb1f7641cf22605d319
 git_rama: master
-git_remoto: null
+git_remoto: https://github.com/croman-coder/calidad-nps.git
 git_sin_subir: 10
 git_ultimo_commit: '2026-05-19 5477d84 refactor(api): re-export shared domain types,
   adapt SurveyState shape'

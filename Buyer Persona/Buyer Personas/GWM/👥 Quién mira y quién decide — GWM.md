@@ -1,8 +1,8 @@
 ---
 type: centro-de-compra
 marca: GWM
-periodo_meta: 2026-08-28 a 2026-11-26
-created: 2026-11-26
+periodo_meta: 2026-08-30 a 2026-11-28
+created: 2026-11-28
 tags:
   - centro-de-compra
   - meta-ads
@@ -12,7 +12,7 @@ tags:
 # 👥 Quién mira y quién decide — GWM
 
 > [!summary] En una línea
-> En Meta, ellas son el 28,8 % de los clics y contactan igual que ellos con el mismo anuncio (0,99×). El 35,0 % de las compras a cliente final las factura una empresa.
+> En Meta, ellas son el 28,8 % de los clics y contactan igual que ellos con el mismo anuncio (1,00×). El 35,0 % de las compras a cliente final las factura una empresa.
 
 > [!tip] 🎯 Qué hacer en Meta Ads
 > 1. **Una pieza para quien acompaña la decisión** — «Vengan a probarla juntos». Detalle en la sección 5.
@@ -28,24 +28,24 @@ tags:
 
 ## 1. ¿Quién mira y quién da el paso?
 
-Meta del **2026-08-28** al **2026-11-26**. Se excluyen los conjuntos apuntados a un solo género.
+Meta del **2026-08-30** al **2026-11-28**. Se excluyen los conjuntos apuntados a un solo género.
 
 | | Mujeres en los clics | Mujeres en los contactos | Ellas vs. ellos, mismo anuncio | Conjuntos comparados | Lectura |
 |---|---|---|---|---|---|
-| **GWM** | 28,8 % | 22,9 % | **0,99×** | 40 (ellas menos en 19) | Sin diferencia: ellas y ellos contactan igual |
-| [[GWM Haval Jolion|GWM Haval Jolion]] | 22,6 % | 19,6 % | 1,04× | 14 (ellas menos en 8) | Sin diferencia: ellas y ellos contactan igual |
-| [[GWM Tank 400|GWM Tank 400]] | 26,3 % | 17,2 % | 0,77× | 7 (ellas menos en 5) | Ellas miran y el contacto lo deja él |
-| [[GWM Haval H7|GWM Haval H7]] | 32,8 % | 30,7 % | 0,98× | 10 (ellas menos en 3) | Sin diferencia: ellas y ellos contactan igual |
-| [[GWM Haval H9|GWM Haval H9]] | 34,2 % | 31,2 % | 1,10× | 4 (ellas menos en 2) | Las que miran, contactan más que ellos |
-| [[GWM Haval H6|GWM Haval H6]] | 40,2 % | 26,9 % | 0,93× | 7 (ellas menos en 5) | Sin diferencia: ellas y ellos contactan igual |
-| [[GWM Ora|GWM Ora]] | 20,0 % | 20,1 % | 1,08× | 3 (ellas menos en 1) | Sin diferencia: ellas y ellos contactan igual |
-| [[GWM Poer|GWM Poer]] | 34,8 % | 22,2 % | 0,65× | 3 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| **GWM** | 28,8 % | 23,0 % | **1,00×** | 40 (ellas menos en 17) | Sin diferencia: ellas y ellos contactan igual |
+| [[GWM Haval Jolion|GWM Haval Jolion]] | 22,7 % | 19,8 % | 1,05× | 14 (ellas menos en 7) | Sin diferencia: ellas y ellos contactan igual |
+| [[GWM Tank 400|GWM Tank 400]] | 26,6 % | 17,7 % | 0,79× | 7 (ellas menos en 5) | Ellas miran y el contacto lo deja él |
+| [[GWM Haval H7|GWM Haval H7]] | 32,9 % | 31,0 % | 1,00× | 10 (ellas menos en 2) | Sin diferencia: ellas y ellos contactan igual |
+| [[GWM Haval H9|GWM Haval H9]] | 34,2 % | 31,4 % | 1,11× | 4 (ellas menos en 1) | Las que miran, contactan más que ellos |
+| [[GWM Haval H6|GWM Haval H6]] | 40,1 % | 26,5 % | 0,93× | 7 (ellas menos en 5) | Sin diferencia: ellas y ellos contactan igual |
+| [[GWM Poer|GWM Poer]] | 34,1 % | 22,3 % | 0,73× | 3 (ellas menos en 2) | Misma tendencia, con pocos conjuntos para confirmarlo |
+| [[GWM Ora|GWM Ora]] | 20,0 % | 20,3 % | 1,09× | 3 (ellas menos en 1) | Las que miran, contactan más que ellos |
 
 **Por edad** — de cada 100 clics, cuántos terminan en contacto:
 
 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 |---|---|---|---|---|---|
-| 11,4 % | 10,7 % | 12,5 % | 12,3 % | 11,3 % | 9,2 % |
+| 11,2 % | 10,6 % | 12,5 % | 12,2 % | 11,1 % | 9,2 % |
 
 Los mayores de 55 contactan parecido al resto con el mismo anuncio (0,85×).
 
@@ -57,26 +57,27 @@ Cada tema se compara con el **promedio del mismo modelo**: «+10» = ese tema su
 
 | Modelo | Tema del anuncio | Mujeres en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| GWM Haval H9 | Probar antes de comprar (test drive) | 48,1 % | +16,3 | 7.666 (9) |
-| GWM Poer | Diseño y estatus | 42,2 % | +13,0 | 1.108 (8) |
-| GWM Tank 400 | Probar antes de comprar (test drive) | 35,9 % | +11,7 | 8.263 (10) |
-| GWM Haval H7 | Tecnología y conectividad | 35,7 % | +8,6 | 9.351 (18) |
-| GWM Haval H9 | Seguridad y asistencias a la conducción | 39,5 % | +7,7 | 10.924 (11) |
-| GWM Poer | Tecnología y conectividad | 34,2 % | +5,0 | 2.255 (13) |
-| GWM Haval Jolion | Tecnología y conectividad | 25,8 % | +4,6 | 13.813 (27) |
-| GWM Tank 400 | Autos eléctricos y ahorro de combustible | 28,8 % | +4,5 | 13.409 (20) |
+| GWM Haval H9 | Probar antes de comprar (test drive) | 47,8 % | +15,9 | 7.966 (9) |
+| GWM Tank 400 | Probar antes de comprar (test drive) | 36,2 % | +11,7 | 8.390 (9) |
+| GWM Poer | Diseño y estatus | 38,1 % | +9,3 | 1.255 (10) |
+| GWM Haval H7 | Tecnología y conectividad | 36,0 % | +8,6 | 9.853 (19) |
+| GWM Haval H9 | Seguridad y asistencias a la conducción | 39,5 % | +7,6 | 11.224 (11) |
+| GWM Poer | Tecnología y conectividad | 34,0 % | +5,3 | 2.225 (13) |
+| GWM Tank 400 | Autos eléctricos y ahorro de combustible | 29,2 % | +4,7 | 13.547 (19) |
+| GWM Haval Jolion | Tecnología y conectividad | 26,1 % | +4,7 | 14.020 (26) |
+| GWM Poer | Seguridad y asistencias a la conducción | 33,4 % | +4,7 | 1.490 (7) |
 
 **Lo que más atrae a los mayores de 55:**
 
 | Modelo | Tema del anuncio | 55+ en los clics | Sobre el modelo | Clics (anuncios) |
 |---|---|---|---|---|
-| GWM Haval H9 | Probar antes de comprar (test drive) | 66,1 % | +23,7 | 7.666 (9) |
-| GWM Tank 400 | Probar antes de comprar (test drive) | 46,8 % | +16,5 | 8.263 (10) |
-| GWM Haval H6 | Autos eléctricos y ahorro de combustible | 40,3 % | +11,8 | 1.430 (8) |
-| GWM Haval H9 | Seguridad y asistencias a la conducción | 53,7 % | +11,3 | 10.924 (11) |
-| GWM Haval H7 | Tecnología y conectividad | 57,2 % | +6,0 | 9.351 (18) |
+| GWM Haval H9 | Probar antes de comprar (test drive) | 65,6 % | +23,0 | 7.966 (9) |
+| GWM Tank 400 | Probar antes de comprar (test drive) | 48,3 % | +17,7 | 8.390 (9) |
+| GWM Haval H6 | Autos eléctricos y ahorro de combustible | 40,4 % | +11,9 | 1.417 (8) |
+| GWM Haval H9 | Seguridad y asistencias a la conducción | 53,7 % | +11,1 | 11.224 (11) |
+| GWM Haval H7 | Tecnología y conectividad | 56,9 % | +6,3 | 9.853 (19) |
 
-**Lo que menos las atrae** (evitarlo en la pieza para ellas): GWM Haval H7: diseño y estatus (-15,6); GWM Tank 400: familia y espacio (-13,3); GWM Tank 400: garantía y respaldo posventa (-12,7); GWM Tank 400: diseño y estatus (-11,9); GWM Tank 400: seguridad y asistencias a la conducción (-10,7); GWM Haval H7: garantía y respaldo posventa (-9,7).
+**Lo que menos las atrae** (evitarlo en la pieza para ellas): GWM Haval H7: diseño y estatus (-15,7); GWM Tank 400: familia y espacio (-13,7); GWM Tank 400: garantía y respaldo posventa (-12,9); GWM Tank 400: diseño y estatus (-12,4); GWM Tank 400: seguridad y asistencias a la conducción (-10,9); GWM Haval H7: familia y espacio (-10,1).
 
 ## 3. ¿Quién paga? Empresa o persona
 
@@ -108,7 +109,7 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ### 5.1 Una pieza para quien acompaña la decisión
 
-**Por qué:** Donde más se nota: GWM Tank 400 (0,77×). El tema **probar antes de comprar (test drive)** es el que más las atrae: en GWM Haval H9, GWM Tank 400 suma entre 12 y 16 puntos de mujeres sobre el promedio del modelo (hasta 48,1 %).
+**Por qué:** Donde más se nota: GWM Tank 400 (0,79×). El tema **probar antes de comprar (test drive)** es el que más las atrae: en GWM Haval H9, GWM Tank 400 suma entre 12 y 16 puntos de mujeres sobre el promedio del modelo (hasta 47,8 %).
 
 **Modelos donde más pesa:** GWM Haval H9, GWM Tank 400
 
@@ -149,9 +150,9 @@ _Es un piso: mucha gente no lo escribe. Sirve para ver **quién** aparece, más 
 
 ## Fuentes y período
 
-- Meta Ads: 2026-08-28 a 2026-11-26, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
+- Meta Ads: 2026-08-30 a 2026-11-28, a nivel anuncio × edad × género, con la segmentación de cada conjunto.
 - ERP: ventas a cliente final, 2025-09-11 a 2026-09-11.
 - Chats: Messenger e Instagram, lectura semanal (2026-11-23).
-- Generado el 2026-11-26 06:48 por el pipeline Buyer Persona (se actualiza solo cada mañana).
+- Generado el 2026-11-28 06:41 por el pipeline Buyer Persona (se actualiza solo cada mañana).
 
 ← [[GWM|Volver a GWM]] · [[📘 Manual Buyer Persona#👥 Quién mira y quién decide|Cómo se calcula]]

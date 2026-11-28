@@ -1,27 +1,22 @@
 ---
 type: monitor-competencia
-created: '2026-11-25'
+created: '2026-11-28'
 tags:
 - competencia
 - monitor
 - promociones
-last_scan: '2026-11-25 08:00'
+last_scan: '2026-11-28 08:00'
 ---
 
 # 📢 Promociones de la Competencia
 
-> [!info] Última actualización: **2026-11-25 08:00** · Próximo scan automático
+> [!info] Última actualización: **2026-11-28 08:00** · Próximo scan automático
 
 > [!warning] 🔴 = Cambio detectado en este scan · 🟢 = Sin cambios
 
-## 🚨 Cambios Detectados en Este Scan
+## ✅ Sin Cambios Detectados
 
-### ⚠️ Automaq (Peugeot/Citroën)
-
-**Marcas afectadas:** Peugeot, Citroën
-
-**Prioridad:** BAJA
-**URL:** [https://automaq.com.py](https://automaq.com.py)
+No se detectaron cambios en promociones, precios o modelos desde el último scan (2026-11-28 08:00).
 
 ---
 
@@ -40,7 +35,7 @@ last_scan: '2026-11-25 08:00'
 - `prueba de manejo`
 - `test drive`
 
-**Modelos mencionados:** Kicks, Patrol, Pathfinder, X-Trail, X-Trail E-Power, Qashqai, Kait, Frontier
+**Modelos mencionados:** Kicks, Kait, X-Trail E-Power, X-Trail, Qashqai, Pathfinder, Patrol, Frontier
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -77,7 +72,7 @@ last_scan: '2026-11-25 08:00'
 
 - `0km`
 
-**Modelos mencionados:** Montero, L200, Eclipse Cross, Triton
+**Modelos mencionados:** Triton, Montero, L200, Eclipse Cross
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -107,7 +102,7 @@ last_scan: '2026-11-25 08:00'
 - `0 km`
 - `test drive`
 
-**Modelos mencionados:** EV5, Soluto, Carnival, Picanto, K3, Sportage, Seltos, Carens, Tasman, Sonet, K2700, Sorento
+**Modelos mencionados:** Sportage, K2700, Tasman, Carens, Sonet, Sorento, Seltos, Picanto, Carnival, EV5, Soluto, K3
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -131,7 +126,7 @@ last_scan: '2026-11-25 08:00'
 **Marcas que compiten con:** Chery (SUV chino, compite con Jetour/Soueast)
 **URL:** [https://www.chery.com.py](https://www.chery.com.py)
 
-**Modelos mencionados:** T4 Pro, Himla, T2 Pro, M7, T7 Pro, T8 Pro
+**Modelos mencionados:** T4 Pro, T2 Pro, T8 Pro, T7 Pro, M7, Himla
 
 ---
 
@@ -145,7 +140,7 @@ last_scan: '2026-11-25 08:00'
 - `0km`
 - `test drive`
 
-**Modelos mencionados:** EX5, Starray, GX3, Coolray, Cityray
+**Modelos mencionados:** EX5, GX3, Coolray, Starray, Cityray
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -173,7 +168,7 @@ last_scan: '2026-11-25 08:00'
 
 - `exclusivo`
 
-**Modelos mencionados:** T-Cross, Amarok, Polo
+**Modelos mencionados:** T-Cross, Polo, Amarok
 
 <details><summary>📄 Headings de la página</summary>
 
@@ -215,7 +210,7 @@ last_scan: '2026-11-25 08:00'
 
 ---
 
-### 🔴 📌 Automaq (Peugeot/Citroën)
+### 🟢 📌 Automaq (Peugeot/Citroën)
 
 **Marcas que compiten con:** Peugeot, Citroën
 **URL:** [https://automaq.com.py](https://automaq.com.py)
@@ -273,8 +268,8 @@ last_scan: '2026-11-25 08:00'
 ## 📋 Resumen Ejecutivo
 
 - **Competidores monitoreados:** 9
-- **Con cambios detectados:** 1 🔴
-- **Sin cambios:** 8 🟢
+- **Con cambios detectados:** 0 🔴
+- **Sin cambios:** 9 🟢
 
 ## 🔗 Auditoría Meta Ads (verificar anuncios activos)
 
@@ -292,4 +287,4 @@ last_scan: '2026-11-25 08:00'
 - [[Buyer Personas MOC]]
 
 ---
-*Generado automáticamente el 2026-11-25 08:00 por monitor_competencia.py*
+*Generado automáticamente el 2026-11-28 08:00 por monitor_competencia.py*

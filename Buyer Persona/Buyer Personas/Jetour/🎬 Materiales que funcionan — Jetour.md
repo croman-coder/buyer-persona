@@ -1,8 +1,8 @@
 ---
 type: materiales-meta
 marca: Jetour
-periodo: 2026-06-01 a 2026-11-26
-created: 2026-11-26
+periodo: 2026-06-01 a 2026-11-28
+created: 2026-11-28
 tags:
   - meta-ads
   - materiales
@@ -12,17 +12,17 @@ tags:
 # 🎬 Materiales que funcionan — Jetour
 
 > [!info] De dónde sale
-> Todos los anuncios de Meta de Jetour de **jun a nov (al 26) (6 meses, del 2026-06-01 al 2026-11-26)**: 324 anuncios con gasto en 14 cuentas (la de la marca y las de los asesores), USD 25.929 de inversión. Se lee anuncio por anuncio de la API de Meta (formato, duración y tamaño de cada pieza, ubicación y resultados) y se cruza con las ventas del ERP. Se actualiza en cada corrida: **no editar a mano**.
+> Todos los anuncios de Meta de Jetour de **jun a nov (al 28) (6 meses, del 2026-06-01 al 2026-11-28)**: 324 anuncios con gasto en 14 cuentas (la de la marca y las de los asesores), USD 26.067 de inversión. Se lee anuncio por anuncio de la API de Meta (formato, duración y tamaño de cada pieza, ubicación y resultados) y se cruza con las ventas del ERP. Se actualiza en cada corrida: **no editar a mano**.
 
 ## ✅ Qué dice el historial
 
 > [!success] Para la próxima pauta de formularios: **imagen (gráfica)**, que trajo el lead más barato en campañas comparables y se repitió mes a mes. En el mismo conjunto, sumar el video para seguir comparando.
 
-- **Formularios — formato:** **La imagen (gráfica)** trae el lead más barato: 21 % menos que el video en campañas comparables (asesores · calidad: USD 0,97 contra USD 1,23; marca · volumen: USD 1,40 contra USD 1,62; asesores · volumen: USD 1,02 contra USD 1,62; base: 12.587 leads). Se repite: ganó en 5 de 5 meses.
-- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Feed USD 1,30 · Stories USD 1,48 · Reels USD 1,50).
-- **Formularios — duración del video:** **Los videos de más de 60 s** traen el lead más barato: 17 % menos que los videos de 31 a 60 s en campañas comparables (asesores · calidad: USD 0,88 contra USD 1,39; asesores · volumen: USD 1,69 contra USD 1,61; marca · volumen: USD 1,58 contra USD 1,69; base: 3.627 leads). Se repite: ganó en 4 de 5 meses.
-- **Formularios — imágenes con o sin versión vertical:** **Las imágenes sin versión vertical** traen el lead más barato: 41 % menos que las imágenes con versión vertical (9:16) en campañas comparables (marca · volumen: USD 0,57 contra USD 1,42; asesores · calidad: USD 0,93 contra USD 1,51; marca · calidad: USD 1,62 contra USD 1,72; base: 7.999 leads). Se repite: ganó en 4 de 4 meses.
-- **Formularios — videos con o sin versión vertical:** **Los videos con versión vertical (9:16)** traen el lead más barato: 25 % menos que los videos sin versión vertical en campañas comparables (asesores · calidad: USD 1,13 contra USD 1,74; asesores · volumen: USD 1,61 contra USD 1,82; base: 2.930 leads). Se repite: ganó en 5 de 5 meses.
+- **Formularios — formato:** **La imagen (gráfica)** trae el lead más barato: 21 % menos que el video en campañas comparables (asesores · calidad: USD 0,97 contra USD 1,23; marca · volumen: USD 1,40 contra USD 1,65; asesores · volumen: USD 1,03 contra USD 1,62; base: 12.677 leads). Se repite: ganó en 5 de 5 meses.
+- **Formularios — Reels, Stories o Feed:** cuesta parecido en las tres (Feed USD 1,29 · Stories USD 1,49 · Reels USD 1,50).
+- **Formularios — duración del video:** **Los videos de más de 60 s** traen el lead más barato: 17 % menos que los videos de 31 a 60 s en campañas comparables (asesores · calidad: USD 0,88 contra USD 1,39; asesores · volumen: USD 1,70 contra USD 1,60; marca · volumen: USD 1,59 contra USD 1,74; base: 3.649 leads). Se repite: ganó en 4 de 5 meses.
+- **Formularios — imágenes con o sin versión vertical:** **Las imágenes sin versión vertical** traen el lead más barato: 41 % menos que las imágenes con versión vertical (9:16) en campañas comparables (marca · volumen: USD 0,57 contra USD 1,42; asesores · calidad: USD 0,93 contra USD 1,51; marca · calidad: USD 1,62 contra USD 1,72; base: 8.064 leads). Se repite: ganó en 4 de 4 meses.
+- **Formularios — videos con o sin versión vertical:** **Los videos con versión vertical (9:16)** traen el lead más barato: 25 % menos que los videos sin versión vertical en campañas comparables (asesores · calidad: USD 1,13 contra USD 1,75; asesores · volumen: USD 1,61 contra USD 1,82; base: 2.942 leads). Se repite: ganó en 5 de 5 meses.
 - **Ventas:** todavía ninguna venta del ERP se pudo cruzar con los leads de formulario de los últimos 90 días (el ERP casi no trae teléfono ni mail): no se puede decir qué formato vende más.
 
 > [!tip] Cómo usarlo
@@ -30,7 +30,7 @@ tags:
 
 ## 📝 Formularios
 
-USD 24.395 de inversión, 17.121 leads, **USD 1,42 por lead** en promedio.
+USD 24.533 de inversión, 17.223 leads, **USD 1,42 por lead** en promedio.
 
 ### ¿Imagen, video o carrusel?
 
@@ -38,17 +38,17 @@ USD 24.395 de inversión, 17.121 leads, **USD 1,42 por lead** en promedio.
 
 | | Marca · volumen | Asesores · calidad | Marca · calidad | Asesores · volumen |
 |---|---|---|---|---|
-| **Imagen (gráfica)** | USD 1,40 (2.661) | USD 0,97 (2.646) | USD 1,69 (1.526) | USD 1,02 (1.166) |
-| **Video** | USD 1,62 (904) | USD 1,23 (1.662) | USD 1,90 (646) | USD 1,62 (1.376) |
-| **Carrusel** | USD 1,94 (1.454) | USD 0,90 (1.292) | USD 2,27 (794) | USD 1,55 (994) |
+| **Imagen (gráfica)** | USD 1,40 (2.689) | USD 0,97 (2.681) | USD 1,69 (1.526) | USD 1,03 (1.168) |
+| **Video** | USD 1,65 (917) | USD 1,23 (1.665) | USD 1,90 (646) | USD 1,62 (1.385) |
+| **Carrusel** | USD 1,94 (1.454) | USD 0,90 (1.292) | USD 2,27 (794) | USD 1,55 (1.006) |
 
 **Totales por formato** (mezclan contextos: sirven para ver volumen, CTR, retención y ventas).
 
 |  | Anuncios | Inversión | % inversión | Leads | Costo por lead | CTR | Leads cada 100 clics | Lo miran 3 s | Lo ven completo | Ventas (cruce ERP) | Ventas cada 100 leads |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **Imagen (gráfica)** | 86 | USD 10.078 | 41 % | 7.999 | **USD 1,26** | 1,56 % | 10,9 | — | — | 0 | 0,0 % |
-| **Video** | 110 | USD 6.979 | 29 % | 4.588 | **USD 1,52** | 2,04 % | 9,8 | 21,5 % | 10,3 % | 0 | 0,0 % |
-| **Carrusel** | 94 | USD 7.338 | 30 % | 4.534 | **USD 1,62** | 1,55 % | 8,4 | — | — | 0 | 0,0 % |
+| **Imagen (gráfica)** | 86 | USD 10.150 | 41 % | 8.064 | **USD 1,26** | 1,55 % | 10,9 | — | — | 0 | 0,0 % |
+| **Video** | 110 | USD 7.035 | 29 % | 4.613 | **USD 1,53** | 2,04 % | 9,8 | 21,5 % | 10,3 % | 0 | 0,0 % |
+| **Carrusel** | 94 | USD 7.349 | 30 % | 4.546 | **USD 1,62** | 1,55 % | 8,4 | — | — | 0 | 0,0 % |
 
 ### ¿Reels, Stories o Feed?
 
@@ -56,13 +56,13 @@ Cada anuncio sale en todas las ubicaciones a la vez, así que acá se comparan l
 
 |  | Anuncios | Inversión | % inversión | Leads | Costo por lead | CTR | Leads cada 100 clics |
 |---|---|---|---|---|---|---|---|
-| **Feed** | 286 | USD 7.889 | 32 % | 6.085 | **USD 1,30** | 1,45 % | 10,4 |
-| **Reels** | 290 | USD 6.379 | 26 % | 4.258 | **USD 1,50** | 1,31 % | 11,4 |
-| **Stories** | 279 | USD 6.998 | 29 % | 4.718 | **USD 1,48** | 1,90 % | 11,2 |
+| **Feed** | 286 | USD 7.944 | 32 % | 6.144 | **USD 1,29** | 1,45 % | 10,4 |
+| **Reels** | 290 | USD 6.413 | 26 % | 4.275 | **USD 1,50** | 1,31 % | 11,4 |
+| **Stories** | 279 | USD 7.046 | 29 % | 4.744 | **USD 1,49** | 1,91 % | 11,2 |
 | **Estados de WhatsApp** _(poca muestra)_ | 3 | USD 0,69 | 0 % | 0 | — | 0,58 % | 0,0 |
-| **Banner sobre Reels y videos** | 142 | USD 361 | 2 % | 257 | **USD 1,40** | 1,21 % | 5,0 |
-| **Marketplace y búsqueda** | 103 | USD 539 | 2 % | 421 | **USD 1,28** | 0,97 % | 5,8 |
-| **Audience Network (otras apps)** | 64 | USD 2.048 | 8 % | 1.294 | **USD 1,58** | 16,61 % | 6,0 |
+| **Banner sobre Reels y videos** | 142 | USD 362 | 2 % | 257 | **USD 1,41** | 1,21 % | 5,0 |
+| **Marketplace y búsqueda** | 103 | USD 540 | 2 % | 421 | **USD 1,28** | 0,97 % | 5,8 |
+| **Audience Network (otras apps)** | 64 | USD 2.048 | 8 % | 1.294 | **USD 1,58** | 16,59 % | 6,0 |
 | **Otras** | 94 | USD 181 | 1 % | 86 | **USD 2,10** | 2,68 % | 4,6 |
 
 **Costo por lead de cada formato en cada ubicación** (solo combinaciones con 20 leads o más):
@@ -70,7 +70,7 @@ Cada anuncio sale en todas las ubicaciones a la vez, así que acá se comparan l
 | Formato | Feed | Reels | Stories |
 |---|---|---|---|
 | Imagen (gráfica) | USD 1,16 | USD 1,23 | USD 1,23 |
-| Video | USD 1,48 | USD 1,43 | USD 1,59 |
+| Video | USD 1,48 | USD 1,43 | USD 1,60 |
 | Carrusel | USD 1,36 | USD 2,05 | USD 1,80 |
 
 ### Videos: ¿cortos o largos?
@@ -79,20 +79,20 @@ Cada anuncio sale en todas las ubicaciones a la vez, así que acá se comparan l
 
 | | Marca · volumen | Asesores · calidad | Marca · calidad | Asesores · volumen |
 |---|---|---|---|---|
-| **Hasta 15 s** | USD 1,59 (20) | USD 2,10 (19) | USD 2,14 (82) | — |
-| **16 a 30 s** | _poca muestra_ | USD 1,47 (269) | USD 2,24 (209) | USD 1,56 (252) |
-| **31 a 60 s** | USD 1,69 (311) | USD 1,39 (518) | USD 1,72 (296) | USD 1,61 (805) |
-| **Más de 60 s** | USD 1,58 (571) | USD 0,88 (748) | USD 1,32 (59) | USD 1,69 (319) |
+| **Hasta 15 s** | USD 1,59 (20) | USD 2,01 (20) | USD 2,14 (82) | — |
+| **16 a 30 s** | _poca muestra_ | USD 1,46 (271) | USD 2,24 (209) | USD 1,56 (252) |
+| **31 a 60 s** | USD 1,74 (323) | USD 1,39 (518) | USD 1,72 (296) | USD 1,60 (814) |
+| **Más de 60 s** | USD 1,59 (572) | USD 0,88 (748) | USD 1,32 (59) | USD 1,70 (319) |
 
 **Totales:**
 
 |  | Anuncios | Inversión | % inversión | Leads | Costo por lead | CTR | Leads cada 100 clics | Lo miran 3 s | Lo ven completo | Ventas (cruce ERP) | Ventas cada 100 leads |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **Hasta 15 s** | 5 | USD 247 | 4 % | 121 | **USD 2,04** | 1,16 % | 6,7 | 13,2 % | 41,7 % | 0 | 0,0 % |
-| **16 a 30 s** | 29 | USD 1.264 | 18 % | 732 | **USD 1,73** | 1,57 % | 10,4 | 14,6 % | 12,8 % | 0 | 0,0 % |
-| **31 a 60 s** | 48 | USD 3.050 | 44 % | 1.930 | **USD 1,58** | 2,02 % | 10,4 | 20,4 % | 8,9 % | 0 | 0,0 % |
-| **Más de 60 s** | 27 | USD 2.176 | 31 % | 1.697 | **USD 1,28** | 2,60 % | 9,0 | 29,2 % | 7,5 % | 0 | 0,0 % |
-| **Sin dato** _(poca muestra)_ | 1 | USD 242 | 4 % | 108 | **USD 2,24** | 1,18 % | 18,2 | 17,3 % | 17,6 % | — | — |
+| **Hasta 15 s** | 5 | USD 247 | 4 % | 122 | **USD 2,03** | 1,16 % | 6,7 | 13,2 % | 41,6 % | 0 | 0,0 % |
+| **16 a 30 s** | 29 | USD 1.266 | 18 % | 734 | **USD 1,72** | 1,57 % | 10,4 | 14,6 % | 12,8 % | 0 | 0,0 % |
+| **31 a 60 s** | 48 | USD 3.097 | 44 % | 1.951 | **USD 1,59** | 2,02 % | 10,5 | 20,4 % | 8,9 % | 0 | 0,0 % |
+| **Más de 60 s** | 27 | USD 2.183 | 31 % | 1.698 | **USD 1,29** | 2,60 % | 8,9 | 29,2 % | 7,5 % | 0 | 0,0 % |
+| **Sin dato** _(poca muestra)_ | 1 | USD 242 | 3 % | 108 | **USD 2,24** | 1,18 % | 18,2 | 17,3 % | 17,6 % | — | — |
 
 ### ¿Con versión vertical (9:16)?
 
@@ -100,18 +100,18 @@ La versión vertical es la que llena la pantalla en Reels y Stories. Se compara 
 
 | | Marca · volumen | Asesores · calidad | Marca · calidad | Asesores · volumen |
 |---|---|---|---|---|
-| **Imagen (gráfica), con versión vertical** | USD 1,42 (2.602) | USD 1,51 (182) | USD 1,72 (1.100) | USD 1,51 (45) |
-| **Imagen (gráfica), sin versión vertical** | USD 0,57 (59) | USD 0,93 (2.464) | USD 1,62 (426) | USD 1,00 (1.121) |
-| **Video, con versión vertical** | USD 1,62 (904) | USD 1,13 (1.466) | USD 1,90 (646) | USD 1,61 (1.299) |
-| **Video, sin versión vertical** | — | USD 1,74 (88) | — | USD 1,82 (77) |
+| **Imagen (gráfica), con versión vertical** | USD 1,42 (2.630) | USD 1,51 (182) | USD 1,72 (1.100) | USD 1,51 (45) |
+| **Imagen (gráfica), sin versión vertical** | USD 0,57 (59) | USD 0,93 (2.499) | USD 1,62 (426) | USD 1,01 (1.123) |
+| **Video, con versión vertical** | USD 1,65 (917) | USD 1,13 (1.469) | USD 1,90 (646) | USD 1,61 (1.308) |
+| **Video, sin versión vertical** | — | USD 1,75 (88) | — | USD 1,82 (77) |
 
 ### ¿Anuncio armado o publicación promocionada?
 
 |  | Anuncios | Inversión | % inversión | Leads | Costo por lead | CTR | Leads cada 100 clics |
 |---|---|---|---|---|---|---|---|
-| **Armado como anuncio** | 281 | USD 23.532 | 96 % | 16.283 | **USD 1,45** | 1,66 % | 9,7 |
+| **Armado como anuncio** | 281 | USD 23.670 | 96 % | 16.385 | **USD 1,44** | 1,66 % | 9,7 |
 | **Publicación de Instagram promocionada** | 4 | USD 341 | 1 % | 164 | **USD 2,08** | 1,42 % | 15,1 |
-| **Publicación de Facebook promocionada** | 5 | USD 521 | 2 % | 674 | **USD 0,77** | 1,59 % | 13,2 |
+| **Publicación de Facebook promocionada** | 5 | USD 522 | 2 % | 674 | **USD 0,77** | 1,59 % | 13,2 |
 
 ### Mes a mes
 
@@ -125,7 +125,7 @@ Costo por lead de cada formato (entre paréntesis, cuántos leads). Mezcla conte
 | ago | USD 1,13 (650) | USD 1,72 (539) | USD 1,70 (1.335) | USD 1,56 (2.524) |
 | sep | USD 1,16 (1.477) | USD 1,51 (649) | USD 1,54 (942) | USD 1,35 (3.068) |
 | oct | USD 1,19 (2.026) | USD 1,48 (933) | USD 1,42 (507) | USD 1,30 (3.466) |
-| nov (al 26) | USD 1,26 (1.680) | USD 1,51 (1.111) | USD 0,75 (341) | USD 1,29 (3.132) |
+| nov (al 28) | USD 1,25 (1.745) | USD 1,53 (1.136) | USD 0,76 (353) | USD 1,29 (3.234) |
 
 ### 🏆 Los anuncios que mejor rindieron
 
@@ -133,11 +133,11 @@ Cada anuncio contra el promedio de su contexto (al menos USD 30,00 y 10 leads).
 
 | Anuncio | Formato | Dónde | Meses | Inversión | Leads | Costo por lead | Contra su contexto | CTR | Ventas |
 |---|---|---|---|---|---|---|---|---|---|
-| JETOUR X50 | Carrusel, con vertical | Asesores · volumen | nov | USD 113 | 235 | USD 0,48 | −66 % | 2,62 % | 0 |
+| JETOUR X50 | Carrusel, con vertical | Asesores · volumen | nov | USD 124 | 247 | USD 0,50 | −64 % | 2,62 % | 0 |
 | GRAFICA DASHING | Imagen (gráfica) | Marca · volumen | jun | USD 33,84 | 59 | USD 0,57 | −64 % | 1,28 % | — |
 | F700 OCT | Imagen (gráfica) | Asesores · volumen | oct–nov | USD 154 | 232 | USD 0,66 | −53 % | 1,55 % | — |
 | JETOUR X50 | Carrusel, con vertical | Asesores · calidad | ago–sep | USD 299 | 583 | USD 0,51 | −51 % | 2,50 % | 0 |
-| x50_mt_grafica_calle_USD_14990_08/09_Asu | Imagen (gráfica), con vertical | Marca · volumen | sep–nov | USD 789 | 969 | USD 0,81 | −49 % | 1,46 % | 0 |
+| x50_mt_grafica_calle_USD_14990_08/09_Asu | Imagen (gráfica), con vertical | Marca · volumen | sep–nov | USD 802 | 981 | USD 0,82 | −49 % | 1,47 % | 0 |
 
 ### 💸 Los que más gastaron para lo que trajeron
 
@@ -146,9 +146,9 @@ Costo por lead del doble o más que el promedio de su contexto, o sin leads.
 | Anuncio | Formato | Dónde | Meses | Inversión | Leads | Costo por lead | Contra su contexto | CTR | Ventas |
 |---|---|---|---|---|---|---|---|---|---|
 | X50T2 - AGO - GR | Carrusel, con vertical | Asesores · volumen | ago–sep | USD 527 | 157 | USD 3,36 | +139 % | 1,34 % | 0 |
-| Montse / Jetour / X50 - Copia | Video | Asesores · calidad | jul–sep | USD 242 | 108 | USD 2,24 | +116 % | 1,18 % | — |
-| G700 Exclusive / BP / Gráfica USD 70.990 / 2026-10 | Imagen (gráfica), con vertical | Marca · volumen | oct–nov | USD 241 | 16 | USD 15,05 | +842 % | 0,95 % | 0 |
-| Promoción del sitio web https://fb.me | Carrusel, con vertical | Asesores · volumen | jun–jul | USD 170 | 41 | USD 4,15 | +195 % | 2,04 % | — |
+| Montse / Jetour / X50 - Copia | Video | Asesores · calidad | jul–sep | USD 242 | 108 | USD 2,24 | +117 % | 1,18 % | — |
+| G700 Exclusive / BP / Gráfica USD 70.990 / 2026-10 | Imagen (gráfica), con vertical | Marca · volumen | oct–nov | USD 241 | 16 | USD 15,05 | +840 % | 0,95 % | 0 |
+| Promoción del sitio web https://fb.me | Carrusel, con vertical | Asesores · volumen | jun–jul | USD 170 | 41 | USD 4,15 | +196 % | 2,04 % | — |
 | CARRUSEL T2 PHEV PORTU | Carrusel, con vertical | Marca · calidad | jun–jul | USD 114 | 26 | USD 4,37 | +131 % | 0,87 % | — |
 
 ## 💬 WhatsApp y mensajes

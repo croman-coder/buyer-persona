@@ -1,6 +1,6 @@
 ---
 estado: dormido
-firma: 70726d33e009e497d64cb952470b1424cc0ab81dc3e11e4c6d52521edd0f0d92
+firma: c46ccc55eb2a75dda7bdb4c3f63d14e0d2d9da136940cf4c70e8ed2005c644ee
 git_rama: master
 git_remoto: https://github.com/croman-coder/prospectos-asesores.git
 git_sin_subir: 0

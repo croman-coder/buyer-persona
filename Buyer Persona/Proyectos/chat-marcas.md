@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 8b0f74fcb716a1fe1646a8489d4b15daa801d8f8f6cb67ef7357e6bdcd72c8ba
+firma: 93352d30aa713105395e407ab99078b3919326b3ee06af86d5a3104f738344e7
 git_rama: main
 git_remoto: https://github.com/croman-coder/chat-marcas.git
 git_sin_subir: 1

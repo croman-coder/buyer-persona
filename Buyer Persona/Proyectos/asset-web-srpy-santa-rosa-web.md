@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: fb2ab1930141f3de8379a52fa60880ae09068b4c27fa565879882eabcf5d3a91
+firma: c792ce30fb4ff1a5e877d09fae01ed9a65c40bccf995eae1e9f6dc33577bfa3c
 git_rama: main
 git_remoto: git@github-croman:croman-coder/santa-rosa-automotive.git
 git_sin_subir: 1

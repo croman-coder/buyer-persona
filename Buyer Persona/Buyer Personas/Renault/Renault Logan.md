@@ -6,7 +6,7 @@ age_range: 35-44
 gender: Masculino
 locations:
 - Asunción
-created: '2026-11-26'
+created: '2026-11-28'
 tags:
 - buyer-persona
 - marketing
@@ -20,7 +20,7 @@ tags:
 
 > [!note]- Cómo leer esta ficha
 > **Qué es:** el retrato de quién mira y quién compra este modelo, armado solo con datos propios: los anuncios de Meta (contactos por edad y género, temas, respuestas de formulario), las ventas del ERP y el embudo del CRM Bitrix. Se rehace sola todas las mañanas a las 06:00.
-> **Ventanas de cada fuente:** Meta 2026-08-28 → 2026-11-26 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
+> **Ventanas de cada fuente:** Meta 2026-08-30 → 2026-11-28 · ERP hasta 2026-09-11. Si dos números no coinciden, casi siempre es porque vienen de fuentes con cortes distintos; cada bloque dice de cuál sale.
 > **Edad y género son de quienes contactan por los anuncios** (dejan sus datos o escriben), no de quién firmó la compra: el ERP no guarda edad ni género. Ubicación en el ERP = sucursal donde se vendió.
 > **Lo que dice «estimado»** (nivel socioeconómico) es un cálculo nuestro para orientar la pauta, no un dato declarado por el cliente.
 > **Uso interno:** los bloques marcados así traen precios de la competencia, stock y objetivos. No van a copies públicos (ley de publicidad comparativa).
@@ -28,10 +28,10 @@ tags:
 
 
 > [!summary] Perfil Resumido
-- **Edad:** 35-44 (36.3% de los contactos) · heredado de la marca
-- **Género predominante:** Masculino (74.7%)
+- **Edad:** 35-44 (36.5% de los contactos) · heredado de la marca
+- **Género predominante:** Masculino (75.5%)
 - **Ubicación:** Asunción
-- **Período leído:** Meta 2026-08-28 → 2026-11-26 · ERP 2018-07-03 → 2026-09-11
+- **Período leído:** Meta 2026-08-30 → 2026-11-28 · ERP 2018-07-03 → 2026-09-11
 - **Segmento:** Modelo → `Renault Logan`
 - **Marca:** [[Comprador Renault|Renault]]
 - **Tipo de vehículo:** SUV
@@ -55,8 +55,8 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 - **Rango de edad:** 35-44
 - **Género predominante:** Masculino
 - **Ubicaciones principales:** Asunción
-- **Fuente edad/género:** audiencia de Meta de la marca **Renault** (3,946 contactos), ponderado por contactos (formularios y chats) — Masculino 74.7%
-- **Distribución de edad (Meta):** 35-44: 36.3%, 25-34: 24.3%, 45-54: 21.6%, 55-64: 9.6%, 65+: 4.8%, 18-24: 3.4%
+- **Fuente edad/género:** audiencia de Meta de la marca **Renault** (3,906 contactos), ponderado por contactos (formularios y chats) — Masculino 75.5%
+- **Distribución de edad (Meta):** 35-44: 36.5%, 25-34: 24.2%, 45-54: 21.7%, 55-64: 9.5%, 65+: 4.7%, 18-24: 3.4%
 - ⚠️ Sin anuncios propios del modelo en la ventana: perfil heredado de la marca.
 - _El ERP no registra edad ni género del comprador; ubicación = sucursal de la venta._
 
@@ -64,12 +64,12 @@ _Qué es: quién contacta por los anuncios de este público (deja sus datos o es
 
 _Qué es: los temas que aparecen en los anuncios que este público ve y clickea. No son intereses declarados (Meta dejó de exponerlos en 2021): es con qué le estamos hablando y qué responde. El % es la parte de los anuncios que toca cada tema._
 
-**Intereses observados** (923 anuncios reales leídos):
+**Intereses observados** (924 anuncios reales leídos):
 - Tecnología y conectividad · 30.3% de los anuncios
 - Garantía y respaldo posventa · 25.0% de los anuncios
-- Diseño y estatus · 24.7% de los anuncios
+- Diseño y estatus · 24.6% de los anuncios
 - Probar antes de comprar (test drive) · 20.1% de los anuncios
-- Financiación en cuotas · 18.1% de los anuncios
+- Financiación en cuotas · 18.2% de los anuncios
 - Seguridad y asistencias a la conducción · 17.7% de los anuncios
 
 _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, para no tener el mismo número dos veces._
@@ -81,8 +81,8 @@ _Qué modelos piden en el formulario: está en **Leads reales**, más abajo, par
 - **NSE estimado:** C- / D (medio-bajo)
 - **Señales que se usaron:**
   - ticket promedio USD 10,162 (entrada)
-  - 95% pide financiación en el formulario (21 respuestas)
-  - 21.2% de los clics desde iPhone (promedio del portfolio ~21%)
+  - 95% pide financiación en el formulario (19 respuestas)
+  - 21.1% de los clics desde iPhone (promedio del portfolio ~21%)
   - zona: Asunción
 - _Cómo leerlo: **AB** alto · **C+** medio-alto · **C** medio · **C-/D** entrada. Es una estimación nuestra con esas cuatro señales (precio facturado, financiación vs contado en el formulario, iPhone vs Android en los clics, zona). Meta no entrega nivel socioeconómico en Paraguay. Sirve para orientar pauta y oferta; no es un dato del cliente._
 
@@ -131,7 +131,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > **Mensaje clave:** Enfoca la comunicación en 'Renault Logan'.
 > **Canales:** Prioriza Showroom.
 > **Formato:** En formularios, el video y la imagen (gráfica) no se separan de forma clara y sostenida en campañas comparables: elegir por la pieza que haya y probar las dos en el mismo conjunto. Detalle: [[🎬 Materiales que funcionan — Renault]].
-> **Públicos hoy:** 94.4% de los adsets activos van a público frío; 6 de 107 adsets usan base propia (5 lookalike).
+> **Públicos hoy:** 94.4% de los adsets activos van a público frío; 6 de 108 adsets usan base propia (5 lookalike).
 > **Presupuesto:** sin ventas en el ERP para este modelo.
 > 
 > **De dónde sale:** el mensaje clave es el segmento de la nota; los canales salen del formato con más impresiones reales en Meta; el formato, de lo que trajo el resultado más barato en los últimos 6 meses de anuncios de la marca (nota 🎬); el targeting, de los intereses configurados hoy en los adsets activos; los públicos, del targeting real de esos adsets; el presupuesto, del gasto real de la marca repartido según el peso de cada modelo en las ventas del ERP.
@@ -140,18 +140,18 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 > [!quote] 📥 Leads reales del formulario de Meta — Renault (ventana Meta)
 
 > _Qué es: lo que la gente respondió en los formularios de Meta de **toda la marca** (los formularios son por cuenta, no por modelo). Son conteos agregados, sin datos personales. Distinto del CRM: acá solo Meta; en Bitrix entran todos los canales._
-> **Total de leads de la marca en la ventana:** 2,002
+> **Total de leads de la marca en la ventana:** 2,010
 > **Pidieron este modelo:** 0 de esos leads (0.0 %)
-> **Modelos más pedidos (toda la marca):** Pago 1 (397), Koleos (212), Filante (94)
-> **Método de pago preferido:** financiación_propia (19), pago_contado (1), financiación_bancaria (1)
-> **Ciudad:** Asunción (324), Ciudad del Este (118), San Lorenzo (66)
-> **Interés de compra:** en_los_próximos_3_meses (528), este_mes (351), 3_meses (13)
+> **Modelos más pedidos (toda la marca):** Pago 1 (404), Koleos (219), Filante (98)
+> **Método de pago preferido:** financiación_propia (17), pago_contado (1), financiación_bancaria (1)
+> **Ciudad:** Asunción (332), Ciudad del Este (117), San Lorenzo (66)
+> **Interés de compra:** en_los_próximos_3_meses (533), este_mes (351), 3_meses (11)
 
 
 > [!abstract] 📈 Embudo CRM Bitrix — Renault (90 días)
 
-> **Leads:** 3,035 → **convertidos:** 12 (0.4%)
-> **Por canal:** Meta madre 2,133, Meta asesores 887, Otros canales 15
+> **Leads:** 3,037 → **convertidos:** 13 (0.4%)
+> **Por canal:** Meta madre 2,142, Meta asesores 880, Otros canales 15
 > **Deals:** 0 — ganados 0, perdidos 0, en proceso 0 (win rate 0.0%)
 > _Cómo leerlo: **lead** = contacto que entró al CRM por cualquier canal; **convertido** = ese lead pasó a negociación (estado «Convertido» en Bitrix); **deal** = negociación con monto cargada. Si dice 0 deals, Bitrix no tiene negociaciones cargadas para la marca en esta ventana — no significa que no se vendió: la venta real está arriba, en «Ventas reales (ERP)»._
 > _Bitrix agrega por marca; este embudo es el de la marca, no del modelo._
@@ -174,7 +174,7 @@ _Es lo que se facturó, no la lista: el máximo puede superar el precio vigente 
 
 
 ---
-*Generado el 2026-11-26 06:48*
+*Generado el 2026-11-28 06:41*
 
 ## 🔗 Contenido Relacionado
 

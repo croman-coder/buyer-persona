@@ -1,6 +1,6 @@
 ---
 estado: activo
-firma: 3458bd14d792d62fd1edfcca94f4ea4f1c058fe831257097ccb8a428c33117cc
+firma: eaf934fd1b645ce00c551e2ca268dd0cbfa0ea788b6f64947f1100bd1ad7a5df
 git_rama: fix/ayuda-correo-uy
 git_remoto: https://github.com/gabrielmino0247/press-semanal-bi.git
 git_sin_subir: 0
